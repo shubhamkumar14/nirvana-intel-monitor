@@ -1,0 +1,1332 @@
+{
+ "run_id": "2026-11-30T10-40-07Z",
+ "run_url": "https://github.com/shubhamkumar14/nirvana-intel-monitor/actions/runs/46402130148",
+ "trigger": "schedule",
+ "repo": "shubhamkumar14/nirvana-intel-monitor",
+ "date": "2026-11-30",
+ "started": "2026-11-30T10:40:07Z",
+ "duration_s": 227.6,
+ "baseline": false,
+ "previous_run": "2026-11-29T21-27-37Z",
+ "previous_started": "2026-11-29T21:27:37Z",
+ "classifier": "llm",
+ "model": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+ "counts": {
+  "raw": 314,
+  "unique": 304,
+  "known_skipped": 251,
+  "attached_existing": 1,
+  "prefiltered_out": 21,
+  "too_old": 0,
+  "deferred": 0,
+  "classified": 31,
+  "irrelevant": 23,
+  "quarantined": 1,
+  "new_events": 7,
+  "updated_events": 1,
+  "late_discoveries": 0,
+  "classifier_errors": 0,
+  "new_source_baseline": 0
+ },
+ "evals": {
+  "source_success_rate": 0.771,
+  "verification_pass_rate": 0.875,
+  "date_coverage": 1.0,
+  "median_age_days_new": 0.9,
+  "dedup_ratio": 0.898,
+  "relevance_rate": 0.226
+ },
+ "health": [
+  {
+   "source_id": "insurancejournal",
+   "name": "Insurance Journal",
+   "kind": "rss",
+   "status": "ok",
+   "items": 30,
+   "error": null,
+   "ms": 162
+  },
+  {
+   "source_id": "carriermanagement",
+   "name": "Carrier Management",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 2561
+  },
+  {
+   "source_id": "supplychaindive",
+   "name": "Supply Chain Dive",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 117
+  },
+  {
+   "source_id": "freightwaves",
+   "name": "FreightWaves",
+   "kind": "rss",
+   "status": "ok",
+   "items": 56,
+   "error": null,
+   "ms": 143
+  },
+  {
+   "source_id": "prn_insurance",
+   "name": "PR Newswire - Insurance",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 122
+  },
+  {
+   "source_id": "techcrunch",
+   "name": "TechCrunch",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 109
+  },
+  {
+   "source_id": "reinsurancenews",
+   "name": "Reinsurance News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 289
+  },
+  {
+   "source_id": "repairerdriven",
+   "name": "Repairer Driven News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 991
+  },
+  {
+   "source_id": "artemis",
+   "name": "Artemis",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 176
+  },
+  {
+   "source_id": "bing:\"LEEO\" insurance OR \"Fairmatic\"",
+   "name": "Bing News: \"LEEO\" insurance OR \"Fairmatic\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 5,
+   "error": null,
+   "ms": 349
+  },
+  {
+   "source_id": "bing:Progressive \"commercial auto\"",
+   "name": "Bing News: Progressive \"commercial auto\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 6,
+   "error": null,
+   "ms": 163
+  },
+  {
+   "source_id": "bing:\"One80\" last mile delivery insurance",
+   "name": "Bing News: \"One80\" last mile delivery insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 191
+  },
+  {
+   "source_id": "bing:\"Specialty Program Group\" transportation",
+   "name": "Bing News: \"Specialty Program Group\" transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 215
+  },
+  {
+   "source_id": "bing:\"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "name": "Bing News: \"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 260
+  },
+  {
+   "source_id": "bing:\"HDVI\" insurance",
+   "name": "Bing News: \"HDVI\" insurance",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 72
+  },
+  {
+   "source_id": "bing:\"Cover Whale\"",
+   "name": "Bing News: \"Cover Whale\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 3,
+   "error": null,
+   "ms": 199
+  },
+  {
+   "source_id": "bing:\"InShare\" insurance delivery",
+   "name": "Bing News: \"InShare\" insurance delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 337
+  },
+  {
+   "source_id": "bing:\"TrueNorth\" final mile insurance",
+   "name": "Bing News: \"TrueNorth\" final mile insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 231
+  },
+  {
+   "source_id": "bing:\"Asero\" insurance transportation",
+   "name": "Bing News: \"Asero\" insurance transportation",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 69
+  },
+  {
+   "source_id": "bing:Amazon \"delivery service partner\" insurance",
+   "name": "Bing News: Amazon \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 120
+  },
+  {
+   "source_id": "bing:\"last-mile delivery\" insurance",
+   "name": "Bing News: \"last-mile delivery\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 169
+  },
+  {
+   "source_id": "bing:\"delivery fleet\" insurance launch",
+   "name": "Bing News: \"delivery fleet\" insurance launch",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 63
+  },
+  {
+   "source_id": "bing:\"delivery service partner\" insurance",
+   "name": "Bing News: \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 308
+  },
+  {
+   "source_id": "bing:gig delivery drivers \"commercial auto\" insurance",
+   "name": "Bing News: gig delivery drivers \"commercial auto\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 225
+  },
+  {
+   "source_id": "bing:insurtech \"commercial auto\" funding",
+   "name": "Bing News: insurtech \"commercial auto\" funding",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 186
+  },
+  {
+   "source_id": "bing:telematics insurance fleet MGA",
+   "name": "Bing News: telematics insurance fleet MGA",
+   "kind": "search",
+   "status": "ok",
+   "items": 9,
+   "error": null,
+   "ms": 167
+  },
+  {
+   "source_id": "bing:\"commercial auto\" insurance rates",
+   "name": "Bing News: \"commercial auto\" insurance rates",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 88
+  },
+  {
+   "source_id": "bing:\"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "name": "Bing News: \"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 224
+  },
+  {
+   "source_id": "bing:\"tort reform\" trucking OR delivery",
+   "name": "Bing News: \"tort reform\" trucking OR delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 188
+  },
+  {
+   "source_id": "bing:Amazon DSP delivery contractors",
+   "name": "Bing News: Amazon DSP delivery contractors",
+   "kind": "search",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 185
+  },
+  {
+   "source_id": "bing:parcel delivery volumes",
+   "name": "Bing News: parcel delivery volumes",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 184
+  },
+  {
+   "source_id": "bing:\"commercial auto\" market outlook report",
+   "name": "Bing News: \"commercial auto\" market outlook report",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 80
+  },
+  {
+   "source_id": "bing:last-mile delivery market report",
+   "name": "Bing News: last-mile delivery market report",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 85
+  },
+  {
+   "source_id": "bing:tariffs freight trucking costs",
+   "name": "Bing News: tariffs freight trucking costs",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 164
+  },
+  {
+   "source_id": "bing:FMCSA insurance minimum",
+   "name": "Bing News: FMCSA insurance minimum",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 172
+  },
+  {
+   "source_id": "bing:delivery driver independent contractor law",
+   "name": "Bing News: delivery driver independent contractor law",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 209
+  },
+  {
+   "source_id": "fedreg:motor carrier insurance",
+   "name": "Federal Register: motor carrier insurance",
+   "kind": "api",
+   "status": "ok",
+   "items": 7,
+   "error": null,
+   "ms": 156
+  },
+  {
+   "source_id": "fedreg:financial responsibility motor carriers",
+   "name": "Federal Register: financial responsibility motor carriers",
+   "kind": "api",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 168
+  },
+  {
+   "source_id": "fedreg:FMCSA delivery",
+   "name": "Federal Register: FMCSA delivery",
+   "kind": "api",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 179
+  },
+  {
+   "source_id": "sec:\"last-mile delivery\" \"commercial auto\"",
+   "name": "SEC EDGAR: \"last-mile delivery\" \"commercial auto\"",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "sec:\"delivery service partners\" insurance",
+   "name": "SEC EDGAR: \"delivery service partners\" insurance",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "page:one80_lastmile",
+   "name": "Page watch: One80 Last Mile Delivery program",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 1511
+  },
+  {
+   "source_id": "page:progressive_proview",
+   "name": "Page watch: Progressive Snapshot ProView",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 449
+  },
+  {
+   "source_id": "page:bbrown_lastmile",
+   "name": "Page watch: Brown & Brown last/final-mile page",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 601
+  },
+  {
+   "source_id": "page:truenorth_finalmile",
+   "name": "Page watch: TrueNorth Final Mile",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 718
+  },
+  {
+   "source_id": "page:asero_transport",
+   "name": "Page watch: Asero Transportation programs",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 373
+  },
+  {
+   "source_id": "page:marsh_dsp",
+   "name": "Page watch: Marsh Amazon DSP insurance",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 756
+  },
+  {
+   "source_id": "page:inshare_geotab",
+   "name": "Page watch: InShare on Geotab Marketplace",
+   "kind": "page",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 1112
+  }
+ ],
+ "llm_usage": {
+  "input_tokens": 6040,
+  "output_tokens": 4457,
+  "calls": 3,
+  "errors": 0,
+  "provider": "gemini",
+  "by_model": {
+   "gemini-flash-lite-latest": 3
+  },
+  "model_fallbacks": [
+   "gemini-flash-latest -> gemini-flash-lite-latest",
+   "gemini-flash-latest -> gemini-flash-lite-latest",
+   "gemini-flash-latest -> gemini-flash-lite-latest"
+  ]
+ },
+ "llm_errors": [],
+ "new": [
+  {
+   "id": "ev_549e65db1d3b",
+   "title": "Property rates fall but casualty keeps climbing, Aon finds",
+   "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/property-rates-fall-but-casualty-keeps-climbing-aon-finds-599241.aspx",
+   "lane": "research",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 4,
+   "last_mile_fit": 0.5,
+   "summary": "Industry reports from Aon and Marsh indicate that property rates are falling while casualty costs continue to rise.",
+   "evidence_quote": "Property rates fall but casualty keeps climbing, Aon finds",
+   "companies": [
+    "Aon",
+    "Marsh"
+   ],
+   "implication": "Rising casualty and auto liability costs reinforce the need for strict telematics-based risk selection for commercial auto fleets.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-11-29T20:38:00Z",
+   "date_known": true,
+   "first_seen": "2026-11-30T10:40:07Z",
+   "first_run": "2026-11-30T10-40-07Z",
+   "last_seen": "2026-11-30T10:40:07Z",
+   "last_updated_run": "2026-11-30T10-40-07Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "549e65db1d3b"
+   ],
+   "sources": [
+    {
+     "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/property-rates-fall-but-casualty-keeps-climbing-aon-finds-599241.aspx",
+     "publisher": "Insurance Business America",
+     "publisher_key": "insurance business america",
+     "published": "2026-11-29T20:38:00Z",
+     "tier": 2,
+     "source_id": "bing_news",
+     "query": "\"nuclear verdicts\" OR \"social inflation\" auto liability"
+    }
+   ],
+   "best_tier": 2,
+   "score": 72.4,
+   "age_days": 0.6,
+   "score_parts": {
+    "materiality": 4,
+    "priority": 0.5,
+    "tier": 2,
+    "recency": 0.94,
+    "last_mile_fit": 0.5
+   },
+   "verification": "Reported",
+   "confidence": "Medium",
+   "confidence_reason": "trade press, single source"
+  },
+  {
+   "id": "ev_20164f6c3b5e",
+   "title": "Zohran Mamdani: Amazon’s chaos on NYC roads must end",
+   "url": "https://www.nydailynews.com/2026/11/30/zohran-mamdani-amazons-chaos-on-nyc-roads-must-end/",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 3,
+   "last_mile_fit": 0.9,
+   "summary": "Local criticism highlights safety concerns regarding Amazon vans and delivery schedules on NYC roads.",
+   "evidence_quote": "hundreds of Amazon vans and trucks will roll out of warehouses across New York City",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Heightened regulatory scrutiny on urban delivery fleet speeds and driver pressures reinforces the value of telematics monitoring for safety.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-11-30T02:00:00Z",
+   "date_known": true,
+   "first_seen": "2026-11-30T10:40:07Z",
+   "first_run": "2026-11-30T10-40-07Z",
+   "last_seen": "2026-11-30T10:40:07Z",
+   "last_updated_run": "2026-11-30T10-40-07Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "20164f6c3b5e"
+   ],
+   "sources": [
+    {
+     "url": "https://www.nydailynews.com/2026/11/30/zohran-mamdani-amazons-chaos-on-nyc-roads-must-end/",
+     "publisher": "New York Daily News",
+     "publisher_key": "new york daily news",
+     "published": "2026-11-30T02:00:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    }
+   ],
+   "best_tier": 3,
+   "score": 65.0,
+   "age_days": 0.4,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.96,
+    "last_mile_fit": 0.9
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_6e02f123b641",
+   "title": "Uber Moves Closer To Delivery Hero Acquisition With 87% Stake",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/uber-moves-closer-delivery-hero-163636526.html",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "direction": "tailwind",
+   "materiality": 3,
+   "last_mile_fit": 0.4,
+   "summary": "Uber secured an 87% stake in Delivery Hero following a takeover offer.",
+   "evidence_quote": "Uber Moves Closer To Delivery Hero Acquisition With 87% Stake",
+   "companies": [
+    "Uber Technologies, Inc.",
+    "Delivery Hero"
+   ],
+   "implication": "Consolidation in gig and on-demand delivery giants can scale structured fleet operations and insurance needs; watch for partner program opportunities.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-11-27T08:36:00Z",
+   "date_known": true,
+   "first_seen": "2026-11-30T10:40:07Z",
+   "first_run": "2026-11-30T10-40-07Z",
+   "last_seen": "2026-11-30T10:40:07Z",
+   "last_updated_run": "2026-11-30T10-40-07Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "competitor_move",
+   "fingerprints": [
+    "6e02f123b641"
+   ],
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/uber-moves-closer-delivery-hero-163636526.html",
+     "publisher": "Yahoo Finance",
+     "publisher_key": "yahoo finance",
+     "published": "2026-11-27T08:36:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"One80\" last mile delivery insurance"
+    }
+   ],
+   "best_tier": 3,
+   "score": 54.6,
+   "age_days": 3.1,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.4,
+    "tier": 3,
+    "recency": 0.74,
+    "last_mile_fit": 0.4
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_649856d47700",
+   "title": "Uber Secures 87.13% in Delivery Hero Offer as Regulatory Review Remains",
+   "url": "https://finchannel.com/uber-secures-87-13-in-delivery-hero-offer-as-regulatory-review-remains/143233/american-business-trends/2026/11/",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "direction": "tailwind",
+   "materiality": 3,
+   "last_mile_fit": 0.4,
+   "summary": "Uber advanced its acquisition of Delivery Hero while awaiting final regulatory review.",
+   "evidence_quote": "Uber Secures 87.13% in Delivery Hero Offer",
+   "companies": [
+    "Uber Technologies"
+   ],
+   "implication": "Further validates expansion of major delivery network operators, potentially shifting risk pools toward tech-enabled platforms.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-11-27T03:46:00Z",
+   "date_known": true,
+   "first_seen": "2026-11-30T10:40:07Z",
+   "first_run": "2026-11-30T10-40-07Z",
+   "last_seen": "2026-11-30T10:40:07Z",
+   "last_updated_run": "2026-11-30T10-40-07Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "competitor_move",
+   "fingerprints": [
+    "649856d47700"
+   ],
+   "sources": [
+    {
+     "url": "https://finchannel.com/uber-secures-87-13-in-delivery-hero-offer-as-regulatory-review-remains/143233/american-business-trends/2026/11/",
+     "publisher": "FINCHANNEL",
+     "publisher_key": "finchannel",
+     "published": "2026-11-27T03:46:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"InShare\" insurance delivery"
+    }
+   ],
+   "best_tier": 3,
+   "score": 54.3,
+   "age_days": 3.3,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.4,
+    "tier": 3,
+    "recency": 0.72,
+    "last_mile_fit": 0.4
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_35dacea826b1",
+   "title": "Baltimore ranks 5th-worst city in U.S. for porch piracy this holiday season",
+   "url": "https://www.baltimoresun.com/2026/11/29/baltimore-porch-piracy-package-theft/",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.4,
+   "summary": "Baltimore ranks high for holiday porch piracy, prompting delivery instructions guidance from postal inspectors and Amazon.",
+   "evidence_quote": "Baltimore ranks 5th-worst city in U.S. for porch piracy",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Context only",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-11-29T14:08:00Z",
+   "date_known": true,
+   "first_seen": "2026-11-30T10:40:07Z",
+   "first_run": "2026-11-30T10-40-07Z",
+   "last_seen": "2026-11-30T10:40:07Z",
+   "last_updated_run": "2026-11-30T10-40-07Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "35dacea826b1"
+   ],
+   "sources": [
+    {
+     "url": "https://www.baltimoresun.com/2026/11/29/baltimore-porch-piracy-package-theft/",
+     "publisher": "The Baltimore Sun",
+     "publisher_key": "the baltimore sun",
+     "published": "2026-11-29T14:08:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    }
+   ],
+   "best_tier": 3,
+   "score": 51.3,
+   "age_days": 0.9,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.92,
+    "last_mile_fit": 0.4
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_a0bc3725698a",
+   "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+   "url": "https://www.msn.com/en-us/money/markets/oil-prices-set-for-first-monthly-decline-since-june-as-rifts-emerge-at-opec-meeting/ar-AA2ixcki",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "tailwind",
+   "materiality": 2,
+   "last_mile_fit": 0.3,
+   "summary": "Oil prices are heading toward a monthly decline following OPEC+ developments.",
+   "evidence_quote": "Oil prices set for first monthly decline since June",
+   "companies": [],
+   "implication": "Lower fuel costs provide some operating relief for last-mile delivery fleets, potentially easing overall fleet overhead expenses.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-11-30T01:24:57Z",
+   "date_known": true,
+   "first_seen": "2026-11-30T10:40:07Z",
+   "first_run": "2026-11-30T10-40-07Z",
+   "last_seen": "2026-11-30T10:40:07Z",
+   "last_updated_run": "2026-11-30T10-40-07Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "a0bc3725698a"
+   ],
+   "sources": [
+    {
+     "url": "https://www.msn.com/en-us/money/markets/oil-prices-set-for-first-monthly-decline-since-june-as-rifts-emerge-at-opec-meeting/ar-AA2ixcki",
+     "publisher": "CNBC on MSN",
+     "publisher_key": "cnbc on msn",
+     "published": "2026-11-30T01:24:57Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    }
+   ],
+   "best_tier": 3,
+   "score": 50.9,
+   "age_days": 0.4,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.96,
+    "last_mile_fit": 0.3
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_5892e773c52a",
+   "title": "Trucking Company Liability: When You Can Sue Beyond the Driver",
+   "url": "https://legaldesire.com/trucking-company-liability-when-you-can-sue-beyond-the-driver/",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 2,
+   "last_mile_fit": 0.2,
+   "summary": "Article outlines legal doctrines under which trucking companies face liability beyond individual drivers.",
+   "evidence_quote": "Trucking Company Liability: When You Can Sue Beyond the Driver",
+   "companies": [],
+   "implication": "Highlights ongoing litigation risks for commercial fleets, supporting Nirvana's emphasis on safety monitoring and risk mitigation features.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-11-27T16:00:00Z",
+   "date_known": true,
+   "first_seen": "2026-11-30T10:40:07Z",
+   "first_run": "2026-11-30T10-40-07Z",
+   "last_seen": "2026-11-30T10:40:07Z",
+   "last_updated_run": "2026-11-30T10-40-07Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "5892e773c52a"
+   ],
+   "sources": [
+    {
+     "url": "https://legaldesire.com/trucking-company-liability-when-you-can-sue-beyond-the-driver/",
+     "publisher": "Legal Desire",
+     "publisher_key": "legal desire",
+     "published": "2026-11-27T16:00:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "FMCSA insurance minimum"
+    }
+   ],
+   "best_tier": 3,
+   "score": 46.9,
+   "age_days": 2.8,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.76,
+    "last_mile_fit": 0.2
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  }
+ ],
+ "updated": [
+  {
+   "id": "ev_89b554010562",
+   "title": "NYC bike crash fault: Brooklyn bicycle injury lawyer Glenn Herman on dooring, comparative negligence, and delivery e-bike liability by Herman & Herman",
+   "url": "https://newsroom.submitmypressrelease.com/2026/11/25/nyc-bike-crash-fault-brooklyn-bicycle-injury-lawyer-glenn-herman-on-dooring-comparative-negligence-and-delivery-e-bike-liability-by-herman-herman_2629698.html",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 3,
+   "last_mile_fit": 0.6,
+   "summary": "Legal commentary discusses NYC bike crash liability, addressing dooring, comparative negligence, and delivery e-bike liability.",
+   "evidence_quote": "NYC bike crash fault: Brooklyn bicycle injury lawyer Glenn Herman on dooring, comparative negligence, and delivery e-bike liability",
+   "companies": [
+    "Herman & Herman"
+   ],
+   "implication": "Reaffirms complex urban liability and claims risks for delivery fleets operating e-bikes and urban couriers.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-11-25T16:13:00Z",
+   "date_known": true,
+   "first_seen": "2026-11-26T10:04:09Z",
+   "first_run": "2026-11-26T10-04-09Z",
+   "last_seen": "2026-11-30T10:40:07Z",
+   "last_updated_run": "2026-11-30T10-40-07Z",
+   "update_note": "New corroborating source: Yahoo Finance",
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "89b554010562"
+   ],
+   "sources": [
+    {
+     "url": "https://newsroom.submitmypressrelease.com/2026/11/25/nyc-bike-crash-fault-brooklyn-bicycle-injury-lawyer-glenn-herman-on-dooring-comparative-negligence-and-delivery-e-bike-liability-by-herman-herman_2629698.html",
+     "publisher": "newsroom.submitmypressrelease.com",
+     "publisher_key": "newsroom.submitmypressrelease.com",
+     "published": "2026-11-25T16:13:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "delivery driver independent contractor law"
+    },
+    {
+     "url": "https://finance.yahoo.com/small-business/articles/nyc-bike-crash-fault-brooklyn-002200998.html",
+     "publisher": "Yahoo Finance",
+     "publisher_key": "yahoo finance",
+     "published": "2026-11-25T16:00:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "delivery driver independent contractor law"
+    }
+   ],
+   "best_tier": 3,
+   "score": 59.9,
+   "age_days": 4.8,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.62,
+    "last_mile_fit": 0.6
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "general news, 2 independent publishers"
+  }
+ ],
+ "late_discoveries": [],
+ "quarantine": [
+  {
+   "title": "UK market softens but D&O faces a new round of governance claims",
+   "url": "https://www.insurancebusinessmag.com/uk/news/professional-liability/uk-market-softens-but-dando-faces-a-new-round-of-governance-claims-599239.aspx",
+   "claimed_quote": "UK insurance pricing is falling broadly, but D&O faces a new round",
+   "lane": "research"
+  }
+ ],
+ "decisions": [
+  {
+   "title": "Noida's luxury boom gets a new address. Here's what's coming",
+   "url": "https://www.msn.com/en-in/news/other/noida-s-luxury-boom-gets-a-new-address-here-s-what-s-coming/ar-AA2ixrKA",
+   "publisher": "NDTV on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "average property prices in Noida have jumped 92%",
+   "note": "Real estate prices in Noida and Greater Noida have increased significantly over five years."
+  },
+  {
+   "title": "Iraq's SOMO delays some Basra crude loading to December from November due to over-allocation",
+   "url": "https://www.reuters.com/business/energy/iraqs-somo-delays-some-basra-crude-loading-december-november-due-over-allocation-2026-11-30/",
+   "publisher": "Reuters",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Iraqi state oil marketer SOMO has delayed the loading",
+   "note": "Iraq's state oil marketer delayed crude loading due to over-allocation."
+  },
+  {
+   "title": "The “Highway Fighter Jet” is Heading to Ukraine: How Sweden’s Cold War Doctrine is Now Relevant For Kyiv",
+   "url": "https://www.eurasiantimes.com/swedens-cold-war-doctrine-is-now-relevant-for-kyiv/",
+   "publisher": "EurAsian Times",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "As Ukraine prepares to take delivery of Saab Gripen-E",
+   "note": "Sweden's Saab Gripen-E jets are being delivered to Ukraine for defense operations."
+  },
+  {
+   "title": "'Pregnancy Brain' Effects May Continue Two Years After Delivery",
+   "url": "https://www.aol.com/articles/pregnancy-brain-effects-may-continue-100000000.html",
+   "publisher": "AOL",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Pregnancy Brain' Effects May Continue Two Years After Delivery",
+   "note": "Medical research discusses how pregnancy brain effects may persist years after delivery."
+  },
+  {
+   "title": "The AI trade isn’t quite back, even though Jensen Huang is",
+   "url": "https://www.cnn.com/2026/11/30/business/us-stocks-ai-trade",
+   "publisher": "CNN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Nvidia, one of his holdings, was up 30% pre-market.",
+   "note": "Financial market coverage discusses Nvidia stock movements and the broader AI trade."
+  },
+  {
+   "title": "Zohran Mamdani: Amazon’s chaos on NYC roads must end",
+   "url": "https://www.nydailynews.com/2026/11/30/zohran-mamdani-amazons-chaos-on-nyc-roads-must-end/",
+   "publisher": "New York Daily News",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "hundreds of Amazon vans and trucks will roll out of warehouses across New York City",
+   "note": "Heightened regulatory scrutiny on urban delivery fleet speeds and driver pressures reinforces the value of telematics monitoring for safety."
+  },
+  {
+   "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+   "url": "https://www.msn.com/en-us/money/markets/oil-prices-set-for-first-monthly-decline-since-june-as-rifts-emerge-at-opec-meeting/ar-AA2ixcki",
+   "publisher": "CNBC on MSN",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Oil prices set for first monthly decline since June",
+   "note": "Lower fuel costs provide some operating relief for last-mile delivery fleets, potentially easing overall fleet overhead expenses."
+  },
+  {
+   "title": "Keep eyes open for shopping and giving scams",
+   "url": "https://www.bostonherald.com/2026/11/30/keep-eyes-open-for-shopping-and-giving-scams/",
+   "publisher": "Boston Herald",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Keep eyes open for shopping and giving scams",
+   "note": "Consumer guidance warns about lookalike online stores and holiday shopping scams."
+  },
+  {
+   "title": "UK market softens but D&O faces a new round of governance claims",
+   "url": "https://www.insurancebusinessmag.com/uk/news/professional-liability/uk-market-softens-but-dando-faces-a-new-round-of-governance-claims-599239.aspx",
+   "publisher": "Insurance Business America",
+   "lane": "research",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "quarantined: evidence not in source",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "UK insurance pricing is falling broadly, but D&O faces a new round",
+   "note": "Quoted text was not found in the fetched title/snippet"
+  },
+  {
+   "title": "Munger Told Homeowners to Skip Insurance. Berkshire Sells What They Can't Self-Insure.",
+   "url": "https://www.ainvest.com/news/munger-told-homeowners-skip-insurance-berkshire-sells-insure-2611/",
+   "publisher": "ainvest",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Munger Told Homeowners to Skip Insurance.",
+   "note": "Commentary references Charlie Munger's advice on self-insurance for homeowners."
+  },
+  {
+   "title": "The best Cyber Monday Apple deals now live: AirPods, iPhones, iPads, and Apple Watches at record prices",
+   "url": "https://mashable.com/tech/cyber-monday-best-apple-live-deals-2026",
+   "publisher": "Mashable",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "best Cyber Monday Apple deals now live",
+   "note": "Cyber Monday retail deals feature discounts on Apple products and mobile promotions."
+  },
+  {
+   "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+   "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+   "publisher": "TechCrunch",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "tech is getting closer to the human body",
+   "note": "Tech start-ups are developing wearable electronics for human eyes and skin."
+  },
+  {
+   "title": "Property rates fall but casualty keeps climbing, Aon finds",
+   "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/property-rates-fall-but-casualty-keeps-climbing-aon-finds-599241.aspx",
+   "publisher": "Insurance Business America",
+   "lane": "research",
+   "event_type": "other",
+   "materiality": 4,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Property rates fall but casualty keeps climbing, Aon finds",
+   "note": "Rising casualty and auto liability costs reinforce the need for strict telematics-based risk selection for commercial auto fleets."
+  },
+  {
+   "title": "Nobody Is Shocked That This Charming Washington Town Was Just Named One Of America’s Best Small Towns",
+   "url": "https://familydestinationsguide.com/vibrant-community-washington-town/",
+   "publisher": "Family Destinations Guide",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Washington Town Was Just Named One Of America’s Best Small Towns",
+   "note": "A travel feature profiles Friday Harbor, Washington as a small-town destination."
+  },
+  {
+   "title": "Virtual, Remote, and Hybrid Cardiac Rehabilitation: A Scientific Statement From the American Heart Association",
+   "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001494",
+   "publisher": "AHA/ASA Journals",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "CR delivery has evolved. Home-based CR is now recommended",
+   "note": "The American Heart Association published a scientific statement on virtual and remote cardiac rehabilitation delivery."
+  },
+  {
+   "title": "Week 12 Fantasy Football RB Report: Chase Brown comes up short for managers again, plus more backfield splits",
+   "url": "https://sports.yahoo.com/fantasy/article/week-12-fantasy-football-rb-report-chase-brown-comes-up-short-for-managers-again-plus-more-backfield-splits-225430619.html",
+   "publisher": "Yahoo Sports",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Week 12 Fantasy Football RB Report",
+   "note": "Fantasy football reporting analyzes running back performance and backfield splits."
+  },
+  {
+   "title": "Girls basketball: Weekend brings a complete loss for area teams",
+   "url": "https://www.msn.com/en-us/news/other/girls-basketball-weekend-brings-a-complete-loss-for-area-teams/ar-AA2iuOYv",
+   "publisher": "The Telegraph on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Girls basketball: Weekend brings a complete loss for area teams",
+   "note": "Local sports coverage details weekend results for area girls basketball teams."
+  },
+  {
+   "title": "[Kozo Restaurant News Editorial Postscript #180] The Day Yoshinoya Was Nurturing Restaurant Openings Without Physical Stores (2026.11.30)",
+   "url": "https://note.com/kozo_s/n/nf2e98d5655a9?hl=en",
+   "publisher": "note",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Yoshinoya Was Nurturing Restaurant Openings Without Physical Stores",
+   "note": "An editorial postscript discusses restaurant operations and digital brand concepts."
+  },
+  {
+   "title": "Baltimore ranks 5th-worst city in U.S. for porch piracy this holiday season",
+   "url": "https://www.baltimoresun.com/2026/11/29/baltimore-porch-piracy-package-theft/",
+   "publisher": "The Baltimore Sun",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Baltimore ranks 5th-worst city in U.S. for porch piracy",
+   "note": "Context only"
+  },
+  {
+   "title": "Prediction and head to head Luka Bojicic Ono vs. Carlos Maria Zarate",
+   "url": "https://tennistonic.com/tennis-news/1085287/h2h-prediction-of-luka-bojicic-ono-vs-carlos-maria-zarate-in-temuco-challenger-with-odds-preview-pick-30th-november-2026/",
+   "publisher": "Tennis Tonic",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Prediction and head to head Luka Bojicic Ono vs. Carlos Maria Zarate",
+   "note": "Tennis preview covers a matchup at the Temuco Challenger tournament."
+  },
+  {
+   "title": "H2H, prediction of Breno Braga vs Maxime Janvier in Temuco Challenger with odds, preview, pick | 30th November 2026",
+   "url": "https://tennistonic.com/tennis-news/1085284/h2h-prediction-of-breno-braga-vs-maxime-janvier-in-temuco-challenger-with-odds-preview-pick-30th-november-2026/",
+   "publisher": "Tennis Tonic",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "H2H, prediction of Breno Braga vs Maxime Janvier in Temuco Challenger",
+   "note": "Tennis match preview and odds for a Challenger tournament."
+  },
+  {
+   "title": "These States Have The Lowest Car Insurance Rates In 2026 (So Far)",
+   "url": "https://finance.yahoo.com/real-estate/articles/states-lowest-car-insurance-rates-181500385.html",
+   "publisher": "Yahoo Finance",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "These States Have The Lowest Car Insurance Rates In 2026",
+   "note": "Overview of US states with the lowest personal car insurance rates."
+  },
+  {
+   "title": "Jetour T0 pode chegar ao Brasil em 2027 com versões elétrica e híbrida plug-in",
+   "url": "https://www.msn.com/pt-br/carros/utilit%C3%A1rios-esportivos/jetour-t0-pode-chegar-ao-brasil-em-2027-com-vers%C3%B5es-el%C3%A9trica-e-h%C3%ADbrida-plug-in/ar-AA2itJzU",
+   "publisher": "Jetss on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Jetour T0 pode chegar ao Brasil em 2027",
+   "note": "An international automaker plans to launch a new SUV model in Brazil."
+  },
+  {
+   "title": "كشف جرائم نظام آل خليفة في مؤتمر لدعم العلماء البحرينيين؛ إدانة 69 عالماً وفضح المحاكمات الصورية",
+   "url": "https://ar.abna24.com/news/1895822/%D9%83%D8%B4%D9%81-%D8%AC%D8%B1%D8%A7%D8%A6%D9%85-%D9%86%D8%B8%D8%A7%D9%85-%D8%A2%D9%84-%D8%AE%D9%84%D9%8A%D9%81%D8%A9-%D9%81%D9%8A-%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D8%A7%D8%A1-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D9%86%D9%8A%D9%8A%D9%86-%D8%A5%D8%AF%D8%A7%D9%86%D8%A9",
+   "publisher": "وكالة أنباء أهل البيت (ع)",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "كشف جرائم نظام آل خليفة في مؤتمر لدعم العلماء البحرينيين",
+   "note": "Conference in Iran discussing political and religious issues in Bahrain."
+  },
+  {
+   "title": "Trucking Company Liability: When You Can Sue Beyond the Driver",
+   "url": "https://legaldesire.com/trucking-company-liability-when-you-can-sue-beyond-the-driver/",
+   "publisher": "Legal Desire",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Trucking Company Liability: When You Can Sue Beyond the Driver",
+   "note": "Highlights ongoing litigation risks for commercial fleets, supporting Nirvana's emphasis on safety monitoring and risk mitigation features."
+  },
+  {
+   "title": "4 practices to help balance AI implementation",
+   "url": "https://www.cio.com/article/4254098/4-practices-to-help-balance-ai-implementation.html",
+   "publisher": "CIO",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "4 practices to help balance AI implementation",
+   "note": "Best practices for CIOs balancing AI adoption, costs, and security."
+  },
+  {
+   "title": "Uber Moves Closer To Delivery Hero Acquisition With 87% Stake",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/uber-moves-closer-delivery-hero-163636526.html",
+   "publisher": "Yahoo Finance",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Uber Moves Closer To Delivery Hero Acquisition With 87% Stake",
+   "note": "Consolidation in gig and on-demand delivery giants can scale structured fleet operations and insurance needs; watch for partner program opportunities."
+  },
+  {
+   "title": "Uber Secures 87.13% in Delivery Hero Offer as Regulatory Review Remains",
+   "url": "https://finchannel.com/uber-secures-87-13-in-delivery-hero-offer-as-regulatory-review-remains/143233/american-business-trends/2026/11/",
+   "publisher": "FINCHANNEL",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Uber Secures 87.13% in Delivery Hero Offer",
+   "note": "Further validates expansion of major delivery network operators, potentially shifting risk pools toward tech-enabled platforms."
+  },
+  {
+   "title": "รัฐบาลปลื้ม! ไทยคว้าอันดับ 1 จุดหมายท่องเที่ยวเชิงอาหาร | จับ ...",
+   "url": "https://www.msn.com/th-th/food-and-drink/world-cuisines/%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5%E0%B8%9B%E0%B8%A5%E0%B8%B7%E0%B9%89%E0%B8%A1-%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%84%E0%B8%A7%E0%B9%89%E0%B8%B2%E0%B8%AD%E0%B8%B1%E0%B8%99%E0%B8%94%E0%B8%B1%E0%B8%9A-1-%E0%B8%88%E0%B8%B8%E0%B8%94%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%97%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A7%E0%B9%80%E0%B8%8A%E0%B8%B4%E0%B8%87%E0%B8%AD%E0%B8%B2%E0%B8%AB%E0%B8%B2%E0%B8%A3-%E0%B8%88%E0%B8%B1%E0%B8%9A%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%84%E0%B8%B8%E0%B8%A2-25-%E0%B8%9E-%E0%B8%A2-69/vi-AA2icAL2",
+   "publisher": "PPTVHD36 on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "รบ.ทรัมป์จ่อประกาศภาษีใหม่สัปดาห์นี้",
+   "note": "Thai tourism rankings, fuel price adjustments, and prospective US trade tariffs."
+  },
+  {
+   "title": "Trump opalio šamar Republici Srpskoj: Sarajevu čestitao Dan državnosti",
+   "url": "https://www.tportal.hr/vijesti/clanak/trump-opalio-samar-republici-srpskoj-sarajevu-cestitao-dan-drzavnosti-20261125",
+   "publisher": "tportal",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Trump opalio šamar Republici Srpskoj",
+   "note": "US presidential congratulatory messages regarding statehood day in Bosnia and Herzegovina."
+  },
+  {
+   "title": "When Every Payments Company Has AI, What Separates the Winners?",
+   "url": "https://www.pymnts.com/news/payments-innovation/2026/when-every-payments-company-has-ai-what-separates-the-winners/",
+   "publisher": "PYMNTS.com",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "When Every Payments Company Has AI, What Separates the Winners?",
+   "note": "Discussion on AI differentiation in the payments industry featuring an executive interview."
+  }
+ ],
+ "digest": "- Industry reports reveal that property rates are falling while casualty costs continue to rise, reinforcing the need for strict telematics-based risk selection for commercial auto fleets [1].\n- Uber secured an 87% stake in Delivery Hero, consolidating gig delivery giants and potentially shifting risk pools toward tech-enabled platforms that require structured insurance solutions [3, 4].\n- Local criticism of Amazon vans and delivery schedules on NYC roads highlights heightened regulatory scrutiny, reinforcing the value of telematics monitoring for urban fleet safety [2].\n- Oil prices are heading toward their first monthly decline since June, providing operating relief that could ease overall fleet overhead expenses for last-mile delivery operators [6]."
+}
