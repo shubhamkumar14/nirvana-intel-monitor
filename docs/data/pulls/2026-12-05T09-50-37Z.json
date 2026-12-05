@@ -1,0 +1,1080 @@
+{
+ "run_id": "2026-12-05T09-50-37Z",
+ "run_url": "https://github.com/shubhamkumar14/nirvana-intel-monitor/actions/runs/47506301764",
+ "trigger": "schedule",
+ "repo": "shubhamkumar14/nirvana-intel-monitor",
+ "date": "2026-12-05",
+ "started": "2026-12-05T09:50:37Z",
+ "duration_s": 194.3,
+ "baseline": false,
+ "previous_run": "2026-12-04T21-39-28Z",
+ "previous_started": "2026-12-04T21:39:28Z",
+ "classifier": "llm",
+ "model": "gemini:gemini-flash-latest",
+ "counts": {
+  "raw": 281,
+  "unique": 274,
+  "known_skipped": 253,
+  "attached_existing": 1,
+  "prefiltered_out": 4,
+  "too_old": 0,
+  "deferred": 0,
+  "classified": 16,
+  "irrelevant": 10,
+  "quarantined": 0,
+  "new_events": 6,
+  "updated_events": 1,
+  "late_discoveries": 0,
+  "classifier_errors": 0,
+  "new_source_baseline": 0
+ },
+ "evals": {
+  "source_success_rate": 0.729,
+  "verification_pass_rate": 1.0,
+  "date_coverage": 1.0,
+  "median_age_days_new": 0.8500000000000001,
+  "dedup_ratio": 0.942,
+  "relevance_rate": 0.375
+ },
+ "health": [
+  {
+   "source_id": "insurancejournal",
+   "name": "Insurance Journal",
+   "kind": "rss",
+   "status": "ok",
+   "items": 30,
+   "error": null,
+   "ms": 2548
+  },
+  {
+   "source_id": "carriermanagement",
+   "name": "Carrier Management",
+   "kind": "rss",
+   "status": "error",
+   "items": 0,
+   "error": "TimeoutError: The read operation timed out",
+   "ms": 52324
+  },
+  {
+   "source_id": "supplychaindive",
+   "name": "Supply Chain Dive",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 395
+  },
+  {
+   "source_id": "freightwaves",
+   "name": "FreightWaves",
+   "kind": "rss",
+   "status": "ok",
+   "items": 56,
+   "error": null,
+   "ms": 291
+  },
+  {
+   "source_id": "prn_insurance",
+   "name": "PR Newswire - Insurance",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 565
+  },
+  {
+   "source_id": "techcrunch",
+   "name": "TechCrunch",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 258
+  },
+  {
+   "source_id": "reinsurancenews",
+   "name": "Reinsurance News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 290
+  },
+  {
+   "source_id": "repairerdriven",
+   "name": "Repairer Driven News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 3883
+  },
+  {
+   "source_id": "artemis",
+   "name": "Artemis",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 234
+  },
+  {
+   "source_id": "bing:\"LEEO\" insurance OR \"Fairmatic\"",
+   "name": "Bing News: \"LEEO\" insurance OR \"Fairmatic\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 9,
+   "error": null,
+   "ms": 358
+  },
+  {
+   "source_id": "bing:Progressive \"commercial auto\"",
+   "name": "Bing News: Progressive \"commercial auto\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 223
+  },
+  {
+   "source_id": "bing:\"One80\" last mile delivery insurance",
+   "name": "Bing News: \"One80\" last mile delivery insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 3,
+   "error": null,
+   "ms": 255
+  },
+  {
+   "source_id": "bing:\"Specialty Program Group\" transportation",
+   "name": "Bing News: \"Specialty Program Group\" transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 204
+  },
+  {
+   "source_id": "bing:\"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "name": "Bing News: \"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 272
+  },
+  {
+   "source_id": "bing:\"HDVI\" insurance",
+   "name": "Bing News: \"HDVI\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 230
+  },
+  {
+   "source_id": "bing:\"Cover Whale\"",
+   "name": "Bing News: \"Cover Whale\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 239
+  },
+  {
+   "source_id": "bing:\"InShare\" insurance delivery",
+   "name": "Bing News: \"InShare\" insurance delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 238
+  },
+  {
+   "source_id": "bing:\"TrueNorth\" final mile insurance",
+   "name": "Bing News: \"TrueNorth\" final mile insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 231
+  },
+  {
+   "source_id": "bing:\"Asero\" insurance transportation",
+   "name": "Bing News: \"Asero\" insurance transportation",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 170
+  },
+  {
+   "source_id": "bing:Amazon \"delivery service partner\" insurance",
+   "name": "Bing News: Amazon \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 242
+  },
+  {
+   "source_id": "bing:\"last-mile delivery\" insurance",
+   "name": "Bing News: \"last-mile delivery\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 291
+  },
+  {
+   "source_id": "bing:\"delivery fleet\" insurance launch",
+   "name": "Bing News: \"delivery fleet\" insurance launch",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 230
+  },
+  {
+   "source_id": "bing:\"delivery service partner\" insurance",
+   "name": "Bing News: \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 226
+  },
+  {
+   "source_id": "bing:gig delivery drivers \"commercial auto\" insurance",
+   "name": "Bing News: gig delivery drivers \"commercial auto\" insurance",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 223
+  },
+  {
+   "source_id": "bing:insurtech \"commercial auto\" funding",
+   "name": "Bing News: insurtech \"commercial auto\" funding",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 234
+  },
+  {
+   "source_id": "bing:telematics insurance fleet MGA",
+   "name": "Bing News: telematics insurance fleet MGA",
+   "kind": "search",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 262
+  },
+  {
+   "source_id": "bing:\"commercial auto\" insurance rates",
+   "name": "Bing News: \"commercial auto\" insurance rates",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 229
+  },
+  {
+   "source_id": "bing:\"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "name": "Bing News: \"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 190
+  },
+  {
+   "source_id": "bing:\"tort reform\" trucking OR delivery",
+   "name": "Bing News: \"tort reform\" trucking OR delivery",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 210
+  },
+  {
+   "source_id": "bing:Amazon DSP delivery contractors",
+   "name": "Bing News: Amazon DSP delivery contractors",
+   "kind": "search",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 247
+  },
+  {
+   "source_id": "bing:parcel delivery volumes",
+   "name": "Bing News: parcel delivery volumes",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 204
+  },
+  {
+   "source_id": "bing:\"commercial auto\" market outlook report",
+   "name": "Bing News: \"commercial auto\" market outlook report",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 201
+  },
+  {
+   "source_id": "bing:last-mile delivery market report",
+   "name": "Bing News: last-mile delivery market report",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 171
+  },
+  {
+   "source_id": "bing:tariffs freight trucking costs",
+   "name": "Bing News: tariffs freight trucking costs",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 172
+  },
+  {
+   "source_id": "bing:FMCSA insurance minimum",
+   "name": "Bing News: FMCSA insurance minimum",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 197
+  },
+  {
+   "source_id": "bing:delivery driver independent contractor law",
+   "name": "Bing News: delivery driver independent contractor law",
+   "kind": "search",
+   "status": "ok",
+   "items": 9,
+   "error": null,
+   "ms": 247
+  },
+  {
+   "source_id": "fedreg:motor carrier insurance",
+   "name": "Federal Register: motor carrier insurance",
+   "kind": "api",
+   "status": "ok",
+   "items": 7,
+   "error": null,
+   "ms": 327
+  },
+  {
+   "source_id": "fedreg:financial responsibility motor carriers",
+   "name": "Federal Register: financial responsibility motor carriers",
+   "kind": "api",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 312
+  },
+  {
+   "source_id": "fedreg:FMCSA delivery",
+   "name": "Federal Register: FMCSA delivery",
+   "kind": "api",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 266
+  },
+  {
+   "source_id": "sec:\"last-mile delivery\" \"commercial auto\"",
+   "name": "SEC EDGAR: \"last-mile delivery\" \"commercial auto\"",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "sec:\"delivery service partners\" insurance",
+   "name": "SEC EDGAR: \"delivery service partners\" insurance",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "page:one80_lastmile",
+   "name": "Page watch: One80 Last Mile Delivery program",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 1653
+  },
+  {
+   "source_id": "page:progressive_proview",
+   "name": "Page watch: Progressive Snapshot ProView",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 637
+  },
+  {
+   "source_id": "page:bbrown_lastmile",
+   "name": "Page watch: Brown & Brown last/final-mile page",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 239
+  },
+  {
+   "source_id": "page:truenorth_finalmile",
+   "name": "Page watch: TrueNorth Final Mile",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 1077
+  },
+  {
+   "source_id": "page:asero_transport",
+   "name": "Page watch: Asero Transportation programs",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 398
+  },
+  {
+   "source_id": "page:marsh_dsp",
+   "name": "Page watch: Marsh Amazon DSP insurance",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 807
+  },
+  {
+   "source_id": "page:inshare_geotab",
+   "name": "Page watch: InShare on Geotab Marketplace",
+   "kind": "page",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 878
+  }
+ ],
+ "llm_usage": {
+  "input_tokens": 3418,
+  "output_tokens": 2402,
+  "calls": 2,
+  "errors": 0,
+  "provider": "gemini",
+  "by_model": {
+   "gemini-flash-latest": 2
+  }
+ },
+ "llm_errors": [],
+ "new": [
+  {
+   "id": "ev_17b1f10b8e04",
+   "title": "Amazon Maps NYC Network Shakeup If Delivery Protection Act Passes",
+   "url": "https://www.msn.com/en-us/news/other/amazon-maps-nyc-network-shakeup-if-delivery-protection-act-passes/ar-AA2iTowx",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 3,
+   "last_mile_fit": 0.8,
+   "summary": "Amazon drafted contingency plans impacting at least 11 NYC-area facilities if the local Delivery Protection Act passes.",
+   "evidence_quote": "Amazon's preliminary \"Project Onyx\" plan, which said the legislation could impact least 11 NYC-area facilities.",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Facility restructuring could alter Amazon DSP routes and delivery volumes in NYC, requiring flexible underwriting models for local contractors.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-04T13:40:51Z",
+   "date_known": true,
+   "first_seen": "2026-12-05T09:50:37Z",
+   "first_run": "2026-12-05T09-50-37Z",
+   "last_seen": "2026-12-05T09:50:37Z",
+   "last_updated_run": "2026-12-05T09-50-37Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "competitor_move",
+   "fingerprints": [
+    "17b1f10b8e04"
+   ],
+   "sources": [
+    {
+     "url": "https://www.msn.com/en-us/news/other/amazon-maps-nyc-network-shakeup-if-delivery-protection-act-passes/ar-AA2iTowx",
+     "publisher": "Sourcing Journal on MSN",
+     "publisher_key": "sourcing journal on msn",
+     "published": "2026-12-04T13:40:51Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "Amazon \"delivery service partner\" insurance"
+    }
+   ],
+   "best_tier": 3,
+   "score": 63.3,
+   "age_days": 0.8,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.92,
+    "last_mile_fit": 0.8
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_8e3de7a4cdbd",
+   "title": "Trucking's common enemy: Inflated insurance, fuel unite owner-ops and fleets",
+   "url": "https://www.overdriveonline.com/overdrive-extra/article/16580009/truckings-common-enemies-inflated-insurance-fuel-costs",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "tailwind",
+   "materiality": 3,
+   "last_mile_fit": 0.4,
+   "summary": "Fleets and owner-operators face severe cost pressures from fuel and inflated insurance premiums, seeking ways to combat renewal hikes.",
+   "evidence_quote": "Inflated insurance, fuel unite owner-ops and fleets",
+   "companies": [],
+   "implication": "High auto insurance costs create strong broker demand for telematics-driven MGAs that offer competitive rates to well-managed fleets.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-04T10:55:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-05T09:50:37Z",
+   "first_run": "2026-12-05T09-50-37Z",
+   "last_seen": "2026-12-05T09:50:37Z",
+   "last_updated_run": "2026-12-05T09-50-37Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "8e3de7a4cdbd"
+   ],
+   "sources": [
+    {
+     "url": "https://www.overdriveonline.com/overdrive-extra/article/16580009/truckings-common-enemies-inflated-insurance-fuel-costs",
+     "publisher": "Overdrive",
+     "publisher_key": "overdrive",
+     "published": "2026-12-04T10:55:00Z",
+     "tier": 2,
+     "source_id": "bing_news",
+     "query": "\"commercial auto\" insurance rates"
+    }
+   ],
+   "best_tier": 2,
+   "score": 62.9,
+   "age_days": 1.0,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 2,
+    "recency": 0.91,
+    "last_mile_fit": 0.4
+   },
+   "verification": "Reported",
+   "confidence": "Medium",
+   "confidence_reason": "trade press, single source"
+  },
+  {
+   "id": "ev_55044d82a8a7",
+   "title": "Owner-Operator Classification Changes Again: What Tank Fleets Need to Understand",
+   "url": "https://tanktransport.com/2026/12/owner-operator-classification-rules/",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 3,
+   "last_mile_fit": 0.5,
+   "summary": "New federal independent contractor classification rules and state standards for owner-operators take effect in January 2027.",
+   "evidence_quote": "Owner-operator classification rules change January 22, 2027. Examine the new federal test",
+   "companies": [],
+   "implication": "Contractor classification shifts impact gig delivery platforms and courier fleets, altering worker compensation and auto liability exposures.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-04T12:56:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-05T09:50:37Z",
+   "first_run": "2026-12-05T09-50-37Z",
+   "last_seen": "2026-12-05T09:50:37Z",
+   "last_updated_run": "2026-12-05T09-50-37Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "55044d82a8a7"
+   ],
+   "sources": [
+    {
+     "url": "https://tanktransport.com/2026/12/owner-operator-classification-rules/",
+     "publisher": "Tank Transport",
+     "publisher_key": "tank transport",
+     "published": "2026-12-04T12:56:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "delivery driver independent contractor law"
+    }
+   ],
+   "best_tier": 3,
+   "score": 60.3,
+   "age_days": 0.9,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.92,
+    "last_mile_fit": 0.5
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_55817d0bd695",
+   "title": "State Police urging drivers, especially truckers, to watch for staged crashes",
+   "url": "https://spectrumlocalnews.com/nys/capital-region/news/2026/12/04/staged-crash-insurance-scam-fraud",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "tailwind",
+   "materiality": 3,
+   "last_mile_fit": 0.4,
+   "summary": "State police warn truckers about staged crashes as carriers reported tens of thousands of suspected motor insurance fraud cases to state regulators.",
+   "evidence_quote": "Insurance carriers reported 43,811 incidents of suspected motor insurance fraud to the state Department of Financial Services last year.",
+   "companies": [],
+   "implication": "Staged crash fraud elevates loss costs; Nirvana's telematics and video capabilities can protect urban last-mile fleets against fraudulent liability claims.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-04T18:53:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-05T09:50:37Z",
+   "first_run": "2026-12-05T09-50-37Z",
+   "last_seen": "2026-12-05T09:50:37Z",
+   "last_updated_run": "2026-12-05T09-50-37Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "55817d0bd695"
+   ],
+   "sources": [
+    {
+     "url": "https://spectrumlocalnews.com/nys/capital-region/news/2026/12/04/staged-crash-insurance-scam-fraud",
+     "publisher": "Spectrum News",
+     "publisher_key": "spectrum news",
+     "published": "2026-12-04T18:53:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"commercial auto\" insurance rates"
+    }
+   ],
+   "best_tier": 3,
+   "score": 59.6,
+   "age_days": 0.6,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.94,
+    "last_mile_fit": 0.4
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_b0fad87425e1",
+   "title": "Drivers contracted by Amazon worry Delivery Protection Act could mean end of livelihood",
+   "url": "https://longisland.news12.com/2026/11/30/drivers-contracted-by-amazon-worry-delivery-protection-act-could-mean-end-of-livelihood/2niMbfCu6O9zvcKV4stDnS",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 3,
+   "last_mile_fit": 0.9,
+   "summary": "Amazon delivery drivers in the Bronx express concern that the NYC Council's Delivery Protection Act could threaten contractor operations.",
+   "evidence_quote": "Drivers contracted by Amazon worry Delivery Protection Act could mean end of livelihood",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Watch NYC municipal labor regulations closely as they could disrupt DSP fleet sizes, operations, and insurable exposures in major urban corridors.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-11-30T09:25:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-05T09:50:37Z",
+   "first_run": "2026-12-05T09-50-37Z",
+   "last_seen": "2026-12-05T09:50:37Z",
+   "last_updated_run": "2026-12-05T09-50-37Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "competitor_move",
+   "fingerprints": [
+    "b0fad87425e1"
+   ],
+   "sources": [
+    {
+     "url": "https://longisland.news12.com/2026/11/30/drivers-contracted-by-amazon-worry-delivery-protection-act-could-mean-end-of-livelihood/2niMbfCu6O9zvcKV4stDnS",
+     "publisher": "News 12 Long Island",
+     "publisher_key": "news 12 long island",
+     "published": "2026-11-30T09:25:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"One80\" last mile delivery insurance"
+    }
+   ],
+   "best_tier": 3,
+   "score": 59.6,
+   "age_days": 5.0,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.61,
+    "last_mile_fit": 0.9
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_223526cc9696",
+   "title": "Broker transparency rule out of OMB review, heads toward release",
+   "url": "https://www.freightwaves.com/news/broker-transparency-rule-out-of-omb-review-heads-toward-release",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.2,
+   "summary": "FMCSA's broker transparency rule cleared OMB review and moves closer to release, potentially establishing consequential disclosure standards for freight brokers.",
+   "evidence_quote": "final rule on broker transparency has cleared its last hurdle before being revealed to the industry",
+   "companies": [
+    "FMCSA"
+   ],
+   "implication": "Context only; primarily impacts freight brokerage rather than dedicated last-mile parcel networks.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-05T00:30:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-05T09:50:37Z",
+   "first_run": "2026-12-05T09-50-37Z",
+   "last_seen": "2026-12-05T09:50:37Z",
+   "last_updated_run": "2026-12-05T09-50-37Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": null,
+   "fingerprints": [
+    "223526cc9696"
+   ],
+   "sources": [
+    {
+     "url": "https://www.freightwaves.com/news/broker-transparency-rule-out-of-omb-review-heads-toward-release",
+     "publisher": "FreightWaves",
+     "publisher_key": "freightwaves",
+     "published": "2026-12-05T00:30:00Z",
+     "tier": 2,
+     "source_id": "freightwaves",
+     "query": null
+    }
+   ],
+   "best_tier": 2,
+   "score": 53.7,
+   "age_days": 0.4,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 2,
+    "recency": 0.96,
+    "last_mile_fit": 0.2
+   },
+   "verification": "Reported",
+   "confidence": "Medium",
+   "confidence_reason": "trade press, single source"
+  }
+ ],
+ "updated": [
+  {
+   "id": "ev_449228efef16",
+   "title": "I'd like Waymo Florida opportunities for autonomous rideshares | Opinion",
+   "url": "https://bearswire.usatoday.com/story/opinion/columnists/laurence-reisman/2026/12/03/i-tried-two-self-driving-taxis-heres-what-theyre-good-for/93021328007/",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.3,
+   "summary": "Opinion piece discusses Waymo autonomous rideshare operations across Florida major cities.",
+   "evidence_quote": "I'd like Waymo Florida opportunities for autonomous rideshares",
+   "companies": [
+    "Waymo"
+   ],
+   "implication": "Context only",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-03T02:03:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-04T21:39:28Z",
+   "first_run": "2026-12-04T21-39-28Z",
+   "last_seen": "2026-12-05T09:50:37Z",
+   "last_updated_run": "2026-12-05T09-50-37Z",
+   "update_note": "New corroborating source: USA TODAY",
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "competitor_move",
+   "fingerprints": [
+    "449228efef16"
+   ],
+   "sources": [
+    {
+     "url": "https://bearswire.usatoday.com/story/opinion/columnists/laurence-reisman/2026/12/03/i-tried-two-self-driving-taxis-heres-what-theyre-good-for/93021328007/",
+     "publisher": "Bears Wire",
+     "publisher_key": "bears wire",
+     "published": "2026-12-03T02:03:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"LEEO\" insurance OR \"Fairmatic\""
+    },
+    {
+     "url": "https://www.usatoday.com/story/opinion/columnists/laurence-reisman/2026/12/03/i-tried-two-self-driving-taxis-heres-what-theyre-good-for/93021328007/",
+     "publisher": "USA TODAY",
+     "publisher_key": "usa today",
+     "published": "2026-12-03T02:03:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"LEEO\" insurance OR \"Fairmatic\""
+    }
+   ],
+   "best_tier": 3,
+   "score": 51.4,
+   "age_days": 2.3,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.79,
+    "last_mile_fit": 0.3
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "general news, 2 independent publishers"
+  }
+ ],
+ "late_discoveries": [],
+ "quarantine": [],
+ "decisions": [
+  {
+   "title": "Broker transparency rule out of OMB review, heads toward release",
+   "url": "https://www.freightwaves.com/news/broker-transparency-rule-out-of-omb-review-heads-toward-release",
+   "publisher": "FreightWaves",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "final rule on broker transparency has cleared its last hurdle before being revealed to the industry",
+   "note": "Context only; primarily impacts freight brokerage rather than dedicated last-mile parcel networks."
+  },
+  {
+   "title": "State Police urging drivers, especially truckers, to watch for staged crashes",
+   "url": "https://spectrumlocalnews.com/nys/capital-region/news/2026/12/04/staged-crash-insurance-scam-fraud",
+   "publisher": "Spectrum News",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Insurance carriers reported 43,811 incidents of suspected motor insurance fraud to the state Department of Financial Services last year.",
+   "note": "Staged crash fraud elevates loss costs; Nirvana's telematics and video capabilities can protect urban last-mile fleets against fraudulent liability claims."
+  },
+  {
+   "title": "Brown holds off Bryant in a thriller, 67-64",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/brown-holds-off-bryant-thriller-033422118.html",
+   "publisher": "Yahoo Sports",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Brown defeated Bryant 67-64 on Friday night to win their third straight win",
+   "note": "College basketball game coverage between Brown and Bryant."
+  },
+  {
+   "title": "FACT FOCUS: A look at Trump’s misleading claims as he renews calls to build the Keystone XL pipeline",
+   "url": "https://apnews.com/article/trump-keystone-xl-jobs-biden-4425fd1cfe9052b5f2fa6ee5569cac3b",
+   "publisher": "Associated Press News",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "President Donald Trump used the signing of a bill to speed up major energy projects",
+   "note": "Fact-checking claims regarding energy project legislation and the Keystone XL pipeline."
+  },
+  {
+   "title": "Auburn Coach Alex Golesh Sends Message on Byrum Brown Return",
+   "url": "https://sports.yahoo.com/college-football/articles/auburn-coach-alex-golesh-sends-222341670.html",
+   "publisher": "Yahoo Sports",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Auburn Coach Alex Golesh Sends Message on Byrum Brown Return",
+   "note": "College football report regarding quarterback eligibility."
+  },
+  {
+   "title": "Amazon Maps NYC Network Shakeup If Delivery Protection Act Passes",
+   "url": "https://www.msn.com/en-us/news/other/amazon-maps-nyc-network-shakeup-if-delivery-protection-act-passes/ar-AA2iTowx",
+   "publisher": "Sourcing Journal on MSN",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Amazon's preliminary \"Project Onyx\" plan, which said the legislation could impact least 11 NYC-area facilities.",
+   "note": "Facility restructuring could alter Amazon DSP routes and delivery volumes in NYC, requiring flexible underwriting models for local contractors."
+  },
+  {
+   "title": "Owner-Operator Classification Changes Again: What Tank Fleets Need to Understand",
+   "url": "https://tanktransport.com/2026/12/owner-operator-classification-rules/",
+   "publisher": "Tank Transport",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Owner-operator classification rules change January 22, 2027. Examine the new federal test",
+   "note": "Contractor classification shifts impact gig delivery platforms and courier fleets, altering worker compensation and auto liability exposures."
+  },
+  {
+   "title": "Trucking's common enemy: Inflated insurance, fuel unite owner-ops and fleets",
+   "url": "https://www.overdriveonline.com/overdrive-extra/article/16580009/truckings-common-enemies-inflated-insurance-fuel-costs",
+   "publisher": "Overdrive",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Inflated insurance, fuel unite owner-ops and fleets",
+   "note": "High auto insurance costs create strong broker demand for telematics-driven MGAs that offer competitive rates to well-managed fleets."
+  },
+  {
+   "title": "Hunter slapped with gun charge after illegal deer baiting investigation in Orange County",
+   "url": "https://www.msn.com/en-us/news/other/hunter-slapped-with-gun-charge-after-illegal-deer-baiting-investigation-in-orange-county/ar-AA2iSTea",
+   "publisher": "Daily Voice on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "complaint about illegal deer hunting in Orange County led to the arrest of a hunter",
+   "note": "Arrest of a hunter over firearm possession during an illegal deer baiting inquiry."
+  },
+  {
+   "title": "Was John Brown a Crusader Against Slavery?",
+   "url": "https://mises.org/friday-philosophy/was-john-brown-crusader-against-slavery",
+   "publisher": "Mises Institute",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Was John Brown a Crusader Against Slavery?",
+   "note": "Historical analysis regarding abolitionist John Brown."
+  },
+  {
+   "title": "Montra Electric becomes the First and Fastest Indian Brand To Roll Out 1,000 Electric Heavy-Duty Trucks",
+   "url": "https://www.thehansindia.com/auto/montra-electric-becomes-the-first-and-fastest-indian-brand-to-roll-out-1000-electric-heavy-duty-trucks-1148480",
+   "publisher": "The Hans India",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Montra Electric becomes the First and Fastest Indian Brand To Roll Out 1,000 Electric Heavy-Duty Trucks",
+   "note": "Indian manufacturer Montra Electric rolled out 1,000 electric heavy-duty commercial trucks."
+  },
+  {
+   "title": "Need fantasy football lineup advice? Join our live Q&A, noon ET",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/50675257/fantasy-football-start-sit-lineup-advice-week-13",
+   "publisher": "ESPN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Need fantasy football lineup advice?",
+   "note": "Promotional note for a live fantasy football Q&A session."
+  },
+  {
+   "title": "Admite que robó una rueda de vehículo lunar y la ofreció en Facebook Marketplace",
+   "url": "https://www.telemundo47.com/noticias/eeuu/excontratista-nasa-admite-que-robo-rueda-vehiculo-lunar-ofrecio-venta-facebook-marketplace/2669460/",
+   "publisher": "Telemundo 47",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Admite que robó una rueda de vehículo lunar",
+   "note": "Former NASA contractor pleaded guilty to stealing a lunar vehicle wheel."
+  },
+  {
+   "title": "Inside Amazon delivery station as crews sort, load and ship 75,000 items daily",
+   "url": "https://wwmt.com/news/local/inside-amazon-delivery-station-as-crews-sort-load-and-ship-75000-items-daily",
+   "publisher": "WWMT",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Inside Amazon delivery station as crews sort, load and ship 75,000 items daily",
+   "note": "Local station profile highlighting package sorting operations inside an Amazon delivery facility."
+  },
+  {
+   "title": "Could AI lawsuits expose D&O’s pricing problem?",
+   "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/could-ai-lawsuits-expose-dandos-pricing-problem-599798.aspx",
+   "publisher": "Insurance Business America",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Could AI lawsuits expose D&O’s pricing problem?",
+   "note": "Analysis of how potential artificial intelligence litigation creates pricing challenges for directors and officers liability lines."
+  },
+  {
+   "title": "Drivers contracted by Amazon worry Delivery Protection Act could mean end of livelihood",
+   "url": "https://longisland.news12.com/2026/11/30/drivers-contracted-by-amazon-worry-delivery-protection-act-could-mean-end-of-livelihood/2niMbfCu6O9zvcKV4stDnS",
+   "publisher": "News 12 Long Island",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Drivers contracted by Amazon worry Delivery Protection Act could mean end of livelihood",
+   "note": "Watch NYC municipal labor regulations closely as they could disrupt DSP fleet sizes, operations, and insurable exposures in major urban corridors."
+  }
+ ],
+ "digest": "- Fleets face severe pressure from inflated insurance renewals, driving strong broker appetite for telematics-based MGAs that can offer competitive, risk-differentiated pricing"
+}
