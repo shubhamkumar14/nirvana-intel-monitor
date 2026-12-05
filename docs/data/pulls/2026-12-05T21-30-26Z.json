@@ -1,0 +1,1653 @@
+{
+ "run_id": "2026-12-05T21-30-26Z",
+ "run_url": "https://github.com/shubhamkumar14/nirvana-intel-monitor/actions/runs/47571544619",
+ "trigger": "schedule",
+ "repo": "shubhamkumar14/nirvana-intel-monitor",
+ "date": "2026-12-05",
+ "started": "2026-12-05T21:30:26Z",
+ "duration_s": 394.6,
+ "baseline": false,
+ "previous_run": "2026-12-05T09-50-37Z",
+ "previous_started": "2026-12-05T09:50:37Z",
+ "classifier": "llm",
+ "model": "gemini:gemini-flash-latest",
+ "counts": {
+  "raw": 377,
+  "unique": 361,
+  "known_skipped": 316,
+  "attached_existing": 1,
+  "prefiltered_out": 8,
+  "too_old": 0,
+  "deferred": 0,
+  "classified": 36,
+  "irrelevant": 24,
+  "quarantined": 0,
+  "new_events": 12,
+  "updated_events": 1,
+  "late_discoveries": 0,
+  "classifier_errors": 0,
+  "new_source_baseline": 0
+ },
+ "evals": {
+  "source_success_rate": 0.958,
+  "verification_pass_rate": 1.0,
+  "date_coverage": 1.0,
+  "median_age_days_new": 0.9,
+  "dedup_ratio": 0.9,
+  "relevance_rate": 0.333
+ },
+ "health": [
+  {
+   "source_id": "insurancejournal",
+   "name": "Insurance Journal",
+   "kind": "rss",
+   "status": "ok",
+   "items": 30,
+   "error": null,
+   "ms": 340
+  },
+  {
+   "source_id": "carriermanagement",
+   "name": "Carrier Management",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 384
+  },
+  {
+   "source_id": "supplychaindive",
+   "name": "Supply Chain Dive",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 85
+  },
+  {
+   "source_id": "freightwaves",
+   "name": "FreightWaves",
+   "kind": "rss",
+   "status": "ok",
+   "items": 56,
+   "error": null,
+   "ms": 159
+  },
+  {
+   "source_id": "prn_insurance",
+   "name": "PR Newswire - Insurance",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 179
+  },
+  {
+   "source_id": "techcrunch",
+   "name": "TechCrunch",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 55
+  },
+  {
+   "source_id": "reinsurancenews",
+   "name": "Reinsurance News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 256
+  },
+  {
+   "source_id": "repairerdriven",
+   "name": "Repairer Driven News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 111
+  },
+  {
+   "source_id": "artemis",
+   "name": "Artemis",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 151
+  },
+  {
+   "source_id": "bing:\"LEEO\" insurance OR \"Fairmatic\"",
+   "name": "Bing News: \"LEEO\" insurance OR \"Fairmatic\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 6,
+   "error": null,
+   "ms": 243
+  },
+  {
+   "source_id": "bing:Progressive \"commercial auto\"",
+   "name": "Bing News: Progressive \"commercial auto\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 3,
+   "error": null,
+   "ms": 168
+  },
+  {
+   "source_id": "bing:\"One80\" last mile delivery insurance",
+   "name": "Bing News: \"One80\" last mile delivery insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 3,
+   "error": null,
+   "ms": 149
+  },
+  {
+   "source_id": "bing:\"Specialty Program Group\" transportation",
+   "name": "Bing News: \"Specialty Program Group\" transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 149
+  },
+  {
+   "source_id": "bing:\"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "name": "Bing News: \"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 161
+  },
+  {
+   "source_id": "bing:\"HDVI\" insurance",
+   "name": "Bing News: \"HDVI\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 149
+  },
+  {
+   "source_id": "bing:\"Cover Whale\"",
+   "name": "Bing News: \"Cover Whale\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 166
+  },
+  {
+   "source_id": "bing:\"InShare\" insurance delivery",
+   "name": "Bing News: \"InShare\" insurance delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 3,
+   "error": null,
+   "ms": 159
+  },
+  {
+   "source_id": "bing:\"TrueNorth\" final mile insurance",
+   "name": "Bing News: \"TrueNorth\" final mile insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 195
+  },
+  {
+   "source_id": "bing:\"Asero\" insurance transportation",
+   "name": "Bing News: \"Asero\" insurance transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 164
+  },
+  {
+   "source_id": "bing:Amazon \"delivery service partner\" insurance",
+   "name": "Bing News: Amazon \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 162
+  },
+  {
+   "source_id": "bing:\"last-mile delivery\" insurance",
+   "name": "Bing News: \"last-mile delivery\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 174
+  },
+  {
+   "source_id": "bing:\"delivery fleet\" insurance launch",
+   "name": "Bing News: \"delivery fleet\" insurance launch",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 181
+  },
+  {
+   "source_id": "bing:\"delivery service partner\" insurance",
+   "name": "Bing News: \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 178
+  },
+  {
+   "source_id": "bing:gig delivery drivers \"commercial auto\" insurance",
+   "name": "Bing News: gig delivery drivers \"commercial auto\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 228
+  },
+  {
+   "source_id": "bing:insurtech \"commercial auto\" funding",
+   "name": "Bing News: insurtech \"commercial auto\" funding",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 140
+  },
+  {
+   "source_id": "bing:telematics insurance fleet MGA",
+   "name": "Bing News: telematics insurance fleet MGA",
+   "kind": "search",
+   "status": "ok",
+   "items": 9,
+   "error": null,
+   "ms": 147
+  },
+  {
+   "source_id": "bing:\"commercial auto\" insurance rates",
+   "name": "Bing News: \"commercial auto\" insurance rates",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 258
+  },
+  {
+   "source_id": "bing:\"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "name": "Bing News: \"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 154
+  },
+  {
+   "source_id": "bing:\"tort reform\" trucking OR delivery",
+   "name": "Bing News: \"tort reform\" trucking OR delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 157
+  },
+  {
+   "source_id": "bing:Amazon DSP delivery contractors",
+   "name": "Bing News: Amazon DSP delivery contractors",
+   "kind": "search",
+   "status": "ok",
+   "items": 7,
+   "error": null,
+   "ms": 155
+  },
+  {
+   "source_id": "bing:parcel delivery volumes",
+   "name": "Bing News: parcel delivery volumes",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 165
+  },
+  {
+   "source_id": "bing:\"commercial auto\" market outlook report",
+   "name": "Bing News: \"commercial auto\" market outlook report",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 202
+  },
+  {
+   "source_id": "bing:last-mile delivery market report",
+   "name": "Bing News: last-mile delivery market report",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 188
+  },
+  {
+   "source_id": "bing:tariffs freight trucking costs",
+   "name": "Bing News: tariffs freight trucking costs",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 185
+  },
+  {
+   "source_id": "bing:FMCSA insurance minimum",
+   "name": "Bing News: FMCSA insurance minimum",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 257
+  },
+  {
+   "source_id": "bing:delivery driver independent contractor law",
+   "name": "Bing News: delivery driver independent contractor law",
+   "kind": "search",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 172
+  },
+  {
+   "source_id": "fedreg:motor carrier insurance",
+   "name": "Federal Register: motor carrier insurance",
+   "kind": "api",
+   "status": "ok",
+   "items": 7,
+   "error": null,
+   "ms": 81
+  },
+  {
+   "source_id": "fedreg:financial responsibility motor carriers",
+   "name": "Federal Register: financial responsibility motor carriers",
+   "kind": "api",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 93
+  },
+  {
+   "source_id": "fedreg:FMCSA delivery",
+   "name": "Federal Register: FMCSA delivery",
+   "kind": "api",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 155
+  },
+  {
+   "source_id": "sec:\"last-mile delivery\" \"commercial auto\"",
+   "name": "SEC EDGAR: \"last-mile delivery\" \"commercial auto\"",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "sec:\"delivery service partners\" insurance",
+   "name": "SEC EDGAR: \"delivery service partners\" insurance",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "page:one80_lastmile",
+   "name": "Page watch: One80 Last Mile Delivery program",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 1433
+  },
+  {
+   "source_id": "page:progressive_proview",
+   "name": "Page watch: Progressive Snapshot ProView",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 547
+  },
+  {
+   "source_id": "page:bbrown_lastmile",
+   "name": "Page watch: Brown & Brown last/final-mile page",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 140
+  },
+  {
+   "source_id": "page:truenorth_finalmile",
+   "name": "Page watch: TrueNorth Final Mile",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 403
+  },
+  {
+   "source_id": "page:asero_transport",
+   "name": "Page watch: Asero Transportation programs",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 195
+  },
+  {
+   "source_id": "page:marsh_dsp",
+   "name": "Page watch: Marsh Amazon DSP insurance",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 438
+  },
+  {
+   "source_id": "page:inshare_geotab",
+   "name": "Page watch: InShare on Geotab Marketplace",
+   "kind": "page",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 898
+  }
+ ],
+ "llm_usage": {
+  "input_tokens": 10524,
+  "output_tokens": 8308,
+  "calls": 5,
+  "errors": 0,
+  "provider": "gemini",
+  "by_model": {
+   "gemini-flash-latest": 5
+  }
+ },
+ "llm_errors": [],
+ "new": [
+  {
+   "id": "ev_d47fb06110bb",
+   "title": "The 59% Volume Cut Behind UniUni's $1 Billion Reversal",
+   "url": "https://www.ainvest.com/news/the-59-percent-volume-cut-behind-uniunis-1-billion-reversal-2612/",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 3,
+   "last_mile_fit": 0.8,
+   "summary": "Last-mile courier UniUni reported a $98.8M quarterly net loss and projected daily parcel volume to drop 59% by March 2027.",
+   "evidence_quote": "UniUni’s Q1 2026 net loss hit $98.8M on $191.5M revenue, and its filing projected daily volume falling 59% to 400,000",
+   "companies": [
+    "UniUni"
+   ],
+   "implication": "Sharp volume declines at emerging parcel carriers reduce fleet exposure units, putting financial pressure on regional courier fleets and contractor payrolls.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-04T20:53:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-05T21:30:26Z",
+   "first_run": "2026-12-05T21-30-26Z",
+   "last_seen": "2026-12-05T21:30:26Z",
+   "last_updated_run": "2026-12-05T21-30-26Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "d47fb06110bb"
+   ],
+   "sources": [
+    {
+     "url": "https://www.ainvest.com/news/the-59-percent-volume-cut-behind-uniunis-1-billion-reversal-2612/",
+     "publisher": "ainvest",
+     "publisher_key": "ainvest",
+     "published": "2026-12-04T20:53:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "parcel delivery volumes"
+    }
+   ],
+   "best_tier": 3,
+   "score": 63.1,
+   "age_days": 1.0,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.9,
+    "last_mile_fit": 0.8
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_89549146eef0",
+   "title": "FedEx to shut 9 more facilities, affecting nearly 700 workers",
+   "url": "https://www.thestreet.com/employment/fedex-to-shut-9-more-facilities-affecting-nearly-700-workers",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 3,
+   "last_mile_fit": 0.7,
+   "summary": "FedEx is closing nine more facilities affecting 700 workers, bringing total station closures past 260 under its restructuring.",
+   "evidence_quote": "FedEx has already closed more than 260 stations as part of its sweeping restructuring, with more closures planned through 2027.",
+   "companies": [
+    "FedEx"
+   ],
+   "implication": "Station consolidations reshape FedEx ISP route contracts and fleet sizes, impacting local delivery vehicle counts and regional underwriting opportunities.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-05T07:33:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-05T21:30:26Z",
+   "first_run": "2026-12-05T21-30-26Z",
+   "last_seen": "2026-12-05T21:30:26Z",
+   "last_updated_run": "2026-12-05T21-30-26Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "89549146eef0"
+   ],
+   "sources": [
+    {
+     "url": "https://www.thestreet.com/employment/fedex-to-shut-9-more-facilities-affecting-nearly-700-workers",
+     "publisher": "TheStreet",
+     "publisher_key": "thestreet",
+     "published": "2026-12-05T07:33:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    }
+   ],
+   "best_tier": 3,
+   "score": 62.7,
+   "age_days": 0.6,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.94,
+    "last_mile_fit": 0.7
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_1b99473a7edc",
+   "title": "‘Union Town’ Trailer: New York City UPS, Amazon, And Delivery App Workers Fight For Fair Wages In Barbara Kopple’s Oscar Contender",
+   "url": "https://deadline.com/2026/12/union-town-trailer-exclusive-1237241526/",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.6,
+   "summary": "A trailer was released for 'Union Town,' a documentary focusing on NYC delivery workers from UPS, Amazon, and apps organizing for better pay.",
+   "evidence_quote": "‘Union Town’ Trailer: New York City UPS, Amazon, And Delivery App Workers Fight For Fair Wages",
+   "companies": [
+    "UPS",
+    "Amazon"
+   ],
+   "implication": "Signals continued labor and worker classification scrutiny on delivery platforms, which could influence driver turnover and risk exposure.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-05T02:07:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-05T21:30:26Z",
+   "first_run": "2026-12-05T21-30-26Z",
+   "last_seen": "2026-12-05T21:30:26Z",
+   "last_updated_run": "2026-12-05T21-30-26Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "1b99473a7edc"
+   ],
+   "sources": [
+    {
+     "url": "https://deadline.com/2026/12/union-town-trailer-exclusive-1237241526/",
+     "publisher": "Deadline",
+     "publisher_key": "deadline",
+     "published": "2026-12-05T02:07:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    }
+   ],
+   "best_tier": 3,
+   "score": 53.3,
+   "age_days": 0.8,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.92,
+    "last_mile_fit": 0.6
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_00bed81b9c2a",
+   "title": "Rivian Set a Delivery Record, and It’s Only Going to Get Better",
+   "url": "https://www.fool.com/investing/2026/12/05/rivian-set-a-delivery-record-and-it-s-only-going-to-get-better/",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "tailwind",
+   "materiality": 2,
+   "last_mile_fit": 0.4,
+   "summary": "Rivian achieved record third-quarter vehicle deliveries, with expectations for continuing delivery growth in upcoming quarters.",
+   "evidence_quote": "Investors didn't have long to celebrate record third-quarter deliveries before realizing the next few quarters would probably make those numbers a distant memory.",
+   "companies": [
+    "Rivian"
+   ],
+   "implication": "Fleet EV adoption in delivery vans alters physical damage severity and telematics data profiles for last-mile underwriting.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-05T07:30:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-05T21:30:26Z",
+   "first_run": "2026-12-05T21-30-26Z",
+   "last_seen": "2026-12-05T21:30:26Z",
+   "last_updated_run": "2026-12-05T21-30-26Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "00bed81b9c2a"
+   ],
+   "sources": [
+    {
+     "url": "https://www.fool.com/investing/2026/12/05/rivian-set-a-delivery-record-and-it-s-only-going-to-get-better/",
+     "publisher": "The Motley Fool",
+     "publisher_key": "the motley fool",
+     "published": "2026-12-05T07:30:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    }
+   ],
+   "best_tier": 3,
+   "score": 51.7,
+   "age_days": 0.6,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.94,
+    "last_mile_fit": 0.4
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_e60eabcc01eb",
+   "title": "Turning a Heavy-Duty Pickup Into a Hotshot Rig: The Specs, Weights and Paperwork That Matter",
+   "url": "https://newsroompanama.com/2026/12/05/turning-a-heavy-duty-pickup-into-a-hotshot-rig-the-specs-weights-and-paperwork-that-matter/",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.3,
+   "summary": "An overview of hotshot trucking outlines pickup specs, GVWR thresholds for CDLs, DOT registration, inspections, and insurance requirements.",
+   "evidence_quote": "how truck and trailer GVWR decide your CDL, and the DOT numbers, inspections and insurance that start once the truck earns money.",
+   "companies": [],
+   "implication": "Context only. Relevant to owner-operator commercial auto compliance, but hotshot operations differ from scheduled parcel last-mile delivery routes.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-05T08:40:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-05T21:30:26Z",
+   "first_run": "2026-12-05T21-30-26Z",
+   "last_seen": "2026-12-05T21:30:26Z",
+   "last_updated_run": "2026-12-05T21-30-26Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "e60eabcc01eb"
+   ],
+   "sources": [
+    {
+     "url": "https://newsroompanama.com/2026/12/05/turning-a-heavy-duty-pickup-into-a-hotshot-rig-the-specs-weights-and-paperwork-that-matter/",
+     "publisher": "Newsroom Panama",
+     "publisher_key": "newsroom panama",
+     "published": "2026-12-05T08:40:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "FMCSA insurance minimum"
+    }
+   ],
+   "best_tier": 3,
+   "score": 50.7,
+   "age_days": 0.5,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.95,
+    "last_mile_fit": 0.3
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_ac08e765ec51",
+   "title": "Seyond and Serve Robotics Collaborate to Advance Scalable Autonomous Delivery",
+   "url": "https://www.marketscreener.com/news/seyond-and-serve-robotics-collaborate-to-advance-scalable-autonomous-delivery-ce7851dcdd81f127",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.5,
+   "summary": "Seyond and Serve Robotics collaborated to integrate LiDAR technology for advancing scalable autonomous sidewalk delivery solutions.",
+   "evidence_quote": "Seyond and Serve Robotics Collaborate to Advance Scalable Autonomous Delivery",
+   "companies": [
+    "Serve Robotics"
+   ],
+   "implication": "Context only. Tracks long-term shift toward autonomous last-mile delivery, though sidestepping immediate cargo van and box truck fleet exposures.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-02T04:30:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-05T21:30:26Z",
+   "first_run": "2026-12-05T21-30-26Z",
+   "last_seen": "2026-12-05T21:30:26Z",
+   "last_updated_run": "2026-12-05T21-30-26Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "research",
+   "fingerprints": [
+    "ac08e765ec51"
+   ],
+   "sources": [
+    {
+     "url": "https://www.marketscreener.com/news/seyond-and-serve-robotics-collaborate-to-advance-scalable-autonomous-delivery-ce7851dcdd81f127",
+     "publisher": "MarketScreener",
+     "publisher_key": "marketscreener",
+     "published": "2026-12-02T04:30:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "last-mile delivery market report"
+    }
+   ],
+   "best_tier": 3,
+   "score": 48.9,
+   "age_days": 3.7,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.69,
+    "last_mile_fit": 0.5
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_2f823f6e8aa7",
+   "title": "Kiplinger business costs outlook: Mixed bag in 2027",
+   "url": "https://www.msn.com/en-us/money/economy/kiplinger-business-costs-outlook-mixed-bag-in-2027/ar-AA1Jx1hZ",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "tailwind",
+   "materiality": 2,
+   "last_mile_fit": 0.2,
+   "summary": "Kiplinger forecasts improving shipping and energy costs in 2027, offset by higher borrowing expenses and sustained high healthcare costs.",
+   "evidence_quote": "Energy and shipping costs will improve in 2027; borrowing costs will worsen",
+   "companies": [],
+   "implication": "Context only. Lower shipping and energy costs may aid delivery fleet operating margins, but general economic shifts provide broad macro backdrop.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-04T12:44:50Z",
+   "date_known": true,
+   "first_seen": "2026-12-05T21:30:26Z",
+   "first_run": "2026-12-05T21-30-26Z",
+   "last_seen": "2026-12-05T21:30:26Z",
+   "last_updated_run": "2026-12-05T21-30-26Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "2f823f6e8aa7"
+   ],
+   "sources": [
+    {
+     "url": "https://www.msn.com/en-us/money/economy/kiplinger-business-costs-outlook-mixed-bag-in-2027/ar-AA1Jx1hZ",
+     "publisher": "Kiplinger on MSN",
+     "publisher_key": "kiplinger on msn",
+     "published": "2026-12-04T12:44:50Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "tariffs freight trucking costs"
+    }
+   ],
+   "best_tier": 3,
+   "score": 48.6,
+   "age_days": 1.4,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.87,
+    "last_mile_fit": 0.2
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_b535a5067e1b",
+   "title": "Ryan Specialty: 3 key takeaways for long-term investors",
+   "url": "https://www.msn.com/en-us/money/other/ryan-specialty-3-key-takeaways-for-long-term-investors/ar-AA2iWuAK",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.1,
+   "summary": "Ryan Specialty uses AI-driven efficiency to buffer against commercial property rate declines heading into 2027.",
+   "evidence_quote": "AI-driven efficiency and shareholder returns could offer a buffer against persistent property rate declines heading into 2027.",
+   "companies": [
+    "Ryan Specialty"
+   ],
+   "implication": "Context only on wholesale broker market dynamics, with no specific commercial auto or last-mile insights.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-05T12:55:10Z",
+   "date_known": true,
+   "first_seen": "2026-12-05T21:30:26Z",
+   "first_run": "2026-12-05T21-30-26Z",
+   "last_seen": "2026-12-05T21:30:26Z",
+   "last_updated_run": "2026-12-05T21-30-26Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "b535a5067e1b"
+   ],
+   "sources": [
+    {
+     "url": "https://www.msn.com/en-us/money/other/ryan-specialty-3-key-takeaways-for-long-term-investors/ar-AA2iWuAK",
+     "publisher": "The Motley Fool on MSN",
+     "publisher_key": "the motley fool on msn",
+     "published": "2026-12-05T12:55:10Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"commercial auto\" insurance rates"
+    }
+   ],
+   "best_tier": 3,
+   "score": 47.0,
+   "age_days": 0.4,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.4,
+    "tier": 3,
+    "recency": 0.97,
+    "last_mile_fit": 0.1
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_1c1261418a96",
+   "title": "Descartes Ranked Leading Global Fleet Management Applications Provider",
+   "url": "https://www.theglobeandmail.com/investing/markets/stocks/DSGX-Q/pressreleases/9097337/descartes-ranked-leading-global-fleet-management-applications-provider/",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.3,
+   "summary": "Descartes was ranked as a leading global fleet management applications provider according to a Globe and Mail market update.",
+   "evidence_quote": "Descartes Ranked Leading Global Fleet Management Applications Provider",
+   "companies": [
+    "Descartes"
+   ],
+   "implication": "Context only. Relevant as potential telematics/fleet management integration or data partner for delivery fleet tracking.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-03T03:33:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-05T21:30:26Z",
+   "first_run": "2026-12-05T21-30-26Z",
+   "last_seen": "2026-12-05T21:30:26Z",
+   "last_updated_run": "2026-12-05T21-30-26Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "research",
+   "fingerprints": [
+    "1c1261418a96"
+   ],
+   "sources": [
+    {
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/DSGX-Q/pressreleases/9097337/descartes-ranked-leading-global-fleet-management-applications-provider/",
+     "publisher": "The Globe and Mail",
+     "publisher_key": "the globe and mail",
+     "published": "2026-12-03T03:33:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "last-mile delivery market report"
+    }
+   ],
+   "best_tier": 3,
+   "score": 45.9,
+   "age_days": 2.7,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.4,
+    "tier": 3,
+    "recency": 0.76,
+    "last_mile_fit": 0.3
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_913ddf53dc3a",
+   "title": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways",
+   "url": "https://www.freightwaves.com/news/borderlands-mexico-breaking-the-borders-digital-wall-could-transform-trucking-gateways",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 1,
+   "last_mile_fit": 0.0,
+   "summary": "A Texas A&M researcher proposes a binational customs agency to streamline US-Mexico truck inspections and data sharing.",
+   "evidence_quote": "Texas A&M researcher proposes binational customs agency to streamline truck inspections, share data and strengthen North American trade.",
+   "companies": [],
+   "implication": "Context only. Relates to cross-border heavy freight trucking rather than US domestic last-mile delivery fleets.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-05T12:53:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-05T21:30:26Z",
+   "first_run": "2026-12-05T21-30-26Z",
+   "last_seen": "2026-12-05T21:30:26Z",
+   "last_updated_run": "2026-12-05T21-30-26Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "913ddf53dc3a"
+   ],
+   "sources": [
+    {
+     "url": "https://www.freightwaves.com/news/borderlands-mexico-breaking-the-borders-digital-wall-could-transform-trucking-gateways",
+     "publisher": "FreightWaves",
+     "publisher_key": "freightwaves",
+     "published": "2026-12-05T12:53:00Z",
+     "tier": 2,
+     "source_id": "bing_news",
+     "query": "tariffs freight trucking costs"
+    }
+   ],
+   "best_tier": 2,
+   "score": 43.7,
+   "age_days": 0.4,
+   "score_parts": {
+    "materiality": 1,
+    "priority": 0.5,
+    "tier": 2,
+    "recency": 0.97,
+    "last_mile_fit": 0.0
+   },
+   "verification": "Reported",
+   "confidence": "Medium",
+   "confidence_reason": "trade press, single source"
+  },
+  {
+   "id": "ev_df72883a35b6",
+   "title": "It doesn't end with 'I just knew it.' What mistake did the delivery driver make when they used an apartment security code they learned from a drop-off delivery?",
+   "url": "https://note.com/lucid_beetle2583/n/nab5bfd39efd5?hl=en",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 1,
+   "last_mile_fit": 0.4,
+   "summary": "A delivery driver caused a security complaint by using an apartment door code learned during prior drop-off deliveries.",
+   "evidence_quote": "This is a case where someone who knew an apartment's security code from previous delivery work (primarily drop-off deliveries) used",
+   "companies": [],
+   "implication": "Context only regarding non-auto premises liability and operational protocol issues for couriers.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-04T19:34:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-05T21:30:26Z",
+   "first_run": "2026-12-05T21-30-26Z",
+   "last_seen": "2026-12-05T21:30:26Z",
+   "last_updated_run": "2026-12-05T21-30-26Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "df72883a35b6"
+   ],
+   "sources": [
+    {
+     "url": "https://note.com/lucid_beetle2583/n/nab5bfd39efd5?hl=en",
+     "publisher": "note",
+     "publisher_key": "note",
+     "published": "2026-12-04T19:34:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "delivery driver independent contractor law"
+    }
+   ],
+   "best_tier": 3,
+   "score": 43.0,
+   "age_days": 1.1,
+   "score_parts": {
+    "materiality": 1,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.9,
+    "last_mile_fit": 0.4
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_4abdaede0939",
+   "title": "Amazon’s $5 junk fee shouldn’t stop NYC",
+   "url": "https://www.nydailynews.com/2026/12/01/amazons-5-junk-fee-shouldnt-stop-nyc/",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 1,
+   "last_mile_fit": 0.2,
+   "summary": "An editorial criticizes Amazon over a purported five-dollar delivery fee affecting New York City customers during the holidays.",
+   "evidence_quote": "Amazon is giving New Yorkers another reason to question its promises of savings.",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Context only. Public debates over consumer delivery surcharges in NYC do not directly alter fleet underwriting risk.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-01T02:00:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-05T21:30:26Z",
+   "first_run": "2026-12-05T21-30-26Z",
+   "last_seen": "2026-12-05T21:30:26Z",
+   "last_updated_run": "2026-12-05T21-30-26Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "research",
+   "fingerprints": [
+    "4abdaede0939"
+   ],
+   "sources": [
+    {
+     "url": "https://www.nydailynews.com/2026/12/01/amazons-5-junk-fee-shouldnt-stop-nyc/",
+     "publisher": "New York Daily News",
+     "publisher_key": "new york daily news",
+     "published": "2026-12-01T02:00:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "last-mile delivery market report"
+    }
+   ],
+   "best_tier": 3,
+   "score": 36.8,
+   "age_days": 4.8,
+   "score_parts": {
+    "materiality": 1,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.62,
+    "last_mile_fit": 0.2
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  }
+ ],
+ "updated": [
+  {
+   "id": "ev_84cbfcdec4c0",
+   "title": "Jordan Export Strategy Flags Margin Pressures from Tariffs, Freight Costs",
+   "url": "https://www.addustour.com/articles/1608206-Jordan-Export-Strategy-Flags-Margin-Pressures-from-Tariffs-Freight-Costs",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 2,
+   "last_mile_fit": 0.1,
+   "summary": "Jordanian export strategy report highlights margin pressures from U.S. trade tariffs and maritime shipping costs.",
+   "evidence_quote": "Jordan Export Strategy Flags Margin Pressures from Tariffs, Freight Costs",
+   "companies": [],
+   "implication": "Context only.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-02T16:00:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-03T16:05:04Z",
+   "first_run": "2026-12-03T16-05-04Z",
+   "last_seen": "2026-12-05T21:30:26Z",
+   "last_updated_run": "2026-12-05T21-30-26Z",
+   "update_note": "New corroborating source: Jordan News Agency on MSN",
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "84cbfcdec4c0"
+   ],
+   "sources": [
+    {
+     "url": "https://www.addustour.com/articles/1608206-Jordan-Export-Strategy-Flags-Margin-Pressures-from-Tariffs-Freight-Costs",
+     "publisher": "Ad-Dustour",
+     "publisher_key": "ad-dustour",
+     "published": "2026-12-02T16:00:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "tariffs freight trucking costs"
+    },
+    {
+     "url": "https://www.msn.com/en-ae/news/other/jordan-export-strategy-flags-margin-pressures-from-tariffs-freight-costs/ar-AA2iLBEc",
+     "publisher": "Jordan News Agency on MSN",
+     "publisher_key": "jordan news agency on msn",
+     "published": "2026-12-03T00:01:36Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "tariffs freight trucking costs"
+    }
+   ],
+   "best_tier": 3,
+   "score": 48.4,
+   "age_days": 3.2,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.73,
+    "last_mile_fit": 0.1
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "general news, 2 independent publishers"
+  }
+ ],
+ "late_discoveries": [],
+ "quarantine": [],
+ "decisions": [
+  {
+   "title": "Ryan Specialty: 3 key takeaways for long-term investors",
+   "url": "https://www.msn.com/en-us/money/other/ryan-specialty-3-key-takeaways-for-long-term-investors/ar-AA2iWuAK",
+   "publisher": "The Motley Fool on MSN",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "AI-driven efficiency and shareholder returns could offer a buffer against persistent property rate declines heading into 2027.",
+   "note": "Context only on wholesale broker market dynamics, with no specific commercial auto or last-mile insights."
+  },
+  {
+   "title": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways",
+   "url": "https://www.freightwaves.com/news/borderlands-mexico-breaking-the-borders-digital-wall-could-transform-trucking-gateways",
+   "publisher": "FreightWaves",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Texas A&M researcher proposes binational customs agency to streamline truck inspections, share data and strengthen North American trade.",
+   "note": "Context only. Relates to cross-border heavy freight trucking rather than US domestic last-mile delivery fleets."
+  },
+  {
+   "title": "Kenyan newspapers, December 6: Sifuna, Kalonzo clash over Gachagua's support ahead of 2027 vote",
+   "url": "https://www.msn.com/en-xl/africa/kenya/kenyan-newspapers-december-6-sifuna-kalonzo-clash-over-gachaguas-support-ahead-of-2027-vote/ar-AA2iVLyB",
+   "publisher": "Tuko News on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Edwin Sifuna and Kalonzo Musyoka court Rigathi Gachagua’s backing for 2027",
+   "note": "Kenyan political news regarding Edwin Sifuna, Kalonzo Musyoka, and Rigathi Gachagua ahead of the 2027 election."
+  },
+  {
+   "title": "MN lawmakers asked for $250M in special-education cuts. Panel urges alternatives.",
+   "url": "https://www.twincities.com/2026/12/05/mn-lawmakers-asked-for-250m-in-special-education-cuts-panel-urges-alternatives/",
+   "publisher": "Pioneer Press",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "A panel tasked with finding $250 million in special-education funding cuts to balance Minnesota’s budget",
+   "note": "A Minnesota panel urges lawmakers to avoid proposed $250 million cuts to special education funding."
+  },
+  {
+   "title": "St. Joseph Medical Center opens expanded NICU in Towson",
+   "url": "https://www.baltimoresun.com/2026/12/05/st-joseph-expanded-nicu-opens-towson/",
+   "publisher": "The Baltimore Sun",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "University of Maryland St. Joseph Medical Center officially opened its expanded neonatal intensive care unit",
+   "note": "University of Maryland St. Joseph Medical Center opened an expanded neonatal intensive care unit in Towson."
+  },
+  {
+   "title": "Wholesome Snack Direct 2026: Every Game Reveal And Announcement",
+   "url": "https://www.gamespot.com/articles/wholesome-snack-direct-2026-every-game-reveal-and-announcement/",
+   "publisher": "GameSpot",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "In World Premiere news, Forager: Kingdoms was announced during the Wholesome Snack show.",
+   "note": "Pataleo Games announced the city-builder title Forager: Kingdoms during the Wholesome Snack showcase."
+  },
+  {
+   "title": "Rare sea creature stuns beachgoers with ‘extraordinary’ appearance on LA beach",
+   "url": "https://nypost.com/2026/12/05/us-news/rare-olive-ridley-sea-turtle-nests-on-torrance-beach-in-historic-la-county-first/",
+   "publisher": "New York Post",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Beachgoers spotted the reptile emerging from the ocean near RAT Beach",
+   "note": "Beachgoers spotted a rare marine reptile near RAT Beach in Palos Verdes Estates, California."
+  },
+  {
+   "title": "Huskies' Receiver Talent Pool Runs As Deep As Ever",
+   "url": "https://sports.yahoo.com/college-football/articles/huskies-receiver-talent-pool-runs-164053589.html",
+   "publisher": "Yahoo Sports",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Husky receivers line up Lake Washington deep. It should be fun to see who has the talent",
+   "note": "An article discusses the wide receiver talent pool for the Washington Huskies football team."
+  },
+  {
+   "title": "Turning a Heavy-Duty Pickup Into a Hotshot Rig: The Specs, Weights and Paperwork That Matter",
+   "url": "https://newsroompanama.com/2026/12/05/turning-a-heavy-duty-pickup-into-a-hotshot-rig-the-specs-weights-and-paperwork-that-matter/",
+   "publisher": "Newsroom Panama",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "how truck and trailer GVWR decide your CDL, and the DOT numbers, inspections and insurance that start once the truck earns money.",
+   "note": "Context only. Relevant to owner-operator commercial auto compliance, but hotshot operations differ from scheduled parcel last-mile delivery routes."
+  },
+  {
+   "title": "Armed men dressed as Amazon workers invade NJ home",
+   "url": "https://www.yahoo.com/news/articles/armed-men-dressed-amazon-workers-163632124.html",
+   "publisher": "Yahoo",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Two men dressed in Amazon delivery uniforms conducted an armed home invasion in Paramus",
+   "note": "Two armed men dressed in Amazon delivery uniforms were arrested following a home invasion in Paramus, New Jersey."
+  },
+  {
+   "title": "We don't want data centers, but can we live without them?",
+   "url": "https://www.postandcourier.com/berkeley-independent/opinion/dont-want-data-centers-but-can-we-live-without-them/article_c5a26b28-aaa8-4b55-8d3b-3a5a4dd0893e.html",
+   "publisher": "The Post and Courier",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "There's been a lot of pushback to data center development in South Carolina",
+   "note": "An opinion piece explores public pushback against data center development in South Carolina despite digital infrastructure needs."
+  },
+  {
+   "title": "Commanders activate WR Dyami Brown from IR",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-activate-wr-dyami-brown-from-ir",
+   "publisher": "NBC Sports",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "The Commanders will not have wide receiver Brandon Aiyuk in the lineup against the Titans on Sunday, but they will have Dyami Brown.",
+   "note": "The Washington Commanders activated wide receiver Dyami Brown from injured reserve."
+  },
+  {
+   "title": "FedEx to shut 9 more facilities, affecting nearly 700 workers",
+   "url": "https://www.thestreet.com/employment/fedex-to-shut-9-more-facilities-affecting-nearly-700-workers",
+   "publisher": "TheStreet",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "FedEx has already closed more than 260 stations as part of its sweeping restructuring, with more closures planned through 2027.",
+   "note": "Station consolidations reshape FedEx ISP route contracts and fleet sizes, impacting local delivery vehicle counts and regional underwriting opportunities."
+  },
+  {
+   "title": "Rivian Set a Delivery Record, and It’s Only Going to Get Better",
+   "url": "https://www.fool.com/investing/2026/12/05/rivian-set-a-delivery-record-and-it-s-only-going-to-get-better/",
+   "publisher": "The Motley Fool",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Investors didn't have long to celebrate record third-quarter deliveries before realizing the next few quarters would probably make those numbers a distant memory.",
+   "note": "Fleet EV adoption in delivery vans alters physical damage severity and telematics data profiles for last-mile underwriting."
+  },
+  {
+   "title": "Don’t Forget to Type These Magic Words if You’re Buying Gifts on Amazon",
+   "url": "https://gizmodo.com/dont-forget-to-type-these-magic-words-if-youre-buying-gifts-on-amazon-2000849391",
+   "publisher": "Gizmodo",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "If you're buying gifts on Amazon this holiday season, don't forget to type a few magic words into the search bar",
+   "note": "A consumer tip article advises Amazon holiday shoppers to submit search bar feedback following their package deliveries."
+  },
+  {
+   "title": "Alabama A&M vs Prairie View A&M Predictions, Picks, Odds for the 2026 SWAC Championship",
+   "url": "https://sports.yahoo.com/betting/articles/alabama-m-vs-prairie-view-120139885.html",
+   "publisher": "Yahoo Sports",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Read Alabama A&M Bulldogs vs Prairie View A&M predictions, picks, and odds for the 2026 SWAC Championship",
+   "note": "Betting picks and predictions for the 2026 SWAC Championship game between Alabama A&M and Prairie View A&M."
+  },
+  {
+   "title": "27 Sneaker Gifts to Expand Their Rubber-Soled Horizons",
+   "url": "https://www.gq.com/story/best-sneaker-gifts",
+   "publisher": "GQ",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "White Air Forces make a good gift. They also make a very predictable one, particularly if the person opening the box is already wearing them.",
+   "note": "GQ provides a curated holiday gift guide recommending 27 alternative sneaker styles."
+  },
+  {
+   "title": "‘Union Town’ Trailer: New York City UPS, Amazon, And Delivery App Workers Fight For Fair Wages In Barbara Kopple’s Oscar Contender",
+   "url": "https://deadline.com/2026/12/union-town-trailer-exclusive-1237241526/",
+   "publisher": "Deadline",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "‘Union Town’ Trailer: New York City UPS, Amazon, And Delivery App Workers Fight For Fair Wages",
+   "note": "Signals continued labor and worker classification scrutiny on delivery platforms, which could influence driver turnover and risk exposure."
+  },
+  {
+   "title": "The 59% Volume Cut Behind UniUni's $1 Billion Reversal",
+   "url": "https://www.ainvest.com/news/the-59-percent-volume-cut-behind-uniunis-1-billion-reversal-2612/",
+   "publisher": "ainvest",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "UniUni’s Q1 2026 net loss hit $98.8M on $191.5M revenue, and its filing projected daily volume falling 59% to 400,000",
+   "note": "Sharp volume declines at emerging parcel carriers reduce fleet exposure units, putting financial pressure on regional courier fleets and contractor payrolls."
+  },
+  {
+   "title": "It doesn't end with 'I just knew it.' What mistake did the delivery driver make when they used an apartment security code they learned from a drop-off delivery?",
+   "url": "https://note.com/lucid_beetle2583/n/nab5bfd39efd5?hl=en",
+   "publisher": "note",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "This is a case where someone who knew an apartment's security code from previous delivery work (primarily drop-off deliveries) used",
+   "note": "Context only regarding non-auto premises liability and operational protocol issues for couriers."
+  },
+  {
+   "title": "2026 Cigar Mile picks, odds: Horse racing writer has best bets for the race at Belmont Park",
+   "url": "https://www.sportsline.com/insiders/2026-cigar-mile-picks-odds-horse-racing-writer-has-best-bets-for-the-race-at-belmont-park/",
+   "publisher": "SportsLine",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Horse racing writer has best bets for the race at Belmont Park",
+   "note": "Sports article offering betting odds and predictions for the 2026 Cigar Mile horse race at Belmont Park."
+  },
+  {
+   "title": "Quotes That Defined Skilled Nursing in 2026: REITs ‘Rip the Band-Aid,’ PE’s ‘Financial Gamesmanship’ and Growing ‘Nuclear Verdicts’",
+   "url": "https://skillednursingnews.com/2026/12/quotes-that-defined-skilled-nursing-in-2026-reits-rip-the-band-aid-pes-financial-gamesmanship-and-growing-nuclear-verdicts/",
+   "publisher": "Skilled Nursing News",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Quotes That Defined Skilled Nursing in 2026: REITs ‘Rip the Band-Aid,’ PE’s ‘Financial Gamesmanship’ and Growing ‘Nuclear Verdicts’",
+   "note": "Article reviewing financial and regulatory pressures, including nuclear verdicts, facing skilled nursing facility operators in 2026."
+  },
+  {
+   "title": "Vineland, NJ., driver sues Wawa and QuickChek over Kalibrate's AI pump prices — now New Jersey's $1,000 antitrust floor is on the table",
+   "url": "https://www.msn.com/en-us/money/economy/vineland-nj-driver-sues-wawa-and-quickchek-over-kalibrate-s-ai-pump-prices-now-new-jersey-s-1-000-antitrust-floor-is-on-the-table/ar-AA2iSUSC",
+   "publisher": "BackfireNews on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "driver sues Wawa and QuickChek over Kalibrate's AI pump prices",
+   "note": "A driver filed an antitrust lawsuit against Wawa and QuickChek over Kalibrate AI retail fuel pricing algorithms in New Jersey."
+  },
+  {
+   "title": "Kiplinger business costs outlook: Mixed bag in 2027",
+   "url": "https://www.msn.com/en-us/money/economy/kiplinger-business-costs-outlook-mixed-bag-in-2027/ar-AA1Jx1hZ",
+   "publisher": "Kiplinger on MSN",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Energy and shipping costs will improve in 2027; borrowing costs will worsen",
+   "note": "Context only. Lower shipping and energy costs may aid delivery fleet operating margins, but general economic shifts provide broad macro backdrop."
+  },
+  {
+   "title": "Descartes Ranked Leading Global Fleet Management Applications Provider",
+   "url": "https://www.theglobeandmail.com/investing/markets/stocks/DSGX-Q/pressreleases/9097337/descartes-ranked-leading-global-fleet-management-applications-provider/",
+   "publisher": "The Globe and Mail",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Descartes Ranked Leading Global Fleet Management Applications Provider",
+   "note": "Context only. Relevant as potential telematics/fleet management integration or data partner for delivery fleet tracking."
+  },
+  {
+   "title": "India’s E-Commerce market set to more than double to USD 345 Billion by 2030: Rubix Report",
+   "url": "https://infashionbusiness.com/home/news_details/8965/8",
+   "publisher": "infashionbusiness",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "India’s E-Commerce market set to more than double to USD 345 Billion by 2030",
+   "note": "Rubix report projects India's e-commerce market will grow from $163 billion to $345 billion by 2030."
+  },
+  {
+   "title": "Ford recalls 704K SUVs over carbon monoxide leak risk in the US",
+   "url": "https://beinsure.com/news/ford-recalls-704k-suvs-in-the-us/",
+   "publisher": "beinsure",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Ford recalls 704K SUVs over carbon monoxide leak risk in the US",
+   "note": "Ford recalled over 704,000 Escape and Bronco Sport SUVs in the US due to cabin carbon monoxide leak risks."
+  },
+  {
+   "title": "Seyond and Serve Robotics Collaborate to Advance Scalable Autonomous Delivery",
+   "url": "https://www.marketscreener.com/news/seyond-and-serve-robotics-collaborate-to-advance-scalable-autonomous-delivery-ce7851dcdd81f127",
+   "publisher": "MarketScreener",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Seyond and Serve Robotics Collaborate to Advance Scalable Autonomous Delivery",
+   "note": "Context only. Tracks long-term shift toward autonomous last-mile delivery, though sidestepping immediate cargo van and box truck fleet exposures."
+  },
+  {
+   "title": "Telix Announces U.S. Nationwide Lutetium-177 Coverage through RLS",
+   "url": "https://markets.businessinsider.com/news/stocks/telix-announces-u-s-nationwide-lutetium-177-coverage-through-rls-1036816574",
+   "publisher": "Markets Insider",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Telix Announces U.S. Nationwide Lutetium-177 Coverage through RLS",
+   "note": "Telix announced expanded nationwide US radiopharmacy distribution coverage for its lutetium-177 therapy through RLS locations."
+  },
+  {
+   "title": "【Kizuna AI】活動10周年当日にサプライズ発表！11th Birthday Live “A.I.World” ver.2027、誕生日の2027年6月30日に豊洲PITで開催決定",
+   "url": "https://news.infoseek.co.jp/article/prtimes_000000081_000056735/",
+   "publisher": "Infoseekニュース",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "11th Birthday Live “A.I.World” ver.2027",
+   "note": "Virtual entertainer Kizuna AI announced an 11th-anniversary concert event scheduled for June 2027 in Tokyo."
+  },
+  {
+   "title": "EastGroup Properties Announces CEO Succession Plan",
+   "url": "https://www.prnewswire.com/news-releases/eastgroup-properties-announces-ceo-succession-plan-302954533.html",
+   "publisher": "PR Newswire",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "EastGroup Properties Announces CEO Succession Plan",
+   "note": "Industrial real estate investment trust EastGroup Properties announced a CEO succession plan and executive appointment."
+  },
+  {
+   "title": "Best Car Insurance For Drivers With Bad Credit",
+   "url": "https://www.forbes.com/advisor/car-insurance/best-car-insurance-for-bad-credit/",
+   "publisher": "Forbes",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Best Car Insurance For Drivers With Bad Credit",
+   "note": "Forbes published a consumer guide evaluating personal auto insurance options for drivers with poor credit scores."
+  },
+  {
+   "title": "Amazon’s $5 junk fee shouldn’t stop NYC",
+   "url": "https://www.nydailynews.com/2026/12/01/amazons-5-junk-fee-shouldnt-stop-nyc/",
+   "publisher": "New York Daily News",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Amazon is giving New Yorkers another reason to question its promises of savings.",
+   "note": "Context only. Public debates over consumer delivery surcharges in NYC do not directly alter fleet underwriting risk."
+  },
+  {
+   "title": "How to Choose the Right Personal Injury Lawyer",
+   "url": "https://legaldesire.com/how-to-choose-the-right-personal-injury-lawyer/",
+   "publisher": "Legal Desire",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Learn what makes the best personal injury lawyer",
+   "note": "An article provides guidance for individuals on selecting personal injury attorneys based on trial experience and reputation."
+  },
+  {
+   "title": "【男女1000人に聞いた】今年アートトラックにデザインするならこの人！今年の顔だと思う男性有名人ランキング",
+   "url": "https://news.toremaga.com/economy/research/4380775.html",
+   "publisher": "とれまがニュース",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "今年アートトラックにデザインするならこの人！",
+   "note": "A Japanese survey ranked male celebrities whom participants would prefer to feature on decorated art trucks."
+  },
+  {
+   "title": "China's digital freight platform investment keeps rising: report",
+   "url": "https://www.bastillepost.com/global/article/6405709-chinas-digital-freight-platform-investment-keeps-rising-report",
+   "publisher": "Bastille Post",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "China's digital freight platform investment keeps rising: report",
+   "note": "A report highlights sustained investment and financing growth in China's digital freight and logistics platform market in 2026."
+  }
+ ],
+ "digest": "Daily competitor-intelligence brief for Nirvana Insurance CEO/CFO? Yes.\n    *   US last-mile commercial auto insurance context? Yes"
+}
