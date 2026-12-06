@@ -1,0 +1,1276 @@
+{
+ "run_id": "2026-12-06T21-29-39Z",
+ "run_url": "https://github.com/shubhamkumar14/nirvana-intel-monitor/actions/runs/47704212674",
+ "trigger": "schedule",
+ "repo": "shubhamkumar14/nirvana-intel-monitor",
+ "date": "2026-12-06",
+ "started": "2026-12-06T21:29:39Z",
+ "duration_s": 648.7,
+ "baseline": false,
+ "previous_run": "2026-12-06T09-30-18Z",
+ "previous_started": "2026-12-06T09:30:18Z",
+ "classifier": "llm",
+ "model": "gemini:gemini-flash-latest",
+ "counts": {
+  "raw": 379,
+  "unique": 360,
+  "known_skipped": 327,
+  "attached_existing": 1,
+  "prefiltered_out": 5,
+  "too_old": 0,
+  "deferred": 0,
+  "classified": 23,
+  "irrelevant": 15,
+  "quarantined": 0,
+  "new_events": 8,
+  "updated_events": 1,
+  "late_discoveries": 0,
+  "classifier_errors": 0,
+  "new_source_baseline": 0
+ },
+ "evals": {
+  "source_success_rate": 0.958,
+  "verification_pass_rate": 1.0,
+  "date_coverage": 1.0,
+  "median_age_days_new": 1.7,
+  "dedup_ratio": 0.936,
+  "relevance_rate": 0.348
+ },
+ "health": [
+  {
+   "source_id": "insurancejournal",
+   "name": "Insurance Journal",
+   "kind": "rss",
+   "status": "ok",
+   "items": 30,
+   "error": null,
+   "ms": 277
+  },
+  {
+   "source_id": "carriermanagement",
+   "name": "Carrier Management",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 214
+  },
+  {
+   "source_id": "supplychaindive",
+   "name": "Supply Chain Dive",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 202
+  },
+  {
+   "source_id": "freightwaves",
+   "name": "FreightWaves",
+   "kind": "rss",
+   "status": "ok",
+   "items": 56,
+   "error": null,
+   "ms": 258
+  },
+  {
+   "source_id": "prn_insurance",
+   "name": "PR Newswire - Insurance",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 154
+  },
+  {
+   "source_id": "techcrunch",
+   "name": "TechCrunch",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 107
+  },
+  {
+   "source_id": "reinsurancenews",
+   "name": "Reinsurance News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 408
+  },
+  {
+   "source_id": "repairerdriven",
+   "name": "Repairer Driven News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 1167
+  },
+  {
+   "source_id": "artemis",
+   "name": "Artemis",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 248
+  },
+  {
+   "source_id": "bing:\"LEEO\" insurance OR \"Fairmatic\"",
+   "name": "Bing News: \"LEEO\" insurance OR \"Fairmatic\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 450
+  },
+  {
+   "source_id": "bing:Progressive \"commercial auto\"",
+   "name": "Bing News: Progressive \"commercial auto\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 3,
+   "error": null,
+   "ms": 238
+  },
+  {
+   "source_id": "bing:\"One80\" last mile delivery insurance",
+   "name": "Bing News: \"One80\" last mile delivery insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 250
+  },
+  {
+   "source_id": "bing:\"Specialty Program Group\" transportation",
+   "name": "Bing News: \"Specialty Program Group\" transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 195
+  },
+  {
+   "source_id": "bing:\"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "name": "Bing News: \"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 372
+  },
+  {
+   "source_id": "bing:\"HDVI\" insurance",
+   "name": "Bing News: \"HDVI\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 313
+  },
+  {
+   "source_id": "bing:\"Cover Whale\"",
+   "name": "Bing News: \"Cover Whale\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 242
+  },
+  {
+   "source_id": "bing:\"InShare\" insurance delivery",
+   "name": "Bing News: \"InShare\" insurance delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 3,
+   "error": null,
+   "ms": 419
+  },
+  {
+   "source_id": "bing:\"TrueNorth\" final mile insurance",
+   "name": "Bing News: \"TrueNorth\" final mile insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 302
+  },
+  {
+   "source_id": "bing:\"Asero\" insurance transportation",
+   "name": "Bing News: \"Asero\" insurance transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 386
+  },
+  {
+   "source_id": "bing:Amazon \"delivery service partner\" insurance",
+   "name": "Bing News: Amazon \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 287
+  },
+  {
+   "source_id": "bing:\"last-mile delivery\" insurance",
+   "name": "Bing News: \"last-mile delivery\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 254
+  },
+  {
+   "source_id": "bing:\"delivery fleet\" insurance launch",
+   "name": "Bing News: \"delivery fleet\" insurance launch",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 417
+  },
+  {
+   "source_id": "bing:\"delivery service partner\" insurance",
+   "name": "Bing News: \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 263
+  },
+  {
+   "source_id": "bing:gig delivery drivers \"commercial auto\" insurance",
+   "name": "Bing News: gig delivery drivers \"commercial auto\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 375
+  },
+  {
+   "source_id": "bing:insurtech \"commercial auto\" funding",
+   "name": "Bing News: insurtech \"commercial auto\" funding",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 291
+  },
+  {
+   "source_id": "bing:telematics insurance fleet MGA",
+   "name": "Bing News: telematics insurance fleet MGA",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 252
+  },
+  {
+   "source_id": "bing:\"commercial auto\" insurance rates",
+   "name": "Bing News: \"commercial auto\" insurance rates",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 278
+  },
+  {
+   "source_id": "bing:\"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "name": "Bing News: \"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 286
+  },
+  {
+   "source_id": "bing:\"tort reform\" trucking OR delivery",
+   "name": "Bing News: \"tort reform\" trucking OR delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 273
+  },
+  {
+   "source_id": "bing:Amazon DSP delivery contractors",
+   "name": "Bing News: Amazon DSP delivery contractors",
+   "kind": "search",
+   "status": "ok",
+   "items": 7,
+   "error": null,
+   "ms": 221
+  },
+  {
+   "source_id": "bing:parcel delivery volumes",
+   "name": "Bing News: parcel delivery volumes",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 283
+  },
+  {
+   "source_id": "bing:\"commercial auto\" market outlook report",
+   "name": "Bing News: \"commercial auto\" market outlook report",
+   "kind": "search",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 246
+  },
+  {
+   "source_id": "bing:last-mile delivery market report",
+   "name": "Bing News: last-mile delivery market report",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 268
+  },
+  {
+   "source_id": "bing:tariffs freight trucking costs",
+   "name": "Bing News: tariffs freight trucking costs",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 353
+  },
+  {
+   "source_id": "bing:FMCSA insurance minimum",
+   "name": "Bing News: FMCSA insurance minimum",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 270
+  },
+  {
+   "source_id": "bing:delivery driver independent contractor law",
+   "name": "Bing News: delivery driver independent contractor law",
+   "kind": "search",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 354
+  },
+  {
+   "source_id": "fedreg:motor carrier insurance",
+   "name": "Federal Register: motor carrier insurance",
+   "kind": "api",
+   "status": "ok",
+   "items": 7,
+   "error": null,
+   "ms": 192
+  },
+  {
+   "source_id": "fedreg:financial responsibility motor carriers",
+   "name": "Federal Register: financial responsibility motor carriers",
+   "kind": "api",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 169
+  },
+  {
+   "source_id": "fedreg:FMCSA delivery",
+   "name": "Federal Register: FMCSA delivery",
+   "kind": "api",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 211
+  },
+  {
+   "source_id": "sec:\"last-mile delivery\" \"commercial auto\"",
+   "name": "SEC EDGAR: \"last-mile delivery\" \"commercial auto\"",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "sec:\"delivery service partners\" insurance",
+   "name": "SEC EDGAR: \"delivery service partners\" insurance",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "page:one80_lastmile",
+   "name": "Page watch: One80 Last Mile Delivery program",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 1496
+  },
+  {
+   "source_id": "page:progressive_proview",
+   "name": "Page watch: Progressive Snapshot ProView",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 805
+  },
+  {
+   "source_id": "page:bbrown_lastmile",
+   "name": "Page watch: Brown & Brown last/final-mile page",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 309
+  },
+  {
+   "source_id": "page:truenorth_finalmile",
+   "name": "Page watch: TrueNorth Final Mile",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 876
+  },
+  {
+   "source_id": "page:asero_transport",
+   "name": "Page watch: Asero Transportation programs",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 299
+  },
+  {
+   "source_id": "page:marsh_dsp",
+   "name": "Page watch: Marsh Amazon DSP insurance",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 898
+  },
+  {
+   "source_id": "page:inshare_geotab",
+   "name": "Page watch: InShare on Geotab Marketplace",
+   "kind": "page",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 901
+  }
+ ],
+ "llm_usage": {
+  "input_tokens": 4972,
+  "output_tokens": 3301,
+  "calls": 3,
+  "errors": 0,
+  "provider": "gemini",
+  "by_model": {
+   "gemini-flash-latest": 3
+  }
+ },
+ "llm_errors": [],
+ "new": [
+  {
+   "id": "ev_93bf0215a423",
+   "title": "Bill Ackman sounds alarm as Amazon weighs NYC pullback over Mamdani’s delivery bill — study warns of up to 10,000 job losses",
+   "url": "https://www.msn.com/en-us/money/economy/bill-ackman-sounds-alarm-as-amazon-weighs-nyc-pullback-over-mamdani-s-delivery-bill-study-warns-of-up-to-10-000-job-losses/ar-AA2iQEMm",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 3,
+   "last_mile_fit": 0.8,
+   "summary": "Amazon considers halting warehouse expansion in NYC over proposed delivery worker legislation, prompting economic concerns.",
+   "evidence_quote": "Amazon weighs NYC pullback over Mamdani’s delivery bill",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Delivery fleet growth and DSP expansion in NYC could stall if regulatory mandates prompt warehouse and delivery route cutbacks.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-04T02:37:03Z",
+   "date_known": true,
+   "first_seen": "2026-12-06T21:29:39Z",
+   "first_run": "2026-12-06T21-29-39Z",
+   "last_seen": "2026-12-06T21:29:39Z",
+   "last_updated_run": "2026-12-06T21-29-39Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "research",
+   "fingerprints": [
+    "93bf0215a423"
+   ],
+   "sources": [
+    {
+     "url": "https://www.msn.com/en-us/money/economy/bill-ackman-sounds-alarm-as-amazon-weighs-nyc-pullback-over-mamdani-s-delivery-bill-study-warns-of-up-to-10-000-job-losses/ar-AA2iQEMm",
+     "publisher": "Benzinga on MSN",
+     "publisher_key": "benzinga on msn",
+     "published": "2026-12-04T02:37:03Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "last-mile delivery market report"
+    }
+   ],
+   "best_tier": 3,
+   "score": 60.9,
+   "age_days": 2.8,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.76,
+    "last_mile_fit": 0.8
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_fd8832ad50ad",
+   "title": "Medium Box Trucks From Super Ego Holding: An Option for Local and Last-Mile Delivery",
+   "url": "https://ecommercefastlane.com/medium-box-trucks-local-last-mile-delivery/",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.8,
+   "summary": "Overview covering medium box truck specifications, CDL, and USDOT regulations for local and last-mile operations.",
+   "evidence_quote": "Medium box trucks for local and last mile delivery: weight classes, CDL and USDOT rules",
+   "companies": [
+    "Super Ego Holding"
+   ],
+   "implication": "Guides underwriting boundaries on box truck gross vehicle weight classes and CDL requirements for delivery fleet risks.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-06T05:40:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-06T21:29:39Z",
+   "first_run": "2026-12-06T21-29-39Z",
+   "last_seen": "2026-12-06T21:29:39Z",
+   "last_updated_run": "2026-12-06T21-29-39Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "competitor_move",
+   "fingerprints": [
+    "fd8832ad50ad"
+   ],
+   "sources": [
+    {
+     "url": "https://ecommercefastlane.com/medium-box-trucks-local-last-mile-delivery/",
+     "publisher": "Ecommerce Fastlane",
+     "publisher_key": "ecommerce fastlane",
+     "published": "2026-12-06T05:40:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"One80\" last mile delivery insurance"
+    }
+   ],
+   "best_tier": 3,
+   "score": 55.6,
+   "age_days": 0.7,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.94,
+    "last_mile_fit": 0.8
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_782b57ea4449",
+   "title": "Massachusetts vacant Amazon site still on track",
+   "url": "https://www.bostonherald.com/2026/12/06/vacant-amazon-site-still-on-track/",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.5,
+   "summary": "Progress remains ongoing at an empty Amazon warehouse site in Massachusetts amid infrastructure work.",
+   "evidence_quote": "Massachusetts vacant Amazon site still on track",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Context only.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-06T04:00:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-06T21:29:39Z",
+   "first_run": "2026-12-06T21-29-39Z",
+   "last_seen": "2026-12-06T21:29:39Z",
+   "last_updated_run": "2026-12-06T21-29-39Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "782b57ea4449"
+   ],
+   "sources": [
+    {
+     "url": "https://www.bostonherald.com/2026/12/06/vacant-amazon-site-still-on-track/",
+     "publisher": "Boston Herald",
+     "publisher_key": "boston herald",
+     "published": "2026-12-06T04:00:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    }
+   ],
+   "best_tier": 3,
+   "score": 52.5,
+   "age_days": 0.7,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.93,
+    "last_mile_fit": 0.5
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_c5215c61fcf2",
+   "title": "Delivery robots that once disappeared are returning. The real reason delivery companies want to let go of \"people\"",
+   "url": "https://note.com/fd101/n/n88eab1fe657f?hl=en",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.4,
+   "summary": "Article analyzing the resurgence of autonomous delivery robots and courier labor shifts in Japan.",
+   "evidence_quote": "Delivery robots that once disappeared are returning.",
+   "companies": [],
+   "implication": "Context only.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-05T20:03:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-06T21:29:39Z",
+   "first_run": "2026-12-06T21-29-39Z",
+   "last_seen": "2026-12-06T21:29:39Z",
+   "last_updated_run": "2026-12-06T21-29-39Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "c5215c61fcf2"
+   ],
+   "sources": [
+    {
+     "url": "https://note.com/fd101/n/n88eab1fe657f?hl=en",
+     "publisher": "note",
+     "publisher_key": "note",
+     "published": "2026-12-05T20:03:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "parcel delivery volumes"
+    }
+   ],
+   "best_tier": 3,
+   "score": 51.0,
+   "age_days": 1.1,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.9,
+    "last_mile_fit": 0.4
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_d7e237d3bd62",
+   "title": "Rocket Now, Refusing Leads to Warnings. Do Independent Contractors Have the 'Freedom to Choose'?",
+   "url": "https://note.com/keivan_oyaji_58/n/n43e467a97c03?hl=en",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.6,
+   "summary": "Blog post discussing driver autonomy and penalties for refusing delivery assignments on the Rocket Now platform.",
+   "evidence_quote": "Refusing Leads to Warnings. Do Independent Contractors Have the 'Freedom to Choose'?",
+   "companies": [
+    "Rocket Now"
+   ],
+   "implication": "Context only.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-03T17:59:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-06T21:29:39Z",
+   "first_run": "2026-12-06T21-29-39Z",
+   "last_seen": "2026-12-06T21:29:39Z",
+   "last_updated_run": "2026-12-06T21-29-39Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "d7e237d3bd62"
+   ],
+   "sources": [
+    {
+     "url": "https://note.com/keivan_oyaji_58/n/n43e467a97c03?hl=en",
+     "publisher": "note",
+     "publisher_key": "note",
+     "published": "2026-12-03T17:59:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "delivery driver independent contractor law"
+    }
+   ],
+   "best_tier": 3,
+   "score": 50.5,
+   "age_days": 3.1,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.73,
+    "last_mile_fit": 0.6
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_b20daddccff2",
+   "title": "FMCSA’s broker transparency rule clears OMB",
+   "url": "https://www.overdriveonline.com/regulations/article/16579838/fmcsas-broker-transparency-rule-clears-omb",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 1,
+   "last_mile_fit": 0.1,
+   "summary": "FMCSA's updated rulemaking on transparency in brokered freight transactions has cleared OMB review and could soon be published in the Federal Register.",
+   "evidence_quote": "updated rulemaking related to transparency in brokered freight transactions has cleared the White House’s OMB",
+   "companies": [],
+   "implication": "Context only; freight broker transparency regulations primarily affect general freight carriers rather than dedicated last-mile parcel delivery fleets like DSPs.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-03T07:33:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-06T21:29:39Z",
+   "first_run": "2026-12-06T21-29-39Z",
+   "last_seen": "2026-12-06T21:29:39Z",
+   "last_updated_run": "2026-12-06T21-29-39Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "b20daddccff2"
+   ],
+   "sources": [
+    {
+     "url": "https://www.overdriveonline.com/regulations/article/16579838/fmcsas-broker-transparency-rule-clears-omb",
+     "publisher": "Overdrive",
+     "publisher_key": "overdrive",
+     "published": "2026-12-03T07:33:00Z",
+     "tier": 2,
+     "source_id": "bing_news",
+     "query": "FMCSA insurance minimum"
+    }
+   ],
+   "best_tier": 2,
+   "score": 40.8,
+   "age_days": 3.6,
+   "score_parts": {
+    "materiality": 1,
+    "priority": 0.5,
+    "tier": 2,
+    "recency": 0.7,
+    "last_mile_fit": 0.1
+   },
+   "verification": "Reported",
+   "confidence": "Medium",
+   "confidence_reason": "trade press, single source"
+  },
+  {
+   "id": "ev_cb42d3d30025",
+   "title": "Lawsuit Accuses Major Gas Stations of Using AI Price Fixing",
+   "url": "https://www.yahoo.com/news/us/articles/lawsuit-accuses-major-gas-stations-154500470.html",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 1,
+   "last_mile_fit": 0.1,
+   "summary": "Lawsuit alleges major gas station operators used algorithmic tools to artificially inflate fuel prices.",
+   "evidence_quote": "Lawsuit Accuses Major Gas Stations of Using AI Price Fixing",
+   "companies": [],
+   "implication": "Context only.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-06T07:45:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-06T21:29:39Z",
+   "first_run": "2026-12-06T21-29-39Z",
+   "last_seen": "2026-12-06T21:29:39Z",
+   "last_updated_run": "2026-12-06T21-29-39Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "cb42d3d30025"
+   ],
+   "sources": [
+    {
+     "url": "https://www.yahoo.com/news/us/articles/lawsuit-accuses-major-gas-stations-154500470.html",
+     "publisher": "Yahoo",
+     "publisher_key": "yahoo",
+     "published": "2026-12-06T07:45:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"nuclear verdicts\" OR \"social inflation\" auto liability"
+    }
+   ],
+   "best_tier": 3,
+   "score": 40.7,
+   "age_days": 0.6,
+   "score_parts": {
+    "materiality": 1,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.94,
+    "last_mile_fit": 0.1
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_1f3ad6b46fcb",
+   "title": "Vineland, N.J., Driver Sues Wawa and QuickChek Over Kalibrate's AI Pump Prices — Now New Jersey's $1,000 Antitrust Floor Is on the Table",
+   "url": "https://finance.yahoo.com/economy/policy/articles/vineland-n-j-driver-sues-221000200.html",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 1,
+   "last_mile_fit": 0.1,
+   "summary": "Antitrust lawsuit filed against convenience store chains alleging fuel price-fixing via pricing software.",
+   "evidence_quote": "Driver Sues Wawa and QuickChek Over Kalibrate's AI Pump Prices",
+   "companies": [
+    "Wawa",
+    "QuickChek",
+    "Kalibrate"
+   ],
+   "implication": "Context only.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-04T14:10:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-06T21:29:39Z",
+   "first_run": "2026-12-06T21-29-39Z",
+   "last_seen": "2026-12-06T21:29:39Z",
+   "last_updated_run": "2026-12-06T21-29-39Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "1f3ad6b46fcb"
+   ],
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/economy/policy/articles/vineland-n-j-driver-sues-221000200.html",
+     "publisher": "Yahoo Finance",
+     "publisher_key": "yahoo finance",
+     "published": "2026-12-04T14:10:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"nuclear verdicts\" OR \"social inflation\" auto liability"
+    }
+   ],
+   "best_tier": 3,
+   "score": 38.4,
+   "age_days": 2.3,
+   "score_parts": {
+    "materiality": 1,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.8,
+    "last_mile_fit": 0.1
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  }
+ ],
+ "updated": [
+  {
+   "id": "ev_1e1d3f7f3735",
+   "title": "Canada Post reports $451M quarterly loss as major changes to mail delivery move forward",
+   "url": "https://westcentralonline.com/articles/canada-post-reports-451m-quarterly-loss-as-major-changes-to-mail-delivery-move-forward",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 2,
+   "last_mile_fit": 0.4,
+   "summary": "Canada Post reported a significant quarterly loss despite parcel delivery recovery signs.",
+   "evidence_quote": "Canada Post reports $451M quarterly loss as major changes to mail delivery move forward",
+   "companies": [],
+   "implication": "Illustrates ongoing profitability pressures in traditional postal and parcel delivery networks.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-02T08:00:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-02T23:24:16Z",
+   "first_run": "2026-12-02T23-24-16Z",
+   "last_seen": "2026-12-06T21:29:39Z",
+   "last_updated_run": "2026-12-06T21-29-39Z",
+   "update_note": "New corroborating source: Country 600 CJWW",
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "1e1d3f7f3735"
+   ],
+   "sources": [
+    {
+     "url": "https://westcentralonline.com/articles/canada-post-reports-451m-quarterly-loss-as-major-changes-to-mail-delivery-move-forward",
+     "publisher": "WestCentralOnline",
+     "publisher_key": "westcentralonline",
+     "published": "2026-12-02T08:00:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "parcel delivery volumes"
+    },
+    {
+     "url": "https://www.cjwwradio.com/2026/12/06/canada-post-reports-451m-quarterly-loss-as-major-changes-to-mail-delivery-move-forward/",
+     "publisher": "Country 600 CJWW",
+     "publisher_key": "country 600 cjww",
+     "published": "2026-12-06T02:37:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "parcel delivery volumes"
+    }
+   ],
+   "best_tier": 3,
+   "score": 50.0,
+   "age_days": 4.6,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.64,
+    "last_mile_fit": 0.4
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "general news, 2 independent publishers"
+  }
+ ],
+ "late_discoveries": [],
+ "quarantine": [],
+ "decisions": [
+  {
+   "title": "Eisenkot Says He Has Formed a Government, Setting Up Vote to Oust Netanyahu",
+   "url": "https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu/",
+   "publisher": "TIME",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Eisenkot Says He Has Formed a Government, Setting Up Vote to Oust Netanyahu",
+   "note": "Political developments in Israel regarding coalition government negotiations."
+  },
+  {
+   "title": "What Michigan WR Andrew Marsh told police officers about DoorDash driver’s indecent exposure complaint",
+   "url": "https://sports.yahoo.com/college-football/articles/michigan-wr-andrew-marsh-told-203633610.html",
+   "publisher": "Yahoo Sports",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "DoorDash driver’s indecent exposure complaint",
+   "note": "Police video shows questioning of a college football player regarding a DoorDash driver complaint."
+  },
+  {
+   "title": "From CBOE's 14% rally to COIN's 35% rout: November's financial gainers and detractors",
+   "url": "https://seekingalpha.com/news/4677655-from-cboes-14-rally-to-coins-35-rout-novembers-financial-gainers-and-detractors",
+   "publisher": "Seeking Alpha",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Cboe Global Markets rose 14.13% in November, while Coinbase fell 35.29%",
+   "note": "Financial equities market performance recap for November."
+  },
+  {
+   "title": "USC media blitz is nothing but hot air after Trojans left out of CFP",
+   "url": "https://sports.yahoo.com/college-football/articles/usc-media-blitz-nothing-hot-174401093.html",
+   "publisher": "Yahoo Sports",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "USC media blitz is nothing but hot air after Trojans left out of CFP",
+   "note": "Commentary on college football playoff rankings."
+  },
+  {
+   "title": "American Coastal: 3 Key Takeaways for Long-Term Investors",
+   "url": "https://www.fool.com/earnings/takeaways/2026/12/06/american-coastal-3-key-takeaways-for-long-term-investors/",
+   "publisher": "The Motley Fool",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "The insurer is scaling specialty insurance through partners without tapping its balance sheet.",
+   "note": "Stock commentary highlighting American Coastal's specialty insurance growth model."
+  },
+  {
+   "title": "Lawsuit Accuses Major Gas Stations of Using AI Price Fixing",
+   "url": "https://www.yahoo.com/news/us/articles/lawsuit-accuses-major-gas-stations-154500470.html",
+   "publisher": "Yahoo",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Lawsuit Accuses Major Gas Stations of Using AI Price Fixing",
+   "note": "Context only."
+  },
+  {
+   "title": "Gold poised to hit $18,000 amid US debt bloodbath, market expert cautions. Shockproof your cash now (while building a fat nest egg)",
+   "url": "https://www.msn.com/en-us/news/other/gold-poised-to-hit-18000-amid-us-debt-bloodbath-market-expert-cautions-shockproof-your-cash-now-while-building-a-fat-nest-egg/ar-AA2iXRQ4",
+   "publisher": "Moneywise on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Gold poised to hit $18,000 amid US debt bloodbath",
+   "note": "Gold price forecast tied to federal debt concerns."
+  },
+  {
+   "title": "Medium Box Trucks From Super Ego Holding: An Option for Local and Last-Mile Delivery",
+   "url": "https://ecommercefastlane.com/medium-box-trucks-local-last-mile-delivery/",
+   "publisher": "Ecommerce Fastlane",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Medium box trucks for local and last mile delivery: weight classes, CDL and USDOT rules",
+   "note": "Guides underwriting boundaries on box truck gross vehicle weight classes and CDL requirements for delivery fleet risks."
+  },
+  {
+   "title": "The Challenge Facing Lebanon’s Army as U.N. Peacekeepers Prepare to Leave",
+   "url": "https://time.com/article/2026/12/06/the-challenge-facing-lebanon-s-army-as-u-n-peacekeepers-prepare-to-leave/",
+   "publisher": "TIME",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "The Challenge Facing Lebanon’s Army as U.N. Peacekeepers Prepare to Leave",
+   "note": "International news detailing peacekeeping and security dynamics in southern Lebanon."
+  },
+  {
+   "title": "Torture, imprisonment, rape: Supreme Court scrutinizes Trump deportations",
+   "url": "https://www.usatoday.com/story/news/politics/2026/12/06/supreme-court-deportations-third-country-trump-immigration-policy/92983747007/",
+   "publisher": "USA TODAY",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Supreme Court scrutinizes Trump deportations",
+   "note": "Supreme Court arguments regarding executive deportation procedures."
+  },
+  {
+   "title": "Massachusetts vacant Amazon site still on track",
+   "url": "https://www.bostonherald.com/2026/12/06/vacant-amazon-site-still-on-track/",
+   "publisher": "Boston Herald",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Massachusetts vacant Amazon site still on track",
+   "note": "Context only."
+  },
+  {
+   "title": "Tracing Bowen Byram’s whirlwind, complicated 1st season with the Chicago Blackhawks",
+   "url": "https://www.chicagotribune.com/2026/12/06/bowen-byram-chicago-blackhawks-timeline/",
+   "publisher": "Chicago Tribune",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Tracing Bowen Byram’s whirlwind, complicated 1st season with the Chicago Blackhawks",
+   "note": "Feature on Chicago Blackhawks hockey player Bowen Byram."
+  },
+  {
+   "title": "Cent. Conn. St. faces Brown",
+   "url": "https://www.msn.com/en-us/sports/general/cent-conn-st-faces-brown/ar-AA2iXoLy",
+   "publisher": "Associated Press News on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Cent. Conn. St. faces Brown",
+   "note": "College basketball game preview between Central Connecticut State and Brown University."
+  },
+  {
+   "title": "Heavy papers, angry customers and bullies: The hard life of Ann Arbor paperboys",
+   "url": "https://www.mlive.com/news/ann-arbor/2026/12/heavy-papers-angry-customers-and-bullies-the-hard-life-of-ann-arbor-paperboys.html",
+   "publisher": "mlive",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Heavy papers, angry customers and bullies: The hard life of Ann Arbor paperboys",
+   "note": "Historical retrospective about newspaper delivery routes in Ann Arbor."
+  },
+  {
+   "title": "Delivery robots that once disappeared are returning. The real reason delivery companies want to let go of \"people\"",
+   "url": "https://note.com/fd101/n/n88eab1fe657f?hl=en",
+   "publisher": "note",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Delivery robots that once disappeared are returning.",
+   "note": "Context only."
+  },
+  {
+   "title": "New music from Jakes Bejoy, Sai Abhyankkar, Madhu Balakrishnan and more!",
+   "url": "https://www.bbc.co.uk/sounds/play/m0034zsb",
+   "publisher": "BBC",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "New music from Jakes Bejoy, Sai Abhyankkar, Madhu Balakrishnan and more!",
+   "note": "Music broadcast review featuring regional South Asian film songs."
+  },
+  {
+   "title": "Vineland, N.J., Driver Sues Wawa and QuickChek Over Kalibrate's AI Pump Prices — Now New Jersey's $1,000 Antitrust Floor Is on the Table",
+   "url": "https://finance.yahoo.com/economy/policy/articles/vineland-n-j-driver-sues-221000200.html",
+   "publisher": "Yahoo Finance",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Driver Sues Wawa and QuickChek Over Kalibrate's AI Pump Prices",
+   "note": "Context only."
+  },
+  {
+   "title": "Bill Ackman sounds alarm as Amazon weighs NYC pullback over Mamdani’s delivery bill — study warns of up to 10,000 job losses",
+   "url": "https://www.msn.com/en-us/money/economy/bill-ackman-sounds-alarm-as-amazon-weighs-nyc-pullback-over-mamdani-s-delivery-bill-study-warns-of-up-to-10-000-job-losses/ar-AA2iQEMm",
+   "publisher": "Benzinga on MSN",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Amazon weighs NYC pullback over Mamdani’s delivery bill",
+   "note": "Delivery fleet growth and DSP expansion in NYC could stall if regulatory mandates prompt warehouse and delivery route cutbacks."
+  },
+  {
+   "title": "El Gobierno sancionará a otras cuatro firmas vinculadas a la explotación petrolera en Malvinas",
+   "url": "https://www.msn.com/es-ar/noticias/other/el-gobierno-sancionar%C3%A1-a-otras-cuatro-firmas-vinculadas-a-la-explotaci%C3%B3n-petrolera-en-malvinas/ar-AA2iQupY",
+   "publisher": "A24 on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "El Gobierno sancionará a otras cuatro firmas vinculadas a la explotación petrolera en Malvinas",
+   "note": "Sanctions against offshore oil exploration companies by Argentina."
+  },
+  {
+   "title": "Rocket Now, Refusing Leads to Warnings. Do Independent Contractors Have the 'Freedom to Choose'?",
+   "url": "https://note.com/keivan_oyaji_58/n/n43e467a97c03?hl=en",
+   "publisher": "note",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Refusing Leads to Warnings. Do Independent Contractors Have the 'Freedom to Choose'?",
+   "note": "Context only."
+  },
+  {
+   "title": "Delivery platforms face new insurance liability in Korea",
+   "url": "https://www.insurancebusinessmag.com/asia/news/auto-motor/delivery-platforms-face-new-insurance-liability-in-korea-599821.aspx",
+   "publisher": "Insurance Business America",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "South Korea has extended its compulsory commercial-use vehicle insurance requirement to all active delivery riders",
+   "note": "South Korea expanded its compulsory commercial-use vehicle insurance requirement to cover all active delivery riders starting December 3, 2026."
+  },
+  {
+   "title": "FMCSA’s broker transparency rule clears OMB",
+   "url": "https://www.overdriveonline.com/regulations/article/16579838/fmcsas-broker-transparency-rule-clears-omb",
+   "publisher": "Overdrive",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "updated rulemaking related to transparency in brokered freight transactions has cleared the White House’s OMB",
+   "note": "Context only; freight broker transparency regulations primarily affect general freight carriers rather than dedicated last-mile parcel delivery fleets like DSPs."
+  },
+  {
+   "title": "FF EAI Robotics Ecosystem (FFR) Announces Termination of Unused $10 Million Common Stock Purchase Agreement (an \"equity line of credit\" or \"ELOC\") with Horberg Enterprises LP",
+   "url": "https://finance.yahoo.com/technology/ai/articles/ff-eai-robotics-ecosystem-ffr-133000467.html",
+   "publisher": "Yahoo Finance",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "announced the termination of its previously disclosed Common Stock",
+   "note": "FF EAI Robotics Ecosystem announced the termination of an unused $10 million equity line of credit common stock purchase agreement."
+  }
+ ],
+ "digest": "- Amazon may halt NYC warehouse expansion over pending delivery legislation, threatening to stall local DSP fleet growth, route volume, and new commercial auto policy demand"
+}
