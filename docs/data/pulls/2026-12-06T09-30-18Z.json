@@ -1,0 +1,1188 @@
+{
+ "run_id": "2026-12-06T09-30-18Z",
+ "run_url": "https://github.com/shubhamkumar14/nirvana-intel-monitor/actions/runs/47633441344",
+ "trigger": "schedule",
+ "repo": "shubhamkumar14/nirvana-intel-monitor",
+ "date": "2026-12-06",
+ "started": "2026-12-06T09:30:18Z",
+ "duration_s": 202.3,
+ "baseline": false,
+ "previous_run": "2026-12-05T21-30-26Z",
+ "previous_started": "2026-12-05T21:30:26Z",
+ "classifier": "llm",
+ "model": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+ "counts": {
+  "raw": 367,
+  "unique": 355,
+  "known_skipped": 332,
+  "attached_existing": 2,
+  "prefiltered_out": 3,
+  "too_old": 0,
+  "deferred": 0,
+  "classified": 19,
+  "irrelevant": 11,
+  "quarantined": 0,
+  "new_events": 7,
+  "updated_events": 1,
+  "late_discoveries": 0,
+  "classifier_errors": 0,
+  "new_source_baseline": 0
+ },
+ "evals": {
+  "source_success_rate": 0.938,
+  "verification_pass_rate": 1.0,
+  "date_coverage": 1.0,
+  "median_age_days_new": 1.3,
+  "dedup_ratio": 0.946,
+  "relevance_rate": 0.368
+ },
+ "health": [
+  {
+   "source_id": "insurancejournal",
+   "name": "Insurance Journal",
+   "kind": "rss",
+   "status": "ok",
+   "items": 30,
+   "error": null,
+   "ms": 259
+  },
+  {
+   "source_id": "carriermanagement",
+   "name": "Carrier Management",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 223
+  },
+  {
+   "source_id": "supplychaindive",
+   "name": "Supply Chain Dive",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 179
+  },
+  {
+   "source_id": "freightwaves",
+   "name": "FreightWaves",
+   "kind": "rss",
+   "status": "ok",
+   "items": 56,
+   "error": null,
+   "ms": 135
+  },
+  {
+   "source_id": "prn_insurance",
+   "name": "PR Newswire - Insurance",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 144
+  },
+  {
+   "source_id": "techcrunch",
+   "name": "TechCrunch",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 112
+  },
+  {
+   "source_id": "reinsurancenews",
+   "name": "Reinsurance News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 353
+  },
+  {
+   "source_id": "repairerdriven",
+   "name": "Repairer Driven News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 3808
+  },
+  {
+   "source_id": "artemis",
+   "name": "Artemis",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 292
+  },
+  {
+   "source_id": "bing:\"LEEO\" insurance OR \"Fairmatic\"",
+   "name": "Bing News: \"LEEO\" insurance OR \"Fairmatic\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 238
+  },
+  {
+   "source_id": "bing:Progressive \"commercial auto\"",
+   "name": "Bing News: Progressive \"commercial auto\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 207
+  },
+  {
+   "source_id": "bing:\"One80\" last mile delivery insurance",
+   "name": "Bing News: \"One80\" last mile delivery insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 193
+  },
+  {
+   "source_id": "bing:\"Specialty Program Group\" transportation",
+   "name": "Bing News: \"Specialty Program Group\" transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 227
+  },
+  {
+   "source_id": "bing:\"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "name": "Bing News: \"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 228
+  },
+  {
+   "source_id": "bing:\"HDVI\" insurance",
+   "name": "Bing News: \"HDVI\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 165
+  },
+  {
+   "source_id": "bing:\"Cover Whale\"",
+   "name": "Bing News: \"Cover Whale\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 175
+  },
+  {
+   "source_id": "bing:\"InShare\" insurance delivery",
+   "name": "Bing News: \"InShare\" insurance delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 198
+  },
+  {
+   "source_id": "bing:\"TrueNorth\" final mile insurance",
+   "name": "Bing News: \"TrueNorth\" final mile insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 148
+  },
+  {
+   "source_id": "bing:\"Asero\" insurance transportation",
+   "name": "Bing News: \"Asero\" insurance transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 180
+  },
+  {
+   "source_id": "bing:Amazon \"delivery service partner\" insurance",
+   "name": "Bing News: Amazon \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 211
+  },
+  {
+   "source_id": "bing:\"last-mile delivery\" insurance",
+   "name": "Bing News: \"last-mile delivery\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 225
+  },
+  {
+   "source_id": "bing:\"delivery fleet\" insurance launch",
+   "name": "Bing News: \"delivery fleet\" insurance launch",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 211
+  },
+  {
+   "source_id": "bing:\"delivery service partner\" insurance",
+   "name": "Bing News: \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 198
+  },
+  {
+   "source_id": "bing:gig delivery drivers \"commercial auto\" insurance",
+   "name": "Bing News: gig delivery drivers \"commercial auto\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 211
+  },
+  {
+   "source_id": "bing:insurtech \"commercial auto\" funding",
+   "name": "Bing News: insurtech \"commercial auto\" funding",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 192
+  },
+  {
+   "source_id": "bing:telematics insurance fleet MGA",
+   "name": "Bing News: telematics insurance fleet MGA",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 197
+  },
+  {
+   "source_id": "bing:\"commercial auto\" insurance rates",
+   "name": "Bing News: \"commercial auto\" insurance rates",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 128
+  },
+  {
+   "source_id": "bing:\"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "name": "Bing News: \"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 192
+  },
+  {
+   "source_id": "bing:\"tort reform\" trucking OR delivery",
+   "name": "Bing News: \"tort reform\" trucking OR delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 191
+  },
+  {
+   "source_id": "bing:Amazon DSP delivery contractors",
+   "name": "Bing News: Amazon DSP delivery contractors",
+   "kind": "search",
+   "status": "ok",
+   "items": 7,
+   "error": null,
+   "ms": 215
+  },
+  {
+   "source_id": "bing:parcel delivery volumes",
+   "name": "Bing News: parcel delivery volumes",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 198
+  },
+  {
+   "source_id": "bing:\"commercial auto\" market outlook report",
+   "name": "Bing News: \"commercial auto\" market outlook report",
+   "kind": "search",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 230
+  },
+  {
+   "source_id": "bing:last-mile delivery market report",
+   "name": "Bing News: last-mile delivery market report",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 187
+  },
+  {
+   "source_id": "bing:tariffs freight trucking costs",
+   "name": "Bing News: tariffs freight trucking costs",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 202
+  },
+  {
+   "source_id": "bing:FMCSA insurance minimum",
+   "name": "Bing News: FMCSA insurance minimum",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 188
+  },
+  {
+   "source_id": "bing:delivery driver independent contractor law",
+   "name": "Bing News: delivery driver independent contractor law",
+   "kind": "search",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 211
+  },
+  {
+   "source_id": "fedreg:motor carrier insurance",
+   "name": "Federal Register: motor carrier insurance",
+   "kind": "api",
+   "status": "ok",
+   "items": 7,
+   "error": null,
+   "ms": 171
+  },
+  {
+   "source_id": "fedreg:financial responsibility motor carriers",
+   "name": "Federal Register: financial responsibility motor carriers",
+   "kind": "api",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 221
+  },
+  {
+   "source_id": "fedreg:FMCSA delivery",
+   "name": "Federal Register: FMCSA delivery",
+   "kind": "api",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 162
+  },
+  {
+   "source_id": "sec:\"last-mile delivery\" \"commercial auto\"",
+   "name": "SEC EDGAR: \"last-mile delivery\" \"commercial auto\"",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "sec:\"delivery service partners\" insurance",
+   "name": "SEC EDGAR: \"delivery service partners\" insurance",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "page:one80_lastmile",
+   "name": "Page watch: One80 Last Mile Delivery program",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 1465
+  },
+  {
+   "source_id": "page:progressive_proview",
+   "name": "Page watch: Progressive Snapshot ProView",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 672
+  },
+  {
+   "source_id": "page:bbrown_lastmile",
+   "name": "Page watch: Brown & Brown last/final-mile page",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 312
+  },
+  {
+   "source_id": "page:truenorth_finalmile",
+   "name": "Page watch: TrueNorth Final Mile",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 736
+  },
+  {
+   "source_id": "page:asero_transport",
+   "name": "Page watch: Asero Transportation programs",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 255
+  },
+  {
+   "source_id": "page:marsh_dsp",
+   "name": "Page watch: Marsh Amazon DSP insurance",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 676
+  },
+  {
+   "source_id": "page:inshare_geotab",
+   "name": "Page watch: InShare on Geotab Marketplace",
+   "kind": "page",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 1110
+  }
+ ],
+ "llm_usage": {
+  "input_tokens": 3998,
+  "output_tokens": 2776,
+  "calls": 2,
+  "errors": 0,
+  "provider": "gemini",
+  "by_model": {
+   "gemini-flash-lite-latest": 2
+  },
+  "model_fallbacks": [
+   "gemini-flash-latest -> gemini-flash-lite-latest",
+   "gemini-flash-latest -> gemini-flash-lite-latest"
+  ]
+ },
+ "llm_errors": [],
+ "new": [
+  {
+   "id": "ev_e01ed640b623",
+   "title": "Amazon driver drops off package, snaps delivery photo — then picks it back up and leaves with it",
+   "url": "https://www.msn.com/en-us/lifestyle/other/amazon-driver-drops-off-package-snaps-delivery-photo-then-picks-it-back-up-and-leaves-with-it/ar-AA2iUyHx",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 2,
+   "last_mile_fit": 0.8,
+   "summary": "Home video captures an Amazon delivery driver photographing a package before stealing it back.",
+   "evidence_quote": "Amazon driver drops off package, snaps delivery photo — then picks it back up and leaves with it",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Highlights cargo theft and driver integrity risks in last-mile delivery, reinforcing the need for telematics-based driver monitoring and background screening insights for DSP fleets.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-05T03:00:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-06T09:30:18Z",
+   "first_run": "2026-12-06T09-30-18Z",
+   "last_seen": "2026-12-06T09:30:18Z",
+   "last_updated_run": "2026-12-06T09-30-18Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "research",
+   "fingerprints": [
+    "e01ed640b623"
+   ],
+   "sources": [
+    {
+     "url": "https://www.msn.com/en-us/lifestyle/other/amazon-driver-drops-off-package-snaps-delivery-photo-then-picks-it-back-up-and-leaves-with-it/ar-AA2iUyHx",
+     "publisher": "FreightWire on MSN",
+     "publisher_key": "freightwire on msn",
+     "published": "2026-12-05T03:00:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "last-mile delivery market report"
+    }
+   ],
+   "best_tier": 3,
+   "score": 54.7,
+   "age_days": 1.3,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.88,
+    "last_mile_fit": 0.8
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_34279ebcede6",
+   "title": "Global Low Speed Electric Vehicle Market Report to 2035: Size, Trends, Forecast, and Competitive Analysis | Market to Reach $24 Billion as Fleet Electrification Accelerates",
+   "url": "https://uk.finance.yahoo.com/news/global-low-speed-electric-vehicle-154000761.html",
+   "lane": "research",
+   "event_type": "other",
+   "direction": "tailwind",
+   "materiality": 2,
+   "last_mile_fit": 0.7,
+   "summary": "A market report projects growth for low-speed electric vehicles driven by fleet electrification and contracts.",
+   "evidence_quote": "Global Low Speed Electric Vehicle Market Report to 2035",
+   "companies": [],
+   "implication": "Indicates accelerating EV adoption in delivery fleets, validating Nirvana's focus on underwriting electric cargo vans and last-mile EV safety.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-04T02:41:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-06T09:30:18Z",
+   "first_run": "2026-12-06T09-30-18Z",
+   "last_seen": "2026-12-06T09:30:18Z",
+   "last_updated_run": "2026-12-06T09-30-18Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "research",
+   "fingerprints": [
+    "34279ebcede6"
+   ],
+   "sources": [
+    {
+     "url": "https://uk.finance.yahoo.com/news/global-low-speed-electric-vehicle-154000761.html",
+     "publisher": "Yahoo Finance UK",
+     "publisher_key": "yahoo finance uk",
+     "published": "2026-12-04T02:41:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "last-mile delivery market report"
+    }
+   ],
+   "best_tier": 3,
+   "score": 52.5,
+   "age_days": 2.3,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.8,
+    "last_mile_fit": 0.7
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_4932cf14cc0f",
+   "title": "Before You Hand a Load to a New Broker, Check Its $75,000 Bond on FMCSA’s Record",
+   "url": "https://www.europesays.com/3424090/",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.2,
+   "summary": "Reminders on checking FMCSA broker bond records and payout timelines.",
+   "evidence_quote": "Before You Hand a Load to a New Broker, Check Its $75,000 Bond on FMCSA’s Record",
+   "companies": [],
+   "implication": "Context only",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-05T16:01:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-06T09:30:18Z",
+   "first_run": "2026-12-06T09-30-18Z",
+   "last_seen": "2026-12-06T09:30:18Z",
+   "last_updated_run": "2026-12-06T09-30-18Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "4932cf14cc0f"
+   ],
+   "sources": [
+    {
+     "url": "https://www.europesays.com/3424090/",
+     "publisher": "europesays",
+     "publisher_key": "europesays",
+     "published": "2026-12-05T16:01:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "FMCSA insurance minimum"
+    }
+   ],
+   "best_tier": 3,
+   "score": 49.5,
+   "age_days": 0.7,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.93,
+    "last_mile_fit": 0.2
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_79ececfae36a",
+   "title": "Did you overpay at Wawa? Gas prices under fire in new lawsuit",
+   "url": "https://www.palmbeachpost.com/story/news/2026/12/04/gas-prices-ai-inflation-lawsuit-class-actions-wawa/93082288007/",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 2,
+   "last_mile_fit": 0.1,
+   "summary": "A lawsuit alleges major gas chains used artificial intelligence algorithms to artificially inflate fuel prices.",
+   "evidence_quote": "A new lawsuit claims major gas chains used AI to allegedly inflate fuel prices",
+   "companies": [],
+   "implication": "Context only",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-04T07:12:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-06T09:30:18Z",
+   "first_run": "2026-12-06T09-30-18Z",
+   "last_seen": "2026-12-06T09:30:18Z",
+   "last_updated_run": "2026-12-06T09-30-18Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "79ececfae36a"
+   ],
+   "sources": [
+    {
+     "url": "https://www.palmbeachpost.com/story/news/2026/12/04/gas-prices-ai-inflation-lawsuit-class-actions-wawa/93082288007/",
+     "publisher": "The Palm Beach Post",
+     "publisher_key": "the palm beach post",
+     "published": "2026-12-04T07:12:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"nuclear verdicts\" OR \"social inflation\" auto liability"
+    }
+   ],
+   "best_tier": 3,
+   "score": 46.7,
+   "age_days": 2.1,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.81,
+    "last_mile_fit": 0.1
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_a1bf46a26201",
+   "title": "Mamdani's Amazon attack is socialism masquerading as safety | Opinion",
+   "url": "https://www.yahoo.com/news/politics/articles/mamdanis-amazon-attack-socialism-masquerading-090212561.html",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 1,
+   "last_mile_fit": 0.1,
+   "summary": "An opinion piece discusses political policies regarding Amazon and its CEO in New York City.",
+   "evidence_quote": "Mamdani's Amazon attack is socialism masquerading as safety",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Context only",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-06T01:03:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-06T09:30:18Z",
+   "first_run": "2026-12-06T09-30-18Z",
+   "last_seen": "2026-12-06T09:30:18Z",
+   "last_updated_run": "2026-12-06T09-30-18Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "a1bf46a26201"
+   ],
+   "sources": [
+    {
+     "url": "https://www.yahoo.com/news/politics/articles/mamdanis-amazon-attack-socialism-masquerading-090212561.html",
+     "publisher": "Yahoo",
+     "publisher_key": "yahoo",
+     "published": "2026-12-06T01:03:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    },
+    {
+     "url": "https://www.msn.com/en-us/news/other/mamdanis-amazon-attack-is-socialism-masquerading-as-safety-opinion/ar-AA2iXlBL",
+     "publisher": "USA TODAY on MSN",
+     "publisher_key": "usa today on msn",
+     "published": "2026-12-06T01:02:12Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "delivery driver independent contractor law"
+    }
+   ],
+   "best_tier": 3,
+   "score": 44.0,
+   "age_days": 0.4,
+   "score_parts": {
+    "materiality": 1,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.97,
+    "last_mile_fit": 0.1
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "general news, 2 independent publishers"
+  },
+  {
+   "id": "ev_8519096d5e3d",
+   "title": "Ted Cruz, Texas Democrats Press Trump Admin Over Billions in Border Funds",
+   "url": "https://www.newsweek.com/ted-cruz-texas-democrats-trump-border-funds-12797601",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 1,
+   "last_mile_fit": 0.0,
+   "summary": "Texas officials press the administration over border security costs.",
+   "evidence_quote": "Ted Cruz, Texas Democrats Press Trump Admin Over Billions in Border Funds",
+   "companies": [],
+   "implication": "Context only",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-05T15:35:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-06T09:30:18Z",
+   "first_run": "2026-12-06T09-30-18Z",
+   "last_seen": "2026-12-06T09:30:18Z",
+   "last_updated_run": "2026-12-06T09-30-18Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "8519096d5e3d"
+   ],
+   "sources": [
+    {
+     "url": "https://www.newsweek.com/ted-cruz-texas-democrats-trump-border-funds-12797601",
+     "publisher": "Newsweek",
+     "publisher_key": "newsweek",
+     "published": "2026-12-05T15:35:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    }
+   ],
+   "best_tier": 3,
+   "score": 39.4,
+   "age_days": 0.7,
+   "score_parts": {
+    "materiality": 1,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.93,
+    "last_mile_fit": 0.0
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_b43221b1eba3",
+   "title": "Global Service Robots Market Report 2027-2037 | AI, Humanoids, and Robots-as-a-Service Drive Scalable Growth Amid Labor Shortages",
+   "url": "https://uk.finance.yahoo.com/news/global-robots-market-report-2027-150700664.html",
+   "lane": "research",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 1,
+   "last_mile_fit": 0.2,
+   "summary": "A global service robots market report highlights growth driven by labor shortages and robotics-as-a-service.",
+   "evidence_quote": "Global Service Robots Market Report 2027-2037",
+   "companies": [],
+   "implication": "Context only",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-11-30T02:07:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-06T09:30:18Z",
+   "first_run": "2026-12-06T09-30-18Z",
+   "last_seen": "2026-12-06T09:30:18Z",
+   "last_updated_run": "2026-12-06T09-30-18Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "research",
+   "fingerprints": [
+    "b43221b1eba3"
+   ],
+   "sources": [
+    {
+     "url": "https://uk.finance.yahoo.com/news/global-robots-market-report-2027-150700664.html",
+     "publisher": "Yahoo Finance UK",
+     "publisher_key": "yahoo finance uk",
+     "published": "2026-11-30T02:07:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "last-mile delivery market report"
+    }
+   ],
+   "best_tier": 3,
+   "score": 35.5,
+   "age_days": 6.3,
+   "score_parts": {
+    "materiality": 1,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.54,
+    "last_mile_fit": 0.2
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  }
+ ],
+ "updated": [
+  {
+   "id": "ev_6e70da27b55b",
+   "title": "Dimerco’s December Asia-Pac Freight Report forecasts two air cargo peaks as global manufacturing PMI eases to 52.6",
+   "url": "https://www.greenbaypressgazette.com/press-release/story/213654/dimercos-december-asia-pac-freight-report-forecasts-two-air-cargo-peaks-as-global-manufacturing-pmi-eases-to-52-6/",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 2,
+   "last_mile_fit": 0.2,
+   "summary": "Dimerco's freight report forecasts two air cargo peaks as global manufacturing PMI eases and backlogs affect Singapore.",
+   "evidence_quote": "Dimerco’s December Asia-Pac Freight Report forecasts two air cargo peaks as global manufacturing PMI eases to 52.6",
+   "companies": [],
+   "implication": "Context only",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-02T03:43:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-02T11:59:07Z",
+   "first_run": "2026-12-02T11-59-07Z",
+   "last_seen": "2026-12-06T09:30:18Z",
+   "last_updated_run": "2026-12-06T09-30-18Z",
+   "update_note": "New corroborating source: The Tennessean",
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "6e70da27b55b"
+   ],
+   "sources": [
+    {
+     "url": "https://www.greenbaypressgazette.com/press-release/story/213654/dimercos-december-asia-pac-freight-report-forecasts-two-air-cargo-peaks-as-global-manufacturing-pmi-eases-to-52-6/",
+     "publisher": "Green Bay Press-Gazette",
+     "publisher_key": "green bay press-gazette",
+     "published": "2026-12-02T03:43:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "tariffs freight trucking costs"
+    },
+    {
+     "url": "https://www.oklahoman.com/press-release/story/263401/dimercos-december-asia-pac-freight-report-forecasts-two-air-cargo-peaks-as-global-manufacturing-pmi-eases-to-52-6/",
+     "publisher": "The Oklahoman",
+     "publisher_key": "the oklahoman",
+     "published": "2026-12-02T03:49:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "tariffs freight trucking costs"
+    },
+    {
+     "url": "https://www.tennessean.com/press-release/story/269166/dimercos-december-asia-pac-freight-report-forecasts-two-air-cargo-peaks-as-global-manufacturing-pmi-eases-to-52-6/",
+     "publisher": "The Tennessean",
+     "publisher_key": "the tennessean",
+     "published": "2026-12-02T03:43:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "tariffs freight trucking costs"
+    }
+   ],
+   "best_tier": 3,
+   "score": 48.4,
+   "age_days": 4.2,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.66,
+    "last_mile_fit": 0.2
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "general news, 3 independent publishers"
+  }
+ ],
+ "late_discoveries": [],
+ "quarantine": [],
+ "decisions": [
+  {
+   "title": "Jubilation as Nigerian governor approves 13-month salary bonus for workers",
+   "url": "https://www.msn.com/en-xl/africa/nigeria/jubilation-as-nigerian-governor-approves-13-month-salary-bonus-for-workers/ar-AA2iX4y8",
+   "publisher": "Legit.ng on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Jubilation as Nigerian governor approves 13-month salary bonus for workers",
+   "note": "A Nigerian governor approved a salary bonus for state workers."
+  },
+  {
+   "title": "Mamdani's Amazon attack is socialism masquerading as safety | Opinion",
+   "url": "https://www.yahoo.com/news/politics/articles/mamdanis-amazon-attack-socialism-masquerading-090212561.html",
+   "publisher": "Yahoo",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Mamdani's Amazon attack is socialism masquerading as safety",
+   "note": "Context only"
+  },
+  {
+   "title": "Mamdani's Amazon attack is socialism masquerading as safety | Opinion",
+   "url": "https://www.msn.com/en-us/news/other/mamdanis-amazon-attack-is-socialism-masquerading-as-safety-opinion/ar-AA2iXlBL",
+   "publisher": "USA TODAY on MSN",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "merged into existing event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Mamdani's Amazon attack is socialism masquerading as safety",
+   "note": "ev_a1bf46a26201"
+  },
+  {
+   "title": "Lucid’s Q3 Looked Better. But How Much Better, Really?",
+   "url": "https://www.fool.com/investing/2026/12/06/lucid-s-q3-looked-better-but-how-much-better-really/",
+   "publisher": "The Motley Fool",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Lucid’s Q3 Looked Better. But How Much Better, Really?",
+   "note": "Lucid reported third-quarter financial results with reduced cash consumption and gross margin improvements."
+  },
+  {
+   "title": "3 Businesses That Get Better as They Get Bigger. I’d Hold Them for a Decade.",
+   "url": "https://www.fool.com/investing/2026/12/05/3-businesses-that-get-better-as-they-get-bigger-i-d-hold-them-for-a-decade/",
+   "publisher": "The Motley Fool",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "3 Businesses That Get Better as They Get Bigger",
+   "note": "Financial commentary discusses businesses that scale effectively for long-term holding."
+  },
+  {
+   "title": "England squad ladder: Who will make the World Cup squad?",
+   "url": "https://www.nytimes.com/athletic/7838985/2026/12/06/world-cup-england-squad-ladder/",
+   "publisher": "The New York Times",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "England squad ladder: Who will make the World Cup squad?",
+   "note": "An assessment of the England squad roster for an upcoming World Cup."
+  },
+  {
+   "title": "Before You Hand a Load to a New Broker, Check Its $75,000 Bond on FMCSA’s Record",
+   "url": "https://www.europesays.com/3424090/",
+   "publisher": "europesays",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Before You Hand a Load to a New Broker, Check Its $75,000 Bond on FMCSA’s Record",
+   "note": "Context only"
+  },
+  {
+   "title": "Ted Cruz, Texas Democrats Press Trump Admin Over Billions in Border Funds",
+   "url": "https://www.newsweek.com/ted-cruz-texas-democrats-trump-border-funds-12797601",
+   "publisher": "Newsweek",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Ted Cruz, Texas Democrats Press Trump Admin Over Billions in Border Funds",
+   "note": "Context only"
+  },
+  {
+   "title": "California school failed to call 911 as boy, 14, coughed up blood after viral TikTok challenge: suit",
+   "url": "https://nypost.com/2026/12/05/us-news/chula-vista-school-failed-to-call-911-as-boy-14-coughed-up-blood-after-viral-tiktok-challenge-suit/",
+   "publisher": "New York Post",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "California school failed to call 911 as boy, 14, coughed up blood after viral TikTok challenge: suit",
+   "note": "A school is sued following a student injury sustained during a social media challenge."
+  },
+  {
+   "title": "Amazon driver drops off package, snaps delivery photo — then picks it back up and leaves with it",
+   "url": "https://www.msn.com/en-us/lifestyle/other/amazon-driver-drops-off-package-snaps-delivery-photo-then-picks-it-back-up-and-leaves-with-it/ar-AA2iUyHx",
+   "publisher": "FreightWire on MSN",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Amazon driver drops off package, snaps delivery photo — then picks it back up and leaves with it",
+   "note": "Highlights cargo theft and driver integrity risks in last-mile delivery, reinforcing the need for telematics-based driver monitoring and background screening insights for DSP fleets."
+  },
+  {
+   "title": "Looking back at the hit songs of 2026",
+   "url": "https://www.yahoo.com/news/videos/looking-back-hit-songs-2026-090302218.html",
+   "publisher": "Yahoo",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Looking back at the hit songs of 2026",
+   "note": "A retrospective look at top hit songs and music streaming trends of 2026."
+  },
+  {
+   "title": "5 Best Solar Floodlights of 2026, Lab-Tested and Reviewed",
+   "url": "https://www.consumerreports.org/home-garden/outdoor-lighting/best-solar-floodlights-a8083298312/",
+   "publisher": "Consumer Reports",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "5 Best Solar Floodlights of 2026, Lab-Tested and Reviewed",
+   "note": "Consumer Reports evaluates and reviews solar floodlights."
+  },
+  {
+   "title": "Did you overpay at Wawa? Gas prices under fire in new lawsuit",
+   "url": "https://www.palmbeachpost.com/story/news/2026/12/04/gas-prices-ai-inflation-lawsuit-class-actions-wawa/93082288007/",
+   "publisher": "The Palm Beach Post",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "A new lawsuit claims major gas chains used AI to allegedly inflate fuel prices",
+   "note": "Context only"
+  },
+  {
+   "title": "Global Low Speed Electric Vehicle Market Report to 2035: Size, Trends, Forecast, and Competitive Analysis | Market to Reach $24 Billion as Fleet Electrification Accelerates",
+   "url": "https://uk.finance.yahoo.com/news/global-low-speed-electric-vehicle-154000761.html",
+   "publisher": "Yahoo Finance UK",
+   "lane": "research",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Global Low Speed Electric Vehicle Market Report to 2035",
+   "note": "Indicates accelerating EV adoption in delivery fleets, validating Nirvana's focus on underwriting electric cargo vans and last-mile EV safety."
+  },
+  {
+   "title": "FFIEC Finalizes Changes to Financial Institutions Rating System",
+   "url": "https://ncua.gov/newsroom/press-release/2026/ffiec-finalizes-changes-financial-institutions-rating-system",
+   "publisher": "National Credit Union Administration (NCUA)",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "FFIEC Finalizes Changes to Financial Institutions Rating System",
+   "note": "The FFIEC finalized revisions to the CAMELS financial institutions rating system."
+  },
+  {
+   "title": "박예식 비콘힐스 GC회장·전 대중골프장협회장, 골프 대중화 공로로 체육포장",
+   "url": "https://www.msn.com/ko-kr/news/other/%EB%B0%95%EC%98%88%EC%8B%9D-%EB%B9%84%EC%BD%98%ED%9E%90%EC%8A%A4-gc%ED%9A%8C%EC%9E%A5-%EC%A0%84-%EB%8C%80%EC%A4%91%EA%B3%A8%ED%94%84%EC%9E%A5%ED%98%91%ED%9A%8C%EC%9E%A5-%EA%B3%A8%ED%94%84-%EB%8C%80%EC%A4%91%ED%99%94-%EA%B3%B5%EB%A1%9C%EB%A1%9C-%EC%B2%B4%EC%9C%A1%ED%8F%AC%EC%9E%A5/ar-AA2iLet5",
+   "publisher": "스타뉴스 on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "박예식 비콘힐스 GC회장·전 대중골프장협회장, 골프 대중화 공로로 체육포장",
+   "note": "A golf club executive received a sports advancement medal in South Korea."
+  },
+  {
+   "title": "Blue Bird Q3 CY2026 deep dive: Strategic investments overshadow robust sales and market share gains",
+   "url": "https://stockstory.org/us/stocks/nasdaq/blbd/news/earnings-call/blue-bird-q3-cy2026-deep-dive-strategic-investments-overshadow-robust-sales-and-market-share-gains",
+   "publisher": "stockstory",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Blue Bird Q3 CY2026 deep dive: Strategic investments overshadow robust sales",
+   "note": "School bus manufacturer Blue Bird reported robust fiscal results with rising sales."
+  },
+  {
+   "title": "MDR THÜRINGEN JOURNAL vom 30. November",
+   "url": "https://www.mdr.de/video/mdr-videos/f/video-1692832.html",
+   "publisher": "MDR",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "MDR THÜRINGEN JOURNAL vom 30. November",
+   "note": "A regional news broadcast in Germany covered local trials and awards."
+  },
+  {
+   "title": "Global Service Robots Market Report 2027-2037 | AI, Humanoids, and Robots-as-a-Service Drive Scalable Growth Amid Labor Shortages",
+   "url": "https://uk.finance.yahoo.com/news/global-robots-market-report-2027-150700664.html",
+   "publisher": "Yahoo Finance UK",
+   "lane": "research",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Global Service Robots Market Report 2027-2037",
+   "note": "Context only"
+  }
+ ],
+ "digest": "- Home video captured an Amazon delivery driver stealing back a delivered package, highlighting cargo theft and driver integrity risks that reinforce the need for telematics-based driver monitoring and screening insights for DSP fleets [1].\n- A new market report projects low-speed electric vehicle growth to $24 billion as fleet electrification accelerates, validating Nirvana's focus on underwriting electric cargo vans and last-mile EV safety [2]."
+}
