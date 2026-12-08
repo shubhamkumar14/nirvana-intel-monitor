@@ -1,0 +1,890 @@
+{
+ "run_id": "2026-12-08T12-24-27Z",
+ "run_url": "https://github.com/shubhamkumar14/nirvana-intel-monitor/actions/runs/48059289146",
+ "trigger": "schedule",
+ "repo": "shubhamkumar14/nirvana-intel-monitor",
+ "date": "2026-12-08",
+ "started": "2026-12-08T12:24:27Z",
+ "duration_s": 652.3,
+ "baseline": false,
+ "previous_run": "2026-12-08T03-11-18Z",
+ "previous_started": "2026-12-08T03:11:18Z",
+ "classifier": "llm",
+ "model": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+ "counts": {
+  "raw": 285,
+  "unique": 277,
+  "known_skipped": 230,
+  "attached_existing": 2,
+  "prefiltered_out": 31,
+  "too_old": 0,
+  "deferred": 0,
+  "classified": 13,
+  "irrelevant": 11,
+  "quarantined": 0,
+  "new_events": 2,
+  "updated_events": 2,
+  "late_discoveries": 0,
+  "classifier_errors": 13,
+  "new_source_baseline": 0
+ },
+ "evals": {
+  "source_success_rate": 0.729,
+  "verification_pass_rate": 1.0,
+  "date_coverage": 1.0,
+  "median_age_days_new": 0.5,
+  "dedup_ratio": 0.953,
+  "relevance_rate": 0.154
+ },
+ "health": [
+  {
+   "source_id": "insurancejournal",
+   "name": "Insurance Journal",
+   "kind": "rss",
+   "status": "ok",
+   "items": 30,
+   "error": null,
+   "ms": 441
+  },
+  {
+   "source_id": "carriermanagement",
+   "name": "Carrier Management",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 357
+  },
+  {
+   "source_id": "supplychaindive",
+   "name": "Supply Chain Dive",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 275
+  },
+  {
+   "source_id": "freightwaves",
+   "name": "FreightWaves",
+   "kind": "rss",
+   "status": "ok",
+   "items": 56,
+   "error": null,
+   "ms": 323
+  },
+  {
+   "source_id": "prn_insurance",
+   "name": "PR Newswire - Insurance",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 275
+  },
+  {
+   "source_id": "techcrunch",
+   "name": "TechCrunch",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 167
+  },
+  {
+   "source_id": "reinsurancenews",
+   "name": "Reinsurance News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 276
+  },
+  {
+   "source_id": "repairerdriven",
+   "name": "Repairer Driven News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 247
+  },
+  {
+   "source_id": "artemis",
+   "name": "Artemis",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 272
+  },
+  {
+   "source_id": "bing:\"LEEO\" insurance OR \"Fairmatic\"",
+   "name": "Bing News: \"LEEO\" insurance OR \"Fairmatic\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 511
+  },
+  {
+   "source_id": "bing:Progressive \"commercial auto\"",
+   "name": "Bing News: Progressive \"commercial auto\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 6,
+   "error": null,
+   "ms": 250
+  },
+  {
+   "source_id": "bing:\"One80\" last mile delivery insurance",
+   "name": "Bing News: \"One80\" last mile delivery insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 250
+  },
+  {
+   "source_id": "bing:\"Specialty Program Group\" transportation",
+   "name": "Bing News: \"Specialty Program Group\" transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 218
+  },
+  {
+   "source_id": "bing:\"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "name": "Bing News: \"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 242
+  },
+  {
+   "source_id": "bing:\"HDVI\" insurance",
+   "name": "Bing News: \"HDVI\" insurance",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 189
+  },
+  {
+   "source_id": "bing:\"Cover Whale\"",
+   "name": "Bing News: \"Cover Whale\"",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 174
+  },
+  {
+   "source_id": "bing:\"InShare\" insurance delivery",
+   "name": "Bing News: \"InShare\" insurance delivery",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 191
+  },
+  {
+   "source_id": "bing:\"TrueNorth\" final mile insurance",
+   "name": "Bing News: \"TrueNorth\" final mile insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 214
+  },
+  {
+   "source_id": "bing:\"Asero\" insurance transportation",
+   "name": "Bing News: \"Asero\" insurance transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 3,
+   "error": null,
+   "ms": 393
+  },
+  {
+   "source_id": "bing:Amazon \"delivery service partner\" insurance",
+   "name": "Bing News: Amazon \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 242
+  },
+  {
+   "source_id": "bing:\"last-mile delivery\" insurance",
+   "name": "Bing News: \"last-mile delivery\" insurance",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 208
+  },
+  {
+   "source_id": "bing:\"delivery fleet\" insurance launch",
+   "name": "Bing News: \"delivery fleet\" insurance launch",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 246
+  },
+  {
+   "source_id": "bing:\"delivery service partner\" insurance",
+   "name": "Bing News: \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 268
+  },
+  {
+   "source_id": "bing:gig delivery drivers \"commercial auto\" insurance",
+   "name": "Bing News: gig delivery drivers \"commercial auto\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 298
+  },
+  {
+   "source_id": "bing:insurtech \"commercial auto\" funding",
+   "name": "Bing News: insurtech \"commercial auto\" funding",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 374
+  },
+  {
+   "source_id": "bing:telematics insurance fleet MGA",
+   "name": "Bing News: telematics insurance fleet MGA",
+   "kind": "search",
+   "status": "ok",
+   "items": 8,
+   "error": null,
+   "ms": 261
+  },
+  {
+   "source_id": "bing:\"commercial auto\" insurance rates",
+   "name": "Bing News: \"commercial auto\" insurance rates",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 350
+  },
+  {
+   "source_id": "bing:\"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "name": "Bing News: \"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 214
+  },
+  {
+   "source_id": "bing:\"tort reform\" trucking OR delivery",
+   "name": "Bing News: \"tort reform\" trucking OR delivery",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 198
+  },
+  {
+   "source_id": "bing:Amazon DSP delivery contractors",
+   "name": "Bing News: Amazon DSP delivery contractors",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 213
+  },
+  {
+   "source_id": "bing:parcel delivery volumes",
+   "name": "Bing News: parcel delivery volumes",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 195
+  },
+  {
+   "source_id": "bing:\"commercial auto\" market outlook report",
+   "name": "Bing News: \"commercial auto\" market outlook report",
+   "kind": "search",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 236
+  },
+  {
+   "source_id": "bing:last-mile delivery market report",
+   "name": "Bing News: last-mile delivery market report",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 257
+  },
+  {
+   "source_id": "bing:tariffs freight trucking costs",
+   "name": "Bing News: tariffs freight trucking costs",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 186
+  },
+  {
+   "source_id": "bing:FMCSA insurance minimum",
+   "name": "Bing News: FMCSA insurance minimum",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 221
+  },
+  {
+   "source_id": "bing:delivery driver independent contractor law",
+   "name": "Bing News: delivery driver independent contractor law",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 213
+  },
+  {
+   "source_id": "fedreg:motor carrier insurance",
+   "name": "Federal Register: motor carrier insurance",
+   "kind": "api",
+   "status": "ok",
+   "items": 7,
+   "error": null,
+   "ms": 347
+  },
+  {
+   "source_id": "fedreg:financial responsibility motor carriers",
+   "name": "Federal Register: financial responsibility motor carriers",
+   "kind": "api",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 347
+  },
+  {
+   "source_id": "fedreg:FMCSA delivery",
+   "name": "Federal Register: FMCSA delivery",
+   "kind": "api",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 331
+  },
+  {
+   "source_id": "sec:\"last-mile delivery\" \"commercial auto\"",
+   "name": "SEC EDGAR: \"last-mile delivery\" \"commercial auto\"",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "sec:\"delivery service partners\" insurance",
+   "name": "SEC EDGAR: \"delivery service partners\" insurance",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "page:one80_lastmile",
+   "name": "Page watch: One80 Last Mile Delivery program",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 1653
+  },
+  {
+   "source_id": "page:progressive_proview",
+   "name": "Page watch: Progressive Snapshot ProView",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 764
+  },
+  {
+   "source_id": "page:bbrown_lastmile",
+   "name": "Page watch: Brown & Brown last/final-mile page",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 255
+  },
+  {
+   "source_id": "page:truenorth_finalmile",
+   "name": "Page watch: TrueNorth Final Mile",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 1135
+  },
+  {
+   "source_id": "page:asero_transport",
+   "name": "Page watch: Asero Transportation programs",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 352
+  },
+  {
+   "source_id": "page:marsh_dsp",
+   "name": "Page watch: Marsh Amazon DSP insurance",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 916
+  },
+  {
+   "source_id": "page:inshare_geotab",
+   "name": "Page watch: InShare on Geotab Marketplace",
+   "kind": "page",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 2279
+  }
+ ],
+ "llm_usage": {
+  "input_tokens": 562,
+  "output_tokens": 75,
+  "calls": 1,
+  "errors": 1,
+  "provider": "gemini",
+  "by_model": {
+   "gemini-flash-lite-latest": 1
+  },
+  "model_fallbacks": [
+   "gemini-flash-latest -> gemini-flash-lite-latest"
+  ]
+ },
+ "llm_errors": [
+  "gemini:gemini-flash-lite-latest HTTP 503: b'[{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try aga"
+ ],
+ "new": [
+  {
+   "id": "ev_5f65d0daa062",
+   "title": "DUAL predicts slowdown in property rate cuts and growing AI impact on claims",
+   "url": "https://www.reinsurancene.ws/dual-predicts-slowdown-in-property-rate-cuts-and-growing-ai-impact-on-claims/",
+   "lane": "market_driver",
+   "event_type": "leadership",
+   "direction": "neutral",
+   "materiality": 3,
+   "last_mile_fit": 0.3,
+   "summary": "DUAL predicts slowdown in property rate cuts and growing AI impact on claims",
+   "evidence_quote": "DUAL predicts slowdown in property rate cuts and growing AI impact on claims",
+   "companies": [],
+   "implication": "Affects loss costs or demand in last-mile commercial auto; feed into pricing assumptions.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-08T08:00:43Z",
+   "date_known": true,
+   "first_seen": "2026-12-08T12:24:27Z",
+   "first_run": "2026-12-08T12-24-27Z",
+   "last_seen": "2026-12-08T12:24:27Z",
+   "last_updated_run": "2026-12-08T12-24-27Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "rules-fallback",
+   "lane_hint": null,
+   "fingerprints": [
+    "5f65d0daa062"
+   ],
+   "sources": [
+    {
+     "url": "https://www.reinsurancene.ws/dual-predicts-slowdown-in-property-rate-cuts-and-growing-ai-impact-on-claims/",
+     "publisher": "Reinsurance News",
+     "publisher_key": "reinsurance news",
+     "published": "2026-12-08T08:00:43Z",
+     "tier": 2,
+     "source_id": "reinsurancenews",
+     "query": null
+    }
+   ],
+   "best_tier": 2,
+   "score": 63.0,
+   "age_days": 0.2,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 2,
+    "recency": 0.98,
+    "last_mile_fit": 0.3
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "trade press, single source, rules classifier (no AI)"
+  },
+  {
+   "id": "ev_5c9cc9de9a64",
+   "title": "Distinguished Programs taps AXA XL veteran for umbrella lead",
+   "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/distinguished-programs-taps-axa-xl-veteran-for-umbrella-lead-600263.aspx",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 3,
+   "last_mile_fit": 0.3,
+   "summary": "Distinguished Programs taps AXA XL veteran for umbrella lead",
+   "evidence_quote": "Distinguished Programs taps AXA XL veteran for umbrella lead",
+   "companies": [],
+   "implication": "Affects loss costs or demand in last-mile commercial auto; feed into pricing assumptions.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-07T18:21:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-08T12:24:27Z",
+   "first_run": "2026-12-08T12-24-27Z",
+   "last_seen": "2026-12-08T12:24:27Z",
+   "last_updated_run": "2026-12-08T12-24-27Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "rules-fallback",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "5c9cc9de9a64"
+   ],
+   "sources": [
+    {
+     "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/distinguished-programs-taps-axa-xl-veteran-for-umbrella-lead-600263.aspx",
+     "publisher": "Insurance Business America",
+     "publisher_key": "insurance business america",
+     "published": "2026-12-07T18:21:00Z",
+     "tier": 2,
+     "source_id": "bing_news",
+     "query": "\"nuclear verdicts\" OR \"social inflation\" auto liability"
+    }
+   ],
+   "best_tier": 2,
+   "score": 62.2,
+   "age_days": 0.8,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 2,
+    "recency": 0.93,
+    "last_mile_fit": 0.3
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "trade press, single source, rules classifier (no AI)"
+  }
+ ],
+ "updated": [
+  {
+   "id": "ev_471fd404496d",
+   "title": "Despite Slight Drop in Q3, Cargo Theft Triples at Truck Stops",
+   "url": "https://www.carriermanagement.com/news/2026/12/03/294535.htm",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 2,
+   "last_mile_fit": 0.4,
+   "summary": "Cargo theft incidents remain high heading into the holiday season despite an 8% year-over-year drop in Q3.",
+   "evidence_quote": "Despite Slight Drop in Q3, Cargo Theft Triples at Truck Stops",
+   "companies": [
+    "Overhaul"
+   ],
+   "implication": "Context only. Cargo theft is a risk factor for parcel fleets, but primary exposure for Nirvana remains commercial auto liability and physical damage.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-03T15:41:28Z",
+   "date_known": true,
+   "first_seen": "2026-12-03T16:05:04Z",
+   "first_run": "2026-12-03T16-05-04Z",
+   "last_seen": "2026-12-08T12:24:27Z",
+   "last_updated_run": "2026-12-08T12-24-27Z",
+   "update_note": "New corroborating source: Insurance Journal",
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": null,
+   "fingerprints": [
+    "471fd404496d"
+   ],
+   "sources": [
+    {
+     "url": "https://www.carriermanagement.com/news/2026/12/03/294535.htm",
+     "publisher": "Carrier Management",
+     "publisher_key": "carrier management",
+     "published": "2026-12-03T15:41:28Z",
+     "tier": 2,
+     "source_id": "carriermanagement",
+     "query": null
+    },
+    {
+     "url": "https://www.insurancejournal.com/news/national/2026/12/08/894563.htm",
+     "publisher": "Insurance Journal",
+     "publisher_key": "insurance journal",
+     "published": "2026-12-08T06:15:23Z",
+     "tier": 2,
+     "source_id": "insurancejournal",
+     "query": null
+    }
+   ],
+   "best_tier": 2,
+   "score": 53.5,
+   "age_days": 4.9,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 2,
+    "recency": 0.62,
+    "last_mile_fit": 0.4
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "trade press, 2 independent publishers"
+  },
+  {
+   "id": "ev_348e9e054e81",
+   "title": "Gas station chains allegedly used AI to keep prices high, lawsuit says",
+   "url": "https://finance.yahoo.com/economy/policy/articles/gas-station-chains-allegedly-used-232659132.html",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 2,
+   "last_mile_fit": 0.1,
+   "summary": "A proposed class-action lawsuit alleges six gas station chains used AI software to coordinate prices.",
+   "evidence_quote": "Gas station chains allegedly used AI to keep prices high",
+   "companies": [],
+   "implication": "Litigation trends targeting algorithmic pricing models highlight regulatory scrutiny on AI usage across sectors.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-03T15:25:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-04T02:34:17Z",
+   "first_run": "2026-12-04T02-34-17Z",
+   "last_seen": "2026-12-08T12:24:27Z",
+   "last_updated_run": "2026-12-08T12-24-27Z",
+   "update_note": "New corroborating source: USA TODAY",
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "348e9e054e81"
+   ],
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/economy/policy/articles/gas-station-chains-allegedly-used-232659132.html",
+     "publisher": "Yahoo Finance",
+     "publisher_key": "yahoo finance",
+     "published": "2026-12-03T15:25:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"nuclear verdicts\" OR \"social inflation\" auto liability"
+    },
+    {
+     "url": "https://www.usatoday.com/story/news/nation/2026/12/03/gas-station-chains-ai-price-fixing-lawsuit/93072740007/",
+     "publisher": "USA TODAY",
+     "publisher_key": "usa today",
+     "published": "2026-12-03T15:25:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"nuclear verdicts\" OR \"social inflation\" auto liability"
+    }
+   ],
+   "best_tier": 3,
+   "score": 46.8,
+   "age_days": 4.9,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.62,
+    "last_mile_fit": 0.1
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "general news, 2 independent publishers"
+  }
+ ],
+ "late_discoveries": [],
+ "quarantine": [],
+ "decisions": [
+  {
+   "title": "DUAL predicts slowdown in property rate cuts and growing AI impact on claims",
+   "url": "https://www.reinsurancene.ws/dual-predicts-slowdown-in-property-rate-cuts-and-growing-ai-impact-on-claims/",
+   "publisher": "Reinsurance News",
+   "lane": "market_driver",
+   "event_type": "leadership",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "rules-fallback",
+   "evidence_quote": "DUAL predicts slowdown in property rate cuts and growing AI impact on claims",
+   "note": "Affects loss costs or demand in last-mile commercial auto; feed into pricing assumptions."
+  },
+  {
+   "title": "Barcelona offered chance to sign €23 million-rated defender wanted by Liverpool, Arsenal",
+   "url": "https://sports.yahoo.com/soccer/articles/barcelona-offered-chance-sign-23-113100435.html",
+   "publisher": "Yahoo Sports",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "rules-fallback",
+   "evidence_quote": "Barcelona offered chance to sign €23 million-rated defender wanted by Liverpool, Arsenal",
+   "note": "Barcelona offered chance to sign €23 million-rated defender wanted by Liverpool, Arsenal"
+  },
+  {
+   "title": "Making the Delivery Apps Pay Up",
+   "url": "https://www.newyorker.com/news/the-lede/making-the-delivery-apps-pay-up",
+   "publisher": "The New Yorker",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "rules-fallback",
+   "evidence_quote": "Making the Delivery Apps Pay Up",
+   "note": "Making the Delivery Apps Pay Up"
+  },
+  {
+   "title": "U.P. utility plans to sell Michigan operations. What will happen to customer rates?",
+   "url": "https://www.mlive.com/news/2026/12/up-utility-plans-to-sell-michigan-operations-what-will-happen-to-customer-rates.html",
+   "publisher": "mlive",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "rules-fallback",
+   "evidence_quote": "U.P. utility plans to sell Michigan operations. What will happen to customer rates?",
+   "note": "U.P. utility plans to sell Michigan operations. What will happen to customer rates?"
+  },
+  {
+   "title": "'Pop, pop, pop': 2 homes in a single Clermont neighborhood report being struck by gunfire",
+   "url": "https://www.wesh.com/article/clermont-neighborhood-homes-report-being-struck-by-gunfire/74635680",
+   "publisher": "WESH",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "rules-fallback",
+   "evidence_quote": "'Pop, pop, pop': 2 homes in a single Clermont neighborhood report being struck by gunfire",
+   "note": "'Pop, pop, pop': 2 homes in a single Clermont neighborhood report being struck by gunfire"
+  },
+  {
+   "title": "Distinguished Programs taps AXA XL veteran for umbrella lead",
+   "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/distinguished-programs-taps-axa-xl-veteran-for-umbrella-lead-600263.aspx",
+   "publisher": "Insurance Business America",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "rules-fallback",
+   "evidence_quote": "Distinguished Programs taps AXA XL veteran for umbrella lead",
+   "note": "Affects loss costs or demand in last-mile commercial auto; feed into pricing assumptions."
+  },
+  {
+   "title": "Black Chamber Of Commerce Warns Of Looming Black Employment Crisis In New York City",
+   "url": "https://blackstarnews.com/black-chamber-of-commerce-warns-of-looming-black-employment-crisis-in-new-york-city/",
+   "publisher": "Black Star News",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "rules-fallback",
+   "evidence_quote": "Black Chamber Of Commerce Warns Of Looming Black Employment Crisis In New York City",
+   "note": "Black Chamber Of Commerce Warns Of Looming Black Employment Crisis In New York City"
+  },
+  {
+   "title": "LexisNexis Risk Solutions Adds AI-Agent Detection for Insurers",
+   "url": "https://www.unite.ai/lexisnexis-risk-solutions-adds-ai-agent-detection-for-insurers/",
+   "publisher": "Unite.AI",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "rules-fallback",
+   "evidence_quote": "LexisNexis Risk Solutions Adds AI-Agent Detection for Insurers",
+   "note": "LexisNexis Risk Solutions Adds AI-Agent Detection for Insurers"
+  },
+  {
+   "title": "A500ETF（159339）2026年12月7日申赎清单调整：南京高科增持居前，其余成份股数量未现明显减持",
+   "url": "https://finance.sina.com.cn/money/fund/aiassistant/etfssqd/2026-12-07/doc-inkchcza3535136.shtml",
+   "publisher": "新浪财经",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "rules-fallback",
+   "evidence_quote": "A500ETF（159339）2026年12月7日申赎清单调整：南京高科增持居前，其余成份股数量未现明显减持",
+   "note": "A500ETF（159339）2026年12月7日申赎清单调整：南京高科增持居前，其余成份股数量未现明显减持"
+  },
+  {
+   "title": "光伏50（516880）2026年12月7日申赎清单调整：大全能源增持居前，其余成份股数量未现明显减持",
+   "url": "https://finance.sina.com.cn/money/fund/aiassistant/etfssqd/2026-12-07/doc-inkchcyv3522128.shtml",
+   "publisher": "新浪财经",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "rules-fallback",
+   "evidence_quote": "光伏50（516880）2026年12月7日申赎清单调整：大全能源增持居前，其余成份股数量未现明显减持",
+   "note": "光伏50（516880）2026年12月7日申赎清单调整：大全能源增持居前，其余成份股数量未现明显减持"
+  },
+  {
+   "title": "The Mediterranean Needs a Shared Resilience Strategy",
+   "url": "https://www.atalayar.com/en/opinion/abdulla-saeed-alhebsi/the-mediterranean-needs-shared-resilience-strategy/20261204192230231043.html",
+   "publisher": "Atalayar",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "rules-fallback",
+   "evidence_quote": "The Mediterranean Needs a Shared Resilience Strategy",
+   "note": "The Mediterranean Needs a Shared Resilience Strategy"
+  },
+  {
+   "title": "Connecticut proposes ongoing testing of AI in underwriting and claims",
+   "url": "https://www.insurancebusinessmag.com/us/news/technology/connecticut-proposes-ongoing-testing-of-ai-in-underwriting-and-claims-599977.aspx",
+   "publisher": "Insurance Business America",
+   "lane": "irrelevant",
+   "event_type": "litigation_claims",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "rules-fallback",
+   "evidence_quote": "Connecticut proposes ongoing testing of AI in underwriting and claims",
+   "note": "Connecticut proposes ongoing testing of AI in underwriting and claims"
+  },
+  {
+   "title": "Τράπεζες: Επιστροφή έως 10% σε σούπερ μάρκετ, πετρέλαιο θέρμανσης και λογαριασμούς ενέργειας ...",
+   "url": "https://www.msn.com/el-gr/money/general/%CF%84%CF%81%CE%AC%CF%80%CE%B5%CE%B6%CE%B5%CF%82-%CE%B5%CF%80%CE%B9%CF%83%CF%84%CF%81%CE%BF%CF%86%CE%AE-%CE%AD%CF%89%CF%82-10-%CF%83%CE%B5-%CF%83%CE%BF%CF%8D%CF%80%CE%B5%CF%81-%CE%BC%CE%AC%CF%81%CE%BA%CE%B5%CF%84-%CF%80%CE%B5%CF%84%CF%81%CE%AD%CE%BB%CE%B1%CE%B9%CE%BF-%CE%B8%CE%AD%CF%81%CE%BC%CE%B1%CE%BD%CF%83%CE%B7%CF%82-%CE%BA%CE%B1%CE%B9-%CE%BB%CE%BF%CE%B3%CE%B1%CF%81%CE%B9%CE%B1%CF%83%CE%BC%CE%BF%CF%8D%CF%82-%CE%B5%CE%BD%CE%AD%CF%81%CE%B3%CE%B5%CE%B9%CE%B1%CF%82-%CF%8C%CE%BB%CE%B5%CF%82-%CE%BF%CE%B9-%CF%80%CF%81%CE%BF%CF%83%CF%86%CE%BF%CF%81%CE%AD%CF%82/ar-AA2iMmHV",
+   "publisher": "Πρώτο Θέμα on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "rules-fallback",
+   "evidence_quote": "Τράπεζες: Επιστροφή έως 10% σε σούπερ μάρκετ, πετρέλαιο θέρμανσης και λογαριασμούς ενέργειας ...",
+   "note": "Τράπεζες: Επιστροφή έως 10% σε σούπερ μάρκετ, πετρέλαιο θέρμανσης και λογαριασμούς ενέργειας ..."
+  }
+ ],
+ "digest": "- Gas station chains face a class-action lawsuit alleging they used AI software to coordinate prices, highlighting growing regulatory scrutiny and litigation risks targeting algorithmic pricing models across sectors [4].\n- Cargo theft incidents at truck stops remain high heading into the holiday season despite an 8% year-over-year drop in Q3, presenting a risk factor for parcel fleets [3]."
+}
