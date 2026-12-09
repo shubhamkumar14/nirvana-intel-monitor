@@ -1,0 +1,1909 @@
+{
+ "run_id": "2026-12-09T13-43-02Z",
+ "run_url": "https://github.com/shubhamkumar14/nirvana-intel-monitor/actions/runs/48315368685",
+ "trigger": "schedule",
+ "repo": "shubhamkumar14/nirvana-intel-monitor",
+ "date": "2026-12-09",
+ "started": "2026-12-09T13:43:02Z",
+ "duration_s": 397.9,
+ "baseline": false,
+ "previous_run": "2026-12-09T00-20-06Z",
+ "previous_started": "2026-12-09T00:20:06Z",
+ "classifier": "llm",
+ "model": "gemini:gemini-flash-latest",
+ "counts": {
+  "raw": 381,
+  "unique": 363,
+  "known_skipped": 285,
+  "attached_existing": 2,
+  "prefiltered_out": 38,
+  "too_old": 0,
+  "deferred": 0,
+  "classified": 37,
+  "irrelevant": 22,
+  "quarantined": 0,
+  "new_events": 15,
+  "updated_events": 2,
+  "late_discoveries": 0,
+  "classifier_errors": 0,
+  "new_source_baseline": 0
+ },
+ "evals": {
+  "source_success_rate": 0.958,
+  "verification_pass_rate": 1.0,
+  "date_coverage": 1.0,
+  "median_age_days_new": 0.6,
+  "dedup_ratio": 0.898,
+  "relevance_rate": 0.405
+ },
+ "health": [
+  {
+   "source_id": "insurancejournal",
+   "name": "Insurance Journal",
+   "kind": "rss",
+   "status": "ok",
+   "items": 30,
+   "error": null,
+   "ms": 427
+  },
+  {
+   "source_id": "carriermanagement",
+   "name": "Carrier Management",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 401
+  },
+  {
+   "source_id": "supplychaindive",
+   "name": "Supply Chain Dive",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 125
+  },
+  {
+   "source_id": "freightwaves",
+   "name": "FreightWaves",
+   "kind": "rss",
+   "status": "ok",
+   "items": 56,
+   "error": null,
+   "ms": 198
+  },
+  {
+   "source_id": "prn_insurance",
+   "name": "PR Newswire - Insurance",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 167
+  },
+  {
+   "source_id": "techcrunch",
+   "name": "TechCrunch",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 106
+  },
+  {
+   "source_id": "reinsurancenews",
+   "name": "Reinsurance News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 256
+  },
+  {
+   "source_id": "repairerdriven",
+   "name": "Repairer Driven News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 145
+  },
+  {
+   "source_id": "artemis",
+   "name": "Artemis",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 332
+  },
+  {
+   "source_id": "bing:\"LEEO\" insurance OR \"Fairmatic\"",
+   "name": "Bing News: \"LEEO\" insurance OR \"Fairmatic\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 297
+  },
+  {
+   "source_id": "bing:Progressive \"commercial auto\"",
+   "name": "Bing News: Progressive \"commercial auto\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 8,
+   "error": null,
+   "ms": 210
+  },
+  {
+   "source_id": "bing:\"One80\" last mile delivery insurance",
+   "name": "Bing News: \"One80\" last mile delivery insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 3,
+   "error": null,
+   "ms": 159
+  },
+  {
+   "source_id": "bing:\"Specialty Program Group\" transportation",
+   "name": "Bing News: \"Specialty Program Group\" transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 182
+  },
+  {
+   "source_id": "bing:\"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "name": "Bing News: \"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 221
+  },
+  {
+   "source_id": "bing:\"HDVI\" insurance",
+   "name": "Bing News: \"HDVI\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 190
+  },
+  {
+   "source_id": "bing:\"Cover Whale\"",
+   "name": "Bing News: \"Cover Whale\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 286
+  },
+  {
+   "source_id": "bing:\"InShare\" insurance delivery",
+   "name": "Bing News: \"InShare\" insurance delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 178
+  },
+  {
+   "source_id": "bing:\"TrueNorth\" final mile insurance",
+   "name": "Bing News: \"TrueNorth\" final mile insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 196
+  },
+  {
+   "source_id": "bing:\"Asero\" insurance transportation",
+   "name": "Bing News: \"Asero\" insurance transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 196
+  },
+  {
+   "source_id": "bing:Amazon \"delivery service partner\" insurance",
+   "name": "Bing News: Amazon \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 189
+  },
+  {
+   "source_id": "bing:\"last-mile delivery\" insurance",
+   "name": "Bing News: \"last-mile delivery\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 175
+  },
+  {
+   "source_id": "bing:\"delivery fleet\" insurance launch",
+   "name": "Bing News: \"delivery fleet\" insurance launch",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 223
+  },
+  {
+   "source_id": "bing:\"delivery service partner\" insurance",
+   "name": "Bing News: \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 200
+  },
+  {
+   "source_id": "bing:gig delivery drivers \"commercial auto\" insurance",
+   "name": "Bing News: gig delivery drivers \"commercial auto\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 202
+  },
+  {
+   "source_id": "bing:insurtech \"commercial auto\" funding",
+   "name": "Bing News: insurtech \"commercial auto\" funding",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 203
+  },
+  {
+   "source_id": "bing:telematics insurance fleet MGA",
+   "name": "Bing News: telematics insurance fleet MGA",
+   "kind": "search",
+   "status": "ok",
+   "items": 9,
+   "error": null,
+   "ms": 171
+  },
+  {
+   "source_id": "bing:\"commercial auto\" insurance rates",
+   "name": "Bing News: \"commercial auto\" insurance rates",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 197
+  },
+  {
+   "source_id": "bing:\"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "name": "Bing News: \"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 195
+  },
+  {
+   "source_id": "bing:\"tort reform\" trucking OR delivery",
+   "name": "Bing News: \"tort reform\" trucking OR delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 275
+  },
+  {
+   "source_id": "bing:Amazon DSP delivery contractors",
+   "name": "Bing News: Amazon DSP delivery contractors",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 314
+  },
+  {
+   "source_id": "bing:parcel delivery volumes",
+   "name": "Bing News: parcel delivery volumes",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 196
+  },
+  {
+   "source_id": "bing:\"commercial auto\" market outlook report",
+   "name": "Bing News: \"commercial auto\" market outlook report",
+   "kind": "search",
+   "status": "ok",
+   "items": 6,
+   "error": null,
+   "ms": 233
+  },
+  {
+   "source_id": "bing:last-mile delivery market report",
+   "name": "Bing News: last-mile delivery market report",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 197
+  },
+  {
+   "source_id": "bing:tariffs freight trucking costs",
+   "name": "Bing News: tariffs freight trucking costs",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 194
+  },
+  {
+   "source_id": "bing:FMCSA insurance minimum",
+   "name": "Bing News: FMCSA insurance minimum",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 201
+  },
+  {
+   "source_id": "bing:delivery driver independent contractor law",
+   "name": "Bing News: delivery driver independent contractor law",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 205
+  },
+  {
+   "source_id": "fedreg:motor carrier insurance",
+   "name": "Federal Register: motor carrier insurance",
+   "kind": "api",
+   "status": "ok",
+   "items": 8,
+   "error": null,
+   "ms": 101
+  },
+  {
+   "source_id": "fedreg:financial responsibility motor carriers",
+   "name": "Federal Register: financial responsibility motor carriers",
+   "kind": "api",
+   "status": "ok",
+   "items": 5,
+   "error": null,
+   "ms": 135
+  },
+  {
+   "source_id": "fedreg:FMCSA delivery",
+   "name": "Federal Register: FMCSA delivery",
+   "kind": "api",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 141
+  },
+  {
+   "source_id": "sec:\"last-mile delivery\" \"commercial auto\"",
+   "name": "SEC EDGAR: \"last-mile delivery\" \"commercial auto\"",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "sec:\"delivery service partners\" insurance",
+   "name": "SEC EDGAR: \"delivery service partners\" insurance",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "page:one80_lastmile",
+   "name": "Page watch: One80 Last Mile Delivery program",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 2209
+  },
+  {
+   "source_id": "page:progressive_proview",
+   "name": "Page watch: Progressive Snapshot ProView",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 477
+  },
+  {
+   "source_id": "page:bbrown_lastmile",
+   "name": "Page watch: Brown & Brown last/final-mile page",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 286
+  },
+  {
+   "source_id": "page:truenorth_finalmile",
+   "name": "Page watch: TrueNorth Final Mile",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 478
+  },
+  {
+   "source_id": "page:asero_transport",
+   "name": "Page watch: Asero Transportation programs",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 177
+  },
+  {
+   "source_id": "page:marsh_dsp",
+   "name": "Page watch: Marsh Amazon DSP insurance",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 1755
+  },
+  {
+   "source_id": "page:inshare_geotab",
+   "name": "Page watch: InShare on Geotab Marketplace",
+   "kind": "page",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 2375
+  }
+ ],
+ "llm_usage": {
+  "input_tokens": 7519,
+  "output_tokens": 5941,
+  "calls": 3,
+  "errors": 0,
+  "provider": "gemini",
+  "by_model": {
+   "gemini-flash-latest": 3
+  }
+ },
+ "llm_errors": [],
+ "new": [
+  {
+   "id": "ev_4937fe00f1e6",
+   "title": "US casualty insurance faces mounting reserve pressure in 2027",
+   "url": "https://beinsure.com/news/us-casualty-insurance-faces-mounting-reserve-pressure/",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "tailwind",
+   "materiality": 4,
+   "last_mile_fit": 0.5,
+   "summary": "US commercial casualty insurers face persistent reserve strain in 2027 driven by heightened litigation and claims severity.",
+   "evidence_quote": "US commercial casualty insurers face another year of difficult reserving conditions as litigation activity and higher-than-expected claims severity increase",
+   "companies": [],
+   "implication": "Incumbent reserve distress creates hard market pricing conditions, offering an advantage to telematics-based MGAs with accurate real-time risk selection.",
+   "action": "respond",
+   "watchlist_companies": [],
+   "published": "2026-12-08T07:47:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-09T13:43:02Z",
+   "first_run": "2026-12-09T13-43-02Z",
+   "last_seen": "2026-12-09T13:43:02Z",
+   "last_updated_run": "2026-12-09T13-43-02Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "competitor_move",
+   "fingerprints": [
+    "4937fe00f1e6"
+   ],
+   "sources": [
+    {
+     "url": "https://beinsure.com/news/us-casualty-insurance-faces-mounting-reserve-pressure/",
+     "publisher": "beinsure",
+     "publisher_key": "beinsure",
+     "published": "2026-12-08T07:47:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "Progressive \"commercial auto\""
+    }
+   ],
+   "best_tier": 3,
+   "score": 67.8,
+   "age_days": 1.2,
+   "score_parts": {
+    "materiality": 4,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.88,
+    "last_mile_fit": 0.5
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_eef788166198",
+   "title": "Bartholomew Charles, of Smithtown, killed after vehicle crashes into his FedEx truck in Jamesport",
+   "url": "https://www.newsday.com/long-island/suffolk/fedex-driver-killed-jamesport-xyon4oar",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 3,
+   "last_mile_fit": 0.8,
+   "summary": "A FedEx delivery driver was struck and killed in New York after an SUV rear-ended his parked delivery vehicle.",
+   "evidence_quote": "Delivery driver Bartholomew Charles, 64, of Smithtown, was outside his FedEx truck about 3:45 p.m.",
+   "companies": [
+    "FedEx"
+   ],
+   "implication": "Highlights severe roadside loss exposures for parcel delivery drivers during curbside stops, reinforcing the need for telematics driver safety protocols.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-08T17:46:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-09T13:43:02Z",
+   "first_run": "2026-12-09T13-43-02Z",
+   "last_seen": "2026-12-09T13:43:02Z",
+   "last_updated_run": "2026-12-09T13-43-02Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "eef788166198"
+   ],
+   "sources": [
+    {
+     "url": "https://www.newsday.com/long-island/suffolk/fedex-driver-killed-jamesport-xyon4oar",
+     "publisher": "Newsday",
+     "publisher_key": "newsday",
+     "published": "2026-12-08T17:46:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    }
+   ],
+   "best_tier": 3,
+   "score": 63.3,
+   "age_days": 0.8,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.92,
+    "last_mile_fit": 0.8
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_5d069d876de1",
+   "title": "Grocery delivery service expands to more cities, towns: Is yours one of them?",
+   "url": "https://www.mlive.com/news/2026/12/grocery-delivery-service-expands-to-more-cities-towns-is-yours-one-of-them.html",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "tailwind",
+   "materiality": 3,
+   "last_mile_fit": 0.7,
+   "summary": "Amazon expanded same-day fresh grocery delivery to thousands of additional locations across the United States.",
+   "evidence_quote": "Amazon has expanded its Same-Day",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Expansion in same-day grocery delivery increases route density and demand for contracted last-mile delivery capacity.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-08T21:59:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-09T13:43:02Z",
+   "first_run": "2026-12-09T13-43-02Z",
+   "last_seen": "2026-12-09T13:43:02Z",
+   "last_updated_run": "2026-12-09T13-43-02Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "5d069d876de1"
+   ],
+   "sources": [
+    {
+     "url": "https://www.mlive.com/news/2026/12/grocery-delivery-service-expands-to-more-cities-towns-is-yours-one-of-them.html",
+     "publisher": "mlive",
+     "publisher_key": "mlive",
+     "published": "2026-12-08T21:59:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    }
+   ],
+   "best_tier": 3,
+   "score": 62.6,
+   "age_days": 0.7,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.94,
+    "last_mile_fit": 0.7
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_5014815dfc13",
+   "title": "Amazon just expanded same-day grocery delivery to 3,000+ U.S. cities: How it works",
+   "url": "https://mashable.com/life/amazon-grocery-launch-how-it-works",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "tailwind",
+   "materiality": 3,
+   "last_mile_fit": 0.7,
+   "summary": "Amazon announced the nationwide expansion of its same-day grocery delivery operations to more than 3,000 cities.",
+   "evidence_quote": "Amazon just expanded same-day grocery delivery to 3,000+ U.S. cities",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Broadening same-day delivery coverage expands the addressable universe of urban and suburban delivery contractors.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-08T19:00:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-09T13:43:02Z",
+   "first_run": "2026-12-09T13-43-02Z",
+   "last_seen": "2026-12-09T13:43:02Z",
+   "last_updated_run": "2026-12-09T13-43-02Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "5014815dfc13"
+   ],
+   "sources": [
+    {
+     "url": "https://mashable.com/life/amazon-grocery-launch-how-it-works",
+     "publisher": "Mashable",
+     "publisher_key": "mashable",
+     "published": "2026-12-08T19:00:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    }
+   ],
+   "best_tier": 3,
+   "score": 62.4,
+   "age_days": 0.8,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.93,
+    "last_mile_fit": 0.7
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_8c98210bb148",
+   "title": "Agency Information Collection Activities; Renewal of an Approved Information Collection: Financial Responsibility for Motor Carriers of Passengers and Motor Carriers of Property",
+   "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24959/agency-information-collection-activities-renewal-of-an-approved-information-collection-financial",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.4,
+   "summary": "FMCSA announced plans to renew an information collection request monitoring mandated financial responsibility for motor carriers of property and passengers.",
+   "evidence_quote": "help ensure that motor carriers of passengers and property maintain the statutorily mandated",
+   "companies": [
+    "FMCSA"
+   ],
+   "implication": "Affirms ongoing federal enforcement of motor carrier financial responsibility filings, though routine renewal presents no immediate underwriting disruption.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-09T00:00:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-09T13:43:02Z",
+   "first_run": "2026-12-09T13-43-02Z",
+   "last_seen": "2026-12-09T13:43:02Z",
+   "last_updated_run": "2026-12-09T13-43-02Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "8c98210bb148"
+   ],
+   "sources": [
+    {
+     "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24959/agency-information-collection-activities-renewal-of-an-approved-information-collection-financial",
+     "publisher": "Federal Register",
+     "publisher_key": "federal register",
+     "published": "2026-12-09T00:00:00Z",
+     "tier": 1,
+     "source_id": "federal_register",
+     "query": "motor carrier insurance"
+    }
+   ],
+   "best_tier": 1,
+   "score": 59.2,
+   "age_days": 0.6,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 1,
+    "recency": 0.94,
+    "last_mile_fit": 0.4
+   },
+   "verification": "Confirmed (primary source)",
+   "confidence": "High",
+   "confidence_reason": "primary source, single source"
+  },
+  {
+   "id": "ev_690676f6bb16",
+   "title": "US Property and Casualty Insurance Outlook 2027: Weaker Margins and Rising risks",
+   "url": "https://beinsure.com/us-property-casualty-insurance-outlook-margins-risks/",
+   "lane": "research",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 3,
+   "last_mile_fit": 0.4,
+   "summary": "The 2027 US P&C outlook projects rising combined ratios, margin compression, and ongoing claims inflation.",
+   "evidence_quote": "US P&C insurers face narrower underwriting margins, softer pricing and persistent claims inflation in 2027",
+   "companies": [],
+   "implication": "Persistent claims inflation threatens underwriting profitability across commercial lines unless pricing and risk selection strictly match exposure.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-08T07:45:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-09T13:43:02Z",
+   "first_run": "2026-12-09T13-43-02Z",
+   "last_seen": "2026-12-09T13:43:02Z",
+   "last_updated_run": "2026-12-09T13-43-02Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "competitor_move",
+   "fingerprints": [
+    "690676f6bb16"
+   ],
+   "sources": [
+    {
+     "url": "https://beinsure.com/us-property-casualty-insurance-outlook-margins-risks/",
+     "publisher": "beinsure",
+     "publisher_key": "beinsure",
+     "published": "2026-12-08T07:45:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "Progressive \"commercial auto\""
+    }
+   ],
+   "best_tier": 3,
+   "score": 58.8,
+   "age_days": 1.2,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.88,
+    "last_mile_fit": 0.4
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_11f1626f3231",
+   "title": "Stair-Climbing Robots Join Amazon Vans in Austin Delivery Trial",
+   "url": "https://thetechnews.com/posts/amazon-rivr-stair-climbing-delivery-robots-austin",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.7,
+   "summary": "Amazon initiated a pilot in Austin deploying four-legged RIVR stair-climbing robots alongside van delivery drivers.",
+   "evidence_quote": "Amazon has begun a small-scale Austin field trial of four-legged RIVR delivery robots",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Emerging robotic delivery aids alongside vans may alter future roadside worker liability and equipment risk profiles.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-08T16:01:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-09T13:43:02Z",
+   "first_run": "2026-12-09T13-43-02Z",
+   "last_seen": "2026-12-09T13:43:02Z",
+   "last_updated_run": "2026-12-09T13-43-02Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "11f1626f3231"
+   ],
+   "sources": [
+    {
+     "url": "https://thetechnews.com/posts/amazon-rivr-stair-climbing-delivery-robots-austin",
+     "publisher": "thetechnews.com",
+     "publisher_key": "thetechnews.com",
+     "published": "2026-12-08T16:01:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "Amazon DSP delivery contractors"
+    }
+   ],
+   "best_tier": 3,
+   "score": 54.2,
+   "age_days": 0.9,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.91,
+    "last_mile_fit": 0.7
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_52e79955a544",
+   "title": "DoorDash drone delivery flies into Cincinnati in 2027",
+   "url": "https://www.axios.com/local/cincinnati/2026/12/09/doordash-drone-delivery-2027-ohio",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.6,
+   "summary": "Wing and DoorDash announced plans to launch drone deliveries in Cincinnati and six other US markets for food and retail items.",
+   "evidence_quote": "Wing and DoorDash announced plans to expand drone delivery service to Cincinnati and six other markets in 2027.",
+   "companies": [
+    "DoorDash",
+    "Wing"
+   ],
+   "implication": "Long-term monitoring of autonomous delivery modalities that could eventually shift risk away from traditional ground couriers and van delivery fleets.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-09T03:18:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-09T13:43:02Z",
+   "first_run": "2026-12-09T13-43-02Z",
+   "last_seen": "2026-12-09T13:43:02Z",
+   "last_updated_run": "2026-12-09T13-43-02Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "52e79955a544"
+   ],
+   "sources": [
+    {
+     "url": "https://www.axios.com/local/cincinnati/2026/12/09/doordash-drone-delivery-2027-ohio",
+     "publisher": "Axios",
+     "publisher_key": "axios",
+     "published": "2026-12-09T03:18:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    }
+   ],
+   "best_tier": 3,
+   "score": 53.9,
+   "age_days": 0.4,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.96,
+    "last_mile_fit": 0.6
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_9d31c6e02404",
+   "title": "Teamsters Increases Pressure as Fight for Delivery Protection Act Heats",
+   "url": "https://www.laborpress.org/teamsters-increases-pressure-as-fight-for-delivery-protection-act-heats/",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.8,
+   "summary": "The Teamsters union increased pressure in Chicago advocating for a Delivery Protection Act targeting Amazon delivery worker working conditions.",
+   "evidence_quote": "Teamsters Increases Pressure as Fight for Delivery Protection Act Heats",
+   "companies": [
+    "Amazon",
+    "Teamsters"
+   ],
+   "implication": "Mounting union pressure over delivery driver safety and pacing could impact driver retention, operating hours, and fleet risk profiles.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-07T16:00:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-09T13:43:02Z",
+   "first_run": "2026-12-09T13-43-02Z",
+   "last_seen": "2026-12-09T13:43:02Z",
+   "last_updated_run": "2026-12-09T13-43-02Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "9d31c6e02404"
+   ],
+   "sources": [
+    {
+     "url": "https://www.laborpress.org/teamsters-increases-pressure-as-fight-for-delivery-protection-act-heats/",
+     "publisher": "LaborPress",
+     "publisher_key": "laborpress",
+     "published": "2026-12-07T16:00:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "Amazon DSP delivery contractors"
+    }
+   ],
+   "best_tier": 3,
+   "score": 53.9,
+   "age_days": 1.9,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.83,
+    "last_mile_fit": 0.8
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_a15ac2eb655b",
+   "title": "London's edge over the US lies in complexity, not price",
+   "url": "https://www.insurancebusinessmag.com/uk/news/professional-liability/londons-edge-over-the-us-lies-in-complexity-not-price-600433.aspx",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.2,
+   "summary": "Brokers note that London and the US excess and surplus markets divide business by risk complexity rather than head-to-head pricing competition.",
+   "evidence_quote": "London and the US excess and surplus market tend to suit different kinds of risk rather than compete head-on for the same business",
+   "companies": [
+    "Burns & Wilcox Global Solutions"
+   ],
+   "implication": "Useful background on wholesale and E&S market dynamics for placing non-standard or distressed commercial auto liability layers.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-09T02:01:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-09T13:43:02Z",
+   "first_run": "2026-12-09T13-43-02Z",
+   "last_seen": "2026-12-09T13:43:02Z",
+   "last_updated_run": "2026-12-09T13-43-02Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "a15ac2eb655b"
+   ],
+   "sources": [
+    {
+     "url": "https://www.insurancebusinessmag.com/uk/news/professional-liability/londons-edge-over-the-us-lies-in-complexity-not-price-600433.aspx",
+     "publisher": "Insurance Business America",
+     "publisher_key": "insurance business america",
+     "published": "2026-12-09T02:01:00Z",
+     "tier": 2,
+     "source_id": "bing_news",
+     "query": "\"nuclear verdicts\" OR \"social inflation\" auto liability"
+    }
+   ],
+   "best_tier": 2,
+   "score": 53.5,
+   "age_days": 0.5,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 2,
+    "recency": 0.95,
+    "last_mile_fit": 0.2
+   },
+   "verification": "Reported",
+   "confidence": "Medium",
+   "confidence_reason": "trade press, single source"
+  },
+  {
+   "id": "ev_e407ef91d5e3",
+   "title": "Pinnacol folds Attune and Method into single EverPeak brand",
+   "url": "https://www.insurancebusinessmag.com/us/news/sme/pinnacol-folds-attune-and-method-into-single-everpeak-brand-600444.aspx",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.2,
+   "summary": "Pinnacol Assurance consolidated Attune and Method Insurance under the EverPeak brand to offer a unified platform for small business commercial insurance.",
+   "evidence_quote": "combining them under the EverPeak name, giving brokers a single platform for both small business and",
+   "companies": [
+    "Pinnacol Assurance",
+    "EverPeak Insurance",
+    "Attune",
+    "Method Insurance"
+   ],
+   "implication": "Highlights ongoing consolidation among small commercial distribution platforms competing for retail broker mindshare.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-08T22:42:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-09T13:43:02Z",
+   "first_run": "2026-12-09T13-43-02Z",
+   "last_seen": "2026-12-09T13:43:02Z",
+   "last_updated_run": "2026-12-09T13-43-02Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "competitor_move",
+   "fingerprints": [
+    "e407ef91d5e3"
+   ],
+   "sources": [
+    {
+     "url": "https://www.insurancebusinessmag.com/us/news/sme/pinnacol-folds-attune-and-method-into-single-everpeak-brand-600444.aspx",
+     "publisher": "Insurance Business America",
+     "publisher_key": "insurance business america",
+     "published": "2026-12-08T22:42:00Z",
+     "tier": 2,
+     "source_id": "bing_news",
+     "query": "\"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\""
+    }
+   ],
+   "best_tier": 2,
+   "score": 51.3,
+   "age_days": 0.6,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.4,
+    "tier": 2,
+    "recency": 0.94,
+    "last_mile_fit": 0.2
+   },
+   "verification": "Reported",
+   "confidence": "Medium",
+   "confidence_reason": "trade press, single source"
+  },
+  {
+   "id": "ev_1ec969ec28ec",
+   "title": "Commercial auto insurance bucks softening market for Canadian fleets: Hub",
+   "url": "https://www.trucknews.com/transportation/commercial-auto-insurance-bucks-softening-market-for-canadian-fleets-hub/1003225897/",
+   "lane": "research",
+   "event_type": "other",
+   "direction": "tailwind",
+   "materiality": 2,
+   "last_mile_fit": 0.2,
+   "summary": "Hub reports that Canadian fleet trucking continues to experience commercial auto insurance pricing pressure despite a softening wider transport market.",
+   "evidence_quote": "Commercial auto insurance bucks softening market for Canadian fleets: Hub",
+   "companies": [
+    "Hub"
+   ],
+   "implication": "Demonstrates persistent commercial auto rate hardening in North American trucking, though focused on Canadian fleets rather than US last-mile delivery.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-09T05:09:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-09T13:43:02Z",
+   "first_run": "2026-12-09T13-43-02Z",
+   "last_seen": "2026-12-09T13:43:02Z",
+   "last_updated_run": "2026-12-09T13-43-02Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "1ec969ec28ec"
+   ],
+   "sources": [
+    {
+     "url": "https://www.trucknews.com/transportation/commercial-auto-insurance-bucks-softening-market-for-canadian-fleets-hub/1003225897/",
+     "publisher": "Truck News",
+     "publisher_key": "truck news",
+     "published": "2026-12-09T05:09:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"commercial auto\" insurance rates"
+    }
+   ],
+   "best_tier": 3,
+   "score": 50.0,
+   "age_days": 0.4,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.97,
+    "last_mile_fit": 0.2
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_c0ee8f7b657e",
+   "title": "FARMMI Subsidiary Signs Construction Materials Delivery Cooperation Agreement, Expanding Its Logistics Services into the Construction Materials Sector",
+   "url": "https://www.prnewswire.com/news-releases/farmmi-subsidiary-signs-construction-materials-delivery-cooperation-agreement-expanding-its-logistics-services-into-the-construction-materials-sector-302961690.html",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 1,
+   "last_mile_fit": 0.3,
+   "summary": "Farmmi subsidiary SuppChains entered into an agreement to deliver construction materials across the US.",
+   "evidence_quote": "FARMMI Subsidiary Signs Construction Materials Delivery Cooperation Agreement, Expanding Its Logistics Services into the Construction Materials Sector",
+   "companies": [
+    "Farmmi, Inc.",
+    "SuppChains Group Inc."
+   ],
+   "implication": "Context only. Represents freight logistics fleet expansion in construction supply rather than target parcel/DSP last-mile courier delivery.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-09T01:00:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-09T13:43:02Z",
+   "first_run": "2026-12-09T13-43-02Z",
+   "last_seen": "2026-12-09T13:43:02Z",
+   "last_updated_run": "2026-12-09T13-43-02Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "research",
+   "fingerprints": [
+    "c0ee8f7b657e"
+   ],
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/farmmi-subsidiary-signs-construction-materials-delivery-cooperation-agreement-expanding-its-logistics-services-into-the-construction-materials-sector-302961690.html",
+     "publisher": "PR Newswire",
+     "publisher_key": "pr newswire",
+     "published": "2026-12-09T01:00:00Z",
+     "tier": 1,
+     "source_id": "bing_news",
+     "query": "last-mile delivery market report"
+    }
+   ],
+   "best_tier": 1,
+   "score": 48.2,
+   "age_days": 0.5,
+   "score_parts": {
+    "materiality": 1,
+    "priority": 0.4,
+    "tier": 1,
+    "recency": 0.95,
+    "last_mile_fit": 0.3
+   },
+   "verification": "Confirmed (primary source)",
+   "confidence": "High",
+   "confidence_reason": "primary source, single source"
+  },
+  {
+   "id": "ev_a723316fe7fa",
+   "title": "Holmes Murphy's Growth Drives Expansion of Geographic Footprint to Milwaukee",
+   "url": "https://finance.yahoo.com/healthcare/articles/holmes-murphys-growth-drives-expansion-130000948.html",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.1,
+   "summary": "Independent brokerage Holmes Murphy expanded its geographic operations by opening an office in Milwaukee, Wisconsin.",
+   "evidence_quote": "Holmes Murphy, the nation's largest privately held and 100% employee-owned brokerage, today announced its expansion into Milwaukee",
+   "companies": [
+    "Holmes Murphy"
+   ],
+   "implication": "Adds a potential regional broker distribution point in Wisconsin for Nirvana's commercial fleet products.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-09T04:59:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-09T13:43:02Z",
+   "first_run": "2026-12-09T13-43-02Z",
+   "last_seen": "2026-12-09T13:43:02Z",
+   "last_updated_run": "2026-12-09T13-43-02Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "competitor_move",
+   "fingerprints": [
+    "a723316fe7fa"
+   ],
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/holmes-murphys-growth-drives-expansion-130000948.html",
+     "publisher": "Yahoo Finance",
+     "publisher_key": "yahoo finance",
+     "published": "2026-12-09T04:59:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\""
+    }
+   ],
+   "best_tier": 3,
+   "score": 47.0,
+   "age_days": 0.4,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.4,
+    "tier": 3,
+    "recency": 0.96,
+    "last_mile_fit": 0.1
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_c1b4479ecb33",
+   "title": "Woolworths goes green with 41 new electric delivery vans",
+   "url": "https://electrek.co/2026/12/09/woolworths-goes-green-with-41-new-electric-delivery-vans/",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 1,
+   "last_mile_fit": 0.4,
+   "summary": "Woolworths deployed 41 new electric delivery vans for last-mile delivery operations in New Zealand.",
+   "evidence_quote": "Woolworths is electrifying its last-mile delivery operations in New Zealand with the deployment of a new fleet of Foton",
+   "companies": [
+    "Woolworths"
+   ],
+   "implication": "Context only. Non-US fleet electrification signals long-term EV delivery trends but has no immediate US market underwriting impact.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-09T04:37:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-09T13:43:02Z",
+   "first_run": "2026-12-09T13-43-02Z",
+   "last_seen": "2026-12-09T13:43:02Z",
+   "last_updated_run": "2026-12-09T13-43-02Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "competitor_move",
+   "fingerprints": [
+    "c1b4479ecb33"
+   ],
+   "sources": [
+    {
+     "url": "https://electrek.co/2026/12/09/woolworths-goes-green-with-41-new-electric-delivery-vans/",
+     "publisher": "Electrek",
+     "publisher_key": "electrek",
+     "published": "2026-12-09T04:37:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"One80\" last mile delivery insurance"
+    }
+   ],
+   "best_tier": 3,
+   "score": 43.9,
+   "age_days": 0.4,
+   "score_parts": {
+    "materiality": 1,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.96,
+    "last_mile_fit": 0.4
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  }
+ ],
+ "updated": [
+  {
+   "id": "ev_902263a27039",
+   "title": "Amazon testing four-legged delivery robots in Austin",
+   "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.8,
+   "summary": "Amazon is testing four-legged delivery robots in Austin to assist delivery drivers with parcel handling and delivery tasks.",
+   "evidence_quote": "Amazon says the robots are meant to operate alongside delivery drivers but could take on some work",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "May alter future DSP operational liability and risk exposure, but near-term delivery fleet underwriting remains focused on human drivers.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-08T07:45:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-09T00:20:06Z",
+   "first_run": "2026-12-09T00-20-06Z",
+   "last_seen": "2026-12-09T13:43:02Z",
+   "last_updated_run": "2026-12-09T13-43-02Z",
+   "update_note": "New corroborating source: CNBC on MSN",
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "902263a27039"
+   ],
+   "sources": [
+    {
+     "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+     "publisher": "CNBC",
+     "publisher_key": "cnbc",
+     "published": "2026-12-08T07:45:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "Amazon DSP delivery contractors"
+    },
+    {
+     "url": "https://www.msn.com/en-us/money/markets/amazon-testing-four-legged-delivery-robots-in-austin/ar-AA2j7aJ0",
+     "publisher": "CNBC on MSN",
+     "publisher_key": "cnbc on msn",
+     "published": "2026-12-08T07:45:06Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "Amazon DSP delivery contractors"
+    }
+   ],
+   "best_tier": 3,
+   "score": 55.8,
+   "age_days": 1.2,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.4,
+    "tier": 3,
+    "recency": 0.88,
+    "last_mile_fit": 0.8
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "general news, 2 independent publishers"
+  },
+  {
+   "id": "ev_923c5d5018a0",
+   "title": "Progressive Announces Dividend Information And 2027 Annual Meeting Record Date",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/progressive-announces-dividend-information-2027-174600550.html",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.3,
+   "summary": "Progressive declares an annual common share dividend of $10.00 per share and sets meeting dates.",
+   "evidence_quote": "Progressive Announces Dividend Information And 2027 Annual Meeting Record Date",
+   "companies": [
+    "The Progressive Corporation"
+   ],
+   "implication": "Reflects strong balance sheet performance from a dominant commercial auto incumbent; monitor for any shifts in their commercial appetite.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-07T09:45:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-08T03:11:18Z",
+   "first_run": "2026-12-08T03-11-18Z",
+   "last_seen": "2026-12-09T13:43:02Z",
+   "last_updated_run": "2026-12-09T13-43-02Z",
+   "update_note": "New corroborating source: Markets Insider",
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "competitor_move",
+   "fingerprints": [
+    "923c5d5018a0"
+   ],
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/progressive-announces-dividend-information-2027-174600550.html",
+     "publisher": "Yahoo Finance",
+     "publisher_key": "yahoo finance",
+     "published": "2026-12-07T09:45:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "Progressive \"commercial auto\""
+    },
+    {
+     "url": "https://markets.businessinsider.com/news-release/2026/12/07/3416766/0/en/progressive-announces-dividend-information-and-2027-annual-meeting-record-date-9fmp1v",
+     "publisher": "Markets Insider",
+     "publisher_key": "markets insider",
+     "published": "2026-12-07T09:45:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "Progressive \"commercial auto\""
+    }
+   ],
+   "best_tier": 3,
+   "score": 49.6,
+   "age_days": 2.2,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.4,
+    "tier": 3,
+    "recency": 0.81,
+    "last_mile_fit": 0.3
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "general news, 2 independent publishers"
+  }
+ ],
+ "late_discoveries": [],
+ "quarantine": [],
+ "decisions": [
+  {
+   "title": "1 rescued from vehicle after Montgomery County crash on southbound I-270",
+   "url": "https://www.msn.com/en-us/news/other/1-rescued-from-vehicle-after-montgomery-county-crash-on-southbound-i-270/ar-AA2jc6hX",
+   "publisher": "WJLA on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "A person was rescued after a crash involving entrapment on southbound Interstate 270 in Montgomery County",
+   "note": "A local traffic crash resulted in a rescue on Interstate 270 in Montgomery County."
+  },
+  {
+   "title": "Car imports hit 10-year high on tariff cuts, FX relief",
+   "url": "https://businessday.ng/transport/article/car-imports-hit-10-year-high-on-tariff-cuts-fx-relief/",
+   "publisher": "Business Day",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Car imports hit 10-year high on tariff cuts, FX relief",
+   "note": "Vehicle imports hit a decade high due to tariff adjustments and foreign exchange changes."
+  },
+  {
+   "title": "Hungary's Integrity Authority uses AI to flag corruption risks in EU-funded tenders",
+   "url": "https://www.msn.com/en-au/news/other/hungary-s-integrity-authority-uses-ai-to-flag-corruption-risks-in-eu-funded-tenders/ar-AA2jckdW",
+   "publisher": "Euronews on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Hungary's Integrity Authority uses AI to flag corruption risks in EU-funded tenders",
+   "note": "Hungary's government authority implemented an AI system to identify corruption in European Union tenders."
+  },
+  {
+   "title": "Commercial auto insurance bucks softening market for Canadian fleets: Hub",
+   "url": "https://www.trucknews.com/transportation/commercial-auto-insurance-bucks-softening-market-for-canadian-fleets-hub/1003225897/",
+   "publisher": "Truck News",
+   "lane": "research",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Commercial auto insurance bucks softening market for Canadian fleets: Hub",
+   "note": "Demonstrates persistent commercial auto rate hardening in North American trucking, though focused on Canadian fleets rather than US last-mile delivery."
+  },
+  {
+   "title": "Holmes Murphy's Growth Drives Expansion of Geographic Footprint to Milwaukee",
+   "url": "https://finance.yahoo.com/healthcare/articles/holmes-murphys-growth-drives-expansion-130000948.html",
+   "publisher": "Yahoo Finance",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Holmes Murphy, the nation's largest privately held and 100% employee-owned brokerage, today announced its expansion into Milwaukee",
+   "note": "Adds a potential regional broker distribution point in Wisconsin for Nirvana's commercial fleet products."
+  },
+  {
+   "title": "Smartglasses Arrived In 2026. Most Companies Aren't Ready",
+   "url": "https://www.forbes.com/sites/cortneyharding/2026/12/09/smartglasses-arrived-in-2026-most-companies-arent-ready/",
+   "publisher": "Forbes",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Smartglasses have entered the mainstream market in 2026, but despite consumer milestones, enterprise adoption is generally lagging",
+   "note": "Smartglasses are seeing enterprise adoption lag despite consumer market progress."
+  },
+  {
+   "title": "At HLTH, Did We Move Beyond “Peak AI” In Healthcare?",
+   "url": "https://www.forbes.com/sites/sethjoseph/2026/12/09/at-hlth-did-we-move-beyond-peak-ai-in-healthcare/",
+   "publisher": "Forbes",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "At HLTH, Did We Move Beyond “Peak AI” In Healthcare?",
+   "note": "Discussion of real-world implementation challenges for artificial intelligence in healthcare."
+  },
+  {
+   "title": "Woolworths goes green with 41 new electric delivery vans",
+   "url": "https://electrek.co/2026/12/09/woolworths-goes-green-with-41-new-electric-delivery-vans/",
+   "publisher": "Electrek",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Woolworths is electrifying its last-mile delivery operations in New Zealand with the deployment of a new fleet of Foton",
+   "note": "Context only. Non-US fleet electrification signals long-term EV delivery trends but has no immediate US market underwriting impact."
+  },
+  {
+   "title": "Nexpu Subsidiary Enters into AI Software Development Agreement with US$900,000 Development and Deployment Fee",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nexpu-subsidiary-enters-ai-software-123000968.html",
+   "publisher": "Yahoo Finance",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Nexpu Subsidiary Enters into AI Software Development Agreement with US$900,000 Development and Deployment Fee",
+   "note": "A Chinese technology firm signed an AI software development agreement valued at $900,000."
+  },
+  {
+   "title": "Mail & More and AEGEAN Airlines to expand global air mail and parcel network",
+   "url": "https://aircargoweek.com/mail-more-and-aegean-airlines-to-expand-global-air-mail-and-parcel-network/",
+   "publisher": "Air Cargo Week",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Mail & More and AEGEAN Airlines (A3) have announced a strategic three-year partnership to strengthen the airline’s international mail and parcel",
+   "note": "Mail & More partnered with AEGEAN Airlines on international air mail and parcel transport."
+  },
+  {
+   "title": "15 Comedies Where the Plot Was Never the Point",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/15-comedies-where-plot-never-114500108.html",
+   "publisher": "Yahoo",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "15 Comedies Where the Plot Was Never the Point",
+   "note": "Entertainment listicle reviewing comedy films."
+  },
+  {
+   "title": "DoorDash drone delivery flies into Cincinnati in 2027",
+   "url": "https://www.axios.com/local/cincinnati/2026/12/09/doordash-drone-delivery-2027-ohio",
+   "publisher": "Axios",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Wing and DoorDash announced plans to expand drone delivery service to Cincinnati and six other markets in 2027.",
+   "note": "Long-term monitoring of autonomous delivery modalities that could eventually shift risk away from traditional ground couriers and van delivery fleets."
+  },
+  {
+   "title": "Adam Scott Makes His 9-Year-Old Son Apologize for Stealing from Jimmy Kimmel’s Bathroom. Then a Life-Size Jimmy Kimmel Arrives at Their House",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/adam-scott-makes-9-old-110242278.html",
+   "publisher": "Yahoo",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Adam Scott Makes His 9-Year-Old Son Apologize for Stealing from Jimmy Kimmel’s Bathroom.",
+   "note": "Celebrity anecdote involving Adam Scott and Jimmy Kimmel."
+  },
+  {
+   "title": "LAPD received more than 4,300 complaints last year — but few officers were punished",
+   "url": "https://www.latimes.com/california/story/2026-12-09/lapd-complaints-police-commission-report",
+   "publisher": "Los Angeles Times",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "LAPD received more than 4,300 complaints last year — but few officers were punished",
+   "note": "Report on LAPD misconduct complaints and disciplinary outcomes."
+  },
+  {
+   "title": "2 lakh kirana stores shut in metro, Tier-1 cities amid quick-commerce boom: FRAI",
+   "url": "https://www.storyboard18.com/brand-marketing/2-lakh-kirana-stores-shut-in-metro-tier-1-cities-amid-quick-commerce-boom-frai-ws-lo-116415.htm",
+   "publisher": "Storyboard18",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "2 lakh kirana stores shut in metro, Tier-1 cities amid quick-commerce boom: FRAI",
+   "note": "Quick-commerce growth in India is causing widespread closures of traditional neighborhood kirana stores."
+  },
+  {
+   "title": "London's edge over the US lies in complexity, not price",
+   "url": "https://www.insurancebusinessmag.com/uk/news/professional-liability/londons-edge-over-the-us-lies-in-complexity-not-price-600433.aspx",
+   "publisher": "Insurance Business America",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "London and the US excess and surplus market tend to suit different kinds of risk rather than compete head-on for the same business",
+   "note": "Useful background on wholesale and E&S market dynamics for placing non-standard or distressed commercial auto liability layers."
+  },
+  {
+   "title": "'We are outside of society,' says deportee as U.S. Supreme Court weighs Trump policy",
+   "url": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation",
+   "publisher": "NPR",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "The Supreme Court will weigh the legality of the Trump administration's policy on deporting migrants",
+   "note": "The US Supreme Court evaluates legal challenges regarding administration deportation policies."
+  },
+  {
+   "title": "‘Very Unfair!’: Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike",
+   "url": "https://time.com/article/2026/12/09/trump-federal-reserve-rate-hike-kevin-warsh-inflation/",
+   "publisher": "TIME",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike",
+   "note": "Donald Trump urged the Federal Reserve to reduce interest rates prior to an expected hike."
+  },
+  {
+   "title": "Business warns of negative consequences for the economy if Ukrainian Railways raises tariffs again",
+   "url": "https://gmk.center/en/news/business-warns-of-negative-consequences-for-the-economy-if-ukrainian-railways-raises-tariffs-again/",
+   "publisher": "GMK Center",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Business warns of negative consequences for the economy if Ukrainian Railways raises tariffs again",
+   "note": "Ukrainian businesses object to proposed freight tariff increases by Ukrainian Railways."
+  },
+  {
+   "title": "FARMMI Subsidiary Signs Construction Materials Delivery Cooperation Agreement, Expanding Its Logistics Services into the Construction Materials Sector",
+   "url": "https://www.prnewswire.com/news-releases/farmmi-subsidiary-signs-construction-materials-delivery-cooperation-agreement-expanding-its-logistics-services-into-the-construction-materials-sector-302961690.html",
+   "publisher": "PR Newswire",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "FARMMI Subsidiary Signs Construction Materials Delivery Cooperation Agreement, Expanding Its Logistics Services into the Construction Materials Sector",
+   "note": "Context only. Represents freight logistics fleet expansion in construction supply rather than target parcel/DSP last-mile courier delivery."
+  },
+  {
+   "title": "Ofcom reviews parcel delivery rules after persistent customer complaints",
+   "url": "https://www.retailgazette.co.uk/blog/2026/12/ofcom-reviews-parcel-delivery/",
+   "publisher": "Retail Gazette",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "delivery firms could face tighter regulation as Ofcom investigates service standards",
+   "note": "UK regulator Ofcom is reviewing parcel delivery rules following persistent customer complaints regarding service standards and accessibility."
+  },
+  {
+   "title": "Christmas parcel rush fills Lithuanian lockers as delivery companies raise prices",
+   "url": "https://www.lrt.lt/en/news-in-english/19/3138337/christmas-parcel-rush-fills-lithuanian-lockers-as-delivery-companies-raise-prices",
+   "publisher": "Lithuanian National Radio and Television",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Parcel delivery companies in Lithuania are warning customers of longer waiting times",
+   "note": "Lithuanian parcel delivery companies report crowded lockers and longer wait times during the holiday peak season."
+  },
+  {
+   "title": "Agency Information Collection Activities; Renewal of an Approved Information Collection: Financial Responsibility for Motor Carriers of Passengers and Motor Carriers of Property",
+   "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24959/agency-information-collection-activities-renewal-of-an-approved-information-collection-financial",
+   "publisher": "Federal Register",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "help ensure that motor carriers of passengers and property maintain the statutorily mandated",
+   "note": "Affirms ongoing federal enforcement of motor carrier financial responsibility filings, though routine renewal presents no immediate underwriting disruption."
+  },
+  {
+   "title": "Wholesale's talent problem isn't getting people in the door. It's what happens once they're inside",
+   "url": "https://www.insurancebusinessmag.com/us/news/excess-surplus/wholesales-talent-problem-isnt-getting-people-in-the-door--its-what-happens-once-theyre-inside-600445.aspx",
+   "publisher": "Insurance Business America",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Armstrong's advice for the people coming through was less about curriculum than attitude.",
+   "note": "Industry commentary addresses career progression and talent retention challenges within wholesale insurance brokerages."
+  },
+  {
+   "title": "Pinnacol folds Attune and Method into single EverPeak brand",
+   "url": "https://www.insurancebusinessmag.com/us/news/sme/pinnacol-folds-attune-and-method-into-single-everpeak-brand-600444.aspx",
+   "publisher": "Insurance Business America",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "combining them under the EverPeak name, giving brokers a single platform for both small business and",
+   "note": "Highlights ongoing consolidation among small commercial distribution platforms competing for retail broker mindshare."
+  },
+  {
+   "title": "Easy Cargo Ship Review 2026",
+   "url": "https://www.forbes.com/advisor/homeowners-insurance/moving-services/easy-auto-shipping-review/",
+   "publisher": "Forbes",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Easy Auto Ship, now known as Easy Cargo Ship, earned 4.7 out of 5 stars",
+   "note": "Forbes published a review evaluating vehicle shipping provider Easy Cargo Ship."
+  },
+  {
+   "title": "Grocery delivery service expands to more cities, towns: Is yours one of them?",
+   "url": "https://www.mlive.com/news/2026/12/grocery-delivery-service-expands-to-more-cities-towns-is-yours-one-of-them.html",
+   "publisher": "mlive",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Amazon has expanded its Same-Day",
+   "note": "Expansion in same-day grocery delivery increases route density and demand for contracted last-mile delivery capacity."
+  },
+  {
+   "title": "Tuberville wants sweeping audits of Alabama government, but the law may stand in his way",
+   "url": "https://www.al.com/politics/2026/12/tuberville-wants-sweeping-audits-of-alabama-government-but-the-law-may-stand-in-his-law.html",
+   "publisher": "al.com",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "In a 2006 case, the Alabama Supreme Court pointed to powers already available",
+   "note": "An article discusses legal obstacles facing proposed state government audits in Alabama."
+  },
+  {
+   "title": "Amazon just expanded same-day grocery delivery to 3,000+ U.S. cities: How it works",
+   "url": "https://mashable.com/life/amazon-grocery-launch-how-it-works",
+   "publisher": "Mashable",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Amazon just expanded same-day grocery delivery to 3,000+ U.S. cities",
+   "note": "Broadening same-day delivery coverage expands the addressable universe of urban and suburban delivery contractors."
+  },
+  {
+   "title": "Underwood complimentary of T. Ivisic, Vaaks, Brown after win at Minnesota",
+   "url": "https://www.msn.com/en-us/news/other/underwood-complimentary-of-t-ivisic-vaaks-brown-after-win-at-minnesota/ar-AA2javGp",
+   "publisher": "WCIA on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Underwood complimentary of T. Ivisic, Vaaks, Brown after win at Minnesota",
+   "note": "Illinois men's basketball head coach Brad Underwood praised team members following a victory over Minnesota."
+  },
+  {
+   "title": "Bartholomew Charles, of Smithtown, killed after vehicle crashes into his FedEx truck in Jamesport",
+   "url": "https://www.newsday.com/long-island/suffolk/fedex-driver-killed-jamesport-xyon4oar",
+   "publisher": "Newsday",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Delivery driver Bartholomew Charles, 64, of Smithtown, was outside his FedEx truck about 3:45 p.m.",
+   "note": "Highlights severe roadside loss exposures for parcel delivery drivers during curbside stops, reinforcing the need for telematics driver safety protocols."
+  },
+  {
+   "title": "Stair-Climbing Robots Join Amazon Vans in Austin Delivery Trial",
+   "url": "https://thetechnews.com/posts/amazon-rivr-stair-climbing-delivery-robots-austin",
+   "publisher": "thetechnews.com",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Amazon has begun a small-scale Austin field trial of four-legged RIVR delivery robots",
+   "note": "Emerging robotic delivery aids alongside vans may alter future roadside worker liability and equipment risk profiles."
+  },
+  {
+   "title": "US casualty insurance faces mounting reserve pressure in 2027",
+   "url": "https://beinsure.com/news/us-casualty-insurance-faces-mounting-reserve-pressure/",
+   "publisher": "beinsure",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 4,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "US commercial casualty insurers face another year of difficult reserving conditions as litigation activity and higher-than-expected claims severity increase",
+   "note": "Incumbent reserve distress creates hard market pricing conditions, offering an advantage to telematics-based MGAs with accurate real-time risk selection."
+  },
+  {
+   "title": "US Property and Casualty Insurance Outlook 2027: Weaker Margins and Rising risks",
+   "url": "https://beinsure.com/us-property-casualty-insurance-outlook-margins-risks/",
+   "publisher": "beinsure",
+   "lane": "research",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "US P&C insurers face narrower underwriting margins, softer pricing and persistent claims inflation in 2027",
+   "note": "Persistent claims inflation threatens underwriting profitability across commercial lines unless pricing and risk selection strictly match exposure."
+  },
+  {
+   "title": "Teamsters Increases Pressure as Fight for Delivery Protection Act Heats",
+   "url": "https://www.laborpress.org/teamsters-increases-pressure-as-fight-for-delivery-protection-act-heats/",
+   "publisher": "LaborPress",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Teamsters Increases Pressure as Fight for Delivery Protection Act Heats",
+   "note": "Mounting union pressure over delivery driver safety and pacing could impact driver retention, operating hours, and fleet risk profiles."
+  },
+  {
+   "title": "The Neighborhood Perspective with Scott Corzine: City’s densification requires better infrastructure",
+   "url": "https://alextimes.com/opinion/columns/the-neighborhood-perspective-with-scott-corzine-citys-densification-requires-better-infrastructure/",
+   "publisher": "Alexandria Times",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Alexandria is making a risky and far-reaching bet to add massive residential density",
+   "note": "An opinion piece discusses urban densification and transit infrastructure concerns in Alexandria, Virginia."
+  },
+  {
+   "title": "FG gives delivery firms 60 days to register workers for insurance",
+   "url": "https://punchng.com/fg-gives-delivery-firms-60-days-to-register-workers-for-insurance/",
+   "publisher": "The Punch",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "The Federal Government has given digital labour platforms, courier, delivery and logistics companies 60 days to register",
+   "note": "Nigeria's federal government mandated that delivery and gig platforms register workers for social protection insurance within 60 days."
+  }
+ ],
+ "digest": "- US casualty insurers face persistent 2027 reserve strain from litigation and severity; hard-market pricing gives telematics MGAs an edge in"
+}
