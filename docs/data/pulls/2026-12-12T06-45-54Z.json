@@ -1,0 +1,2302 @@
+{
+ "run_id": "2026-12-12T06-45-54Z",
+ "run_url": "https://github.com/shubhamkumar14/nirvana-intel-monitor/actions/runs/48943295392",
+ "trigger": "schedule",
+ "repo": "shubhamkumar14/nirvana-intel-monitor",
+ "date": "2026-12-12",
+ "started": "2026-12-12T06:45:54Z",
+ "duration_s": 238.9,
+ "baseline": false,
+ "previous_run": "2026-12-11T17-11-43Z",
+ "previous_started": "2026-12-11T17:11:43Z",
+ "classifier": "llm",
+ "model": "gemini:gemini-flash-latest",
+ "counts": {
+  "raw": 405,
+  "unique": 368,
+  "known_skipped": 306,
+  "attached_existing": 4,
+  "prefiltered_out": 16,
+  "too_old": 0,
+  "deferred": 0,
+  "classified": 45,
+  "irrelevant": 21,
+  "quarantined": 0,
+  "new_events": 21,
+  "updated_events": 1,
+  "late_discoveries": 0,
+  "classifier_errors": 0,
+  "new_source_baseline": 0
+ },
+ "evals": {
+  "source_success_rate": 0.958,
+  "verification_pass_rate": 1.0,
+  "date_coverage": 1.0,
+  "median_age_days_new": 0.7,
+  "dedup_ratio": 0.878,
+  "relevance_rate": 0.467
+ },
+ "health": [
+  {
+   "source_id": "insurancejournal",
+   "name": "Insurance Journal",
+   "kind": "rss",
+   "status": "ok",
+   "items": 30,
+   "error": null,
+   "ms": 696
+  },
+  {
+   "source_id": "carriermanagement",
+   "name": "Carrier Management",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 374
+  },
+  {
+   "source_id": "supplychaindive",
+   "name": "Supply Chain Dive",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 114
+  },
+  {
+   "source_id": "freightwaves",
+   "name": "FreightWaves",
+   "kind": "rss",
+   "status": "ok",
+   "items": 56,
+   "error": null,
+   "ms": 156
+  },
+  {
+   "source_id": "prn_insurance",
+   "name": "PR Newswire - Insurance",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 90
+  },
+  {
+   "source_id": "techcrunch",
+   "name": "TechCrunch",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 91
+  },
+  {
+   "source_id": "reinsurancenews",
+   "name": "Reinsurance News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 247
+  },
+  {
+   "source_id": "repairerdriven",
+   "name": "Repairer Driven News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 128
+  },
+  {
+   "source_id": "artemis",
+   "name": "Artemis",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 210
+  },
+  {
+   "source_id": "bing:\"LEEO\" insurance OR \"Fairmatic\"",
+   "name": "Bing News: \"LEEO\" insurance OR \"Fairmatic\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 259
+  },
+  {
+   "source_id": "bing:Progressive \"commercial auto\"",
+   "name": "Bing News: Progressive \"commercial auto\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 7,
+   "error": null,
+   "ms": 172
+  },
+  {
+   "source_id": "bing:\"One80\" last mile delivery insurance",
+   "name": "Bing News: \"One80\" last mile delivery insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 7,
+   "error": null,
+   "ms": 203
+  },
+  {
+   "source_id": "bing:\"Specialty Program Group\" transportation",
+   "name": "Bing News: \"Specialty Program Group\" transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 169
+  },
+  {
+   "source_id": "bing:\"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "name": "Bing News: \"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 184
+  },
+  {
+   "source_id": "bing:\"HDVI\" insurance",
+   "name": "Bing News: \"HDVI\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 270
+  },
+  {
+   "source_id": "bing:\"Cover Whale\"",
+   "name": "Bing News: \"Cover Whale\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 172
+  },
+  {
+   "source_id": "bing:\"InShare\" insurance delivery",
+   "name": "Bing News: \"InShare\" insurance delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 156
+  },
+  {
+   "source_id": "bing:\"TrueNorth\" final mile insurance",
+   "name": "Bing News: \"TrueNorth\" final mile insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 3,
+   "error": null,
+   "ms": 169
+  },
+  {
+   "source_id": "bing:\"Asero\" insurance transportation",
+   "name": "Bing News: \"Asero\" insurance transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 158
+  },
+  {
+   "source_id": "bing:Amazon \"delivery service partner\" insurance",
+   "name": "Bing News: Amazon \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 319
+  },
+  {
+   "source_id": "bing:\"last-mile delivery\" insurance",
+   "name": "Bing News: \"last-mile delivery\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 170
+  },
+  {
+   "source_id": "bing:\"delivery fleet\" insurance launch",
+   "name": "Bing News: \"delivery fleet\" insurance launch",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 186
+  },
+  {
+   "source_id": "bing:\"delivery service partner\" insurance",
+   "name": "Bing News: \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 9,
+   "error": null,
+   "ms": 178
+  },
+  {
+   "source_id": "bing:gig delivery drivers \"commercial auto\" insurance",
+   "name": "Bing News: gig delivery drivers \"commercial auto\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 212
+  },
+  {
+   "source_id": "bing:insurtech \"commercial auto\" funding",
+   "name": "Bing News: insurtech \"commercial auto\" funding",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 155
+  },
+  {
+   "source_id": "bing:telematics insurance fleet MGA",
+   "name": "Bing News: telematics insurance fleet MGA",
+   "kind": "search",
+   "status": "ok",
+   "items": 7,
+   "error": null,
+   "ms": 160
+  },
+  {
+   "source_id": "bing:\"commercial auto\" insurance rates",
+   "name": "Bing News: \"commercial auto\" insurance rates",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 178
+  },
+  {
+   "source_id": "bing:\"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "name": "Bing News: \"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 193
+  },
+  {
+   "source_id": "bing:\"tort reform\" trucking OR delivery",
+   "name": "Bing News: \"tort reform\" trucking OR delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 170
+  },
+  {
+   "source_id": "bing:Amazon DSP delivery contractors",
+   "name": "Bing News: Amazon DSP delivery contractors",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 303
+  },
+  {
+   "source_id": "bing:parcel delivery volumes",
+   "name": "Bing News: parcel delivery volumes",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 331
+  },
+  {
+   "source_id": "bing:\"commercial auto\" market outlook report",
+   "name": "Bing News: \"commercial auto\" market outlook report",
+   "kind": "search",
+   "status": "ok",
+   "items": 7,
+   "error": null,
+   "ms": 190
+  },
+  {
+   "source_id": "bing:last-mile delivery market report",
+   "name": "Bing News: last-mile delivery market report",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 257
+  },
+  {
+   "source_id": "bing:tariffs freight trucking costs",
+   "name": "Bing News: tariffs freight trucking costs",
+   "kind": "search",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 189
+  },
+  {
+   "source_id": "bing:FMCSA insurance minimum",
+   "name": "Bing News: FMCSA insurance minimum",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 229
+  },
+  {
+   "source_id": "bing:delivery driver independent contractor law",
+   "name": "Bing News: delivery driver independent contractor law",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 213
+  },
+  {
+   "source_id": "fedreg:motor carrier insurance",
+   "name": "Federal Register: motor carrier insurance",
+   "kind": "api",
+   "status": "ok",
+   "items": 8,
+   "error": null,
+   "ms": 114
+  },
+  {
+   "source_id": "fedreg:financial responsibility motor carriers",
+   "name": "Federal Register: financial responsibility motor carriers",
+   "kind": "api",
+   "status": "ok",
+   "items": 5,
+   "error": null,
+   "ms": 113
+  },
+  {
+   "source_id": "fedreg:FMCSA delivery",
+   "name": "Federal Register: FMCSA delivery",
+   "kind": "api",
+   "status": "ok",
+   "items": 14,
+   "error": null,
+   "ms": 86
+  },
+  {
+   "source_id": "sec:\"last-mile delivery\" \"commercial auto\"",
+   "name": "SEC EDGAR: \"last-mile delivery\" \"commercial auto\"",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "sec:\"delivery service partners\" insurance",
+   "name": "SEC EDGAR: \"delivery service partners\" insurance",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "page:one80_lastmile",
+   "name": "Page watch: One80 Last Mile Delivery program",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 1327
+  },
+  {
+   "source_id": "page:progressive_proview",
+   "name": "Page watch: Progressive Snapshot ProView",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 495
+  },
+  {
+   "source_id": "page:bbrown_lastmile",
+   "name": "Page watch: Brown & Brown last/final-mile page",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 146
+  },
+  {
+   "source_id": "page:truenorth_finalmile",
+   "name": "Page watch: TrueNorth Final Mile",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 451
+  },
+  {
+   "source_id": "page:asero_transport",
+   "name": "Page watch: Asero Transportation programs",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 212
+  },
+  {
+   "source_id": "page:marsh_dsp",
+   "name": "Page watch: Marsh Amazon DSP insurance",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 679
+  },
+  {
+   "source_id": "page:inshare_geotab",
+   "name": "Page watch: InShare on Geotab Marketplace",
+   "kind": "page",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 2322
+  }
+ ],
+ "llm_usage": {
+  "input_tokens": 8952,
+  "output_tokens": 7239,
+  "calls": 4,
+  "errors": 0,
+  "provider": "gemini",
+  "by_model": {
+   "gemini-flash-latest": 4
+  }
+ },
+ "llm_errors": [],
+ "new": [
+  {
+   "id": "ev_710b3b5adfb0",
+   "title": "NYC Is Poised to Pass a Major Win for Amazon Workers",
+   "url": "https://www.msn.com/en-us/money/general/nyc-is-poised-to-pass-a-major-win-for-amazon-workers/ar-AA2jnkxU",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 4,
+   "last_mile_fit": 0.9,
+   "summary": "New York City is poised to pass the Delivery Protection Act, introducing enhanced worker protections and unionization tailwinds for Amazon delivery workers.",
+   "evidence_quote": "NYC’s imminent passage of the Delivery Protection Act is not only a major breakthrough in the campaign to unionize Amazon.",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Legislation regulating Amazon delivery could shift DSP contractor dynamics, employee classification, and fleet liability models in New York City.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-11T13:05:51Z",
+   "date_known": true,
+   "first_seen": "2026-12-12T06:45:54Z",
+   "first_run": "2026-12-12T06-45-54Z",
+   "last_seen": "2026-12-12T06:45:54Z",
+   "last_updated_run": "2026-12-12T06-45-54Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "710b3b5adfb0"
+   ],
+   "sources": [
+    {
+     "url": "https://www.msn.com/en-us/money/general/nyc-is-poised-to-pass-a-major-win-for-amazon-workers/ar-AA2jnkxU",
+     "publisher": "Jacobin on MSN",
+     "publisher_key": "jacobin on msn",
+     "published": "2026-12-11T13:05:51Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "Amazon DSP delivery contractors"
+    },
+    {
+     "url": "https://jacobin.com/2026/12/new-york-dpa-amazon-teamsters",
+     "publisher": "Jacobin",
+     "publisher_key": "jacobin",
+     "published": "2026-12-11T13:05:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "Amazon \"delivery service partner\" insurance"
+    }
+   ],
+   "best_tier": 3,
+   "score": 75.4,
+   "age_days": 0.7,
+   "score_parts": {
+    "materiality": 4,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.93,
+    "last_mile_fit": 0.9
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "general news, 2 independent publishers"
+  },
+  {
+   "id": "ev_9ed7aea31979",
+   "title": "What Mamdani’s Amazon bill means for America’s largest company—and its customers",
+   "url": "https://www.msn.com/en-us/money/economy/what-mamdani-s-amazon-bill-means-for-america-s-largest-company-and-its-customers/ar-AA2jmZGh",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 4,
+   "last_mile_fit": 0.9,
+   "summary": "New York City legislation known as the Delivery Protection Act seeks to expand protections for Amazon delivery workers despite concerns over consumer costs.",
+   "evidence_quote": "The Delivery Protection Act aims to expand worker protections, but critics say shoppers will pay the price.",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Assess how regulatory pressure on Amazon delivery contractor arrangements affects DSP fleet solvency, driver turnover, and telematics safety program adherence.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-11T13:02:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-12T06:45:54Z",
+   "first_run": "2026-12-12T06-45-54Z",
+   "last_seen": "2026-12-12T06:45:54Z",
+   "last_updated_run": "2026-12-12T06-45-54Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "competitor_move",
+   "fingerprints": [
+    "9ed7aea31979"
+   ],
+   "sources": [
+    {
+     "url": "https://www.msn.com/en-us/money/economy/what-mamdani-s-amazon-bill-means-for-america-s-largest-company-and-its-customers/ar-AA2jmZGh",
+     "publisher": "The Wall Street Journal on MSN",
+     "publisher_key": "the wall street journal on msn",
+     "published": "2026-12-11T13:02:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "Amazon \"delivery service partner\" insurance"
+    },
+    {
+     "url": "https://www.wsj.com/tech/new-york-city-delivery-protecton-act-explained-a23dc835",
+     "publisher": "The Wall Street Journal",
+     "publisher_key": "the wall street journal",
+     "published": "2026-12-11T13:02:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    }
+   ],
+   "best_tier": 3,
+   "score": 75.4,
+   "age_days": 0.7,
+   "score_parts": {
+    "materiality": 4,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.93,
+    "last_mile_fit": 0.9
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "general news, 2 independent publishers"
+  },
+  {
+   "id": "ev_2907b47af04f",
+   "title": "New York City to Vote on Amazon Delivery Regulation Bill on the 17th... Countdown to Forced Overhaul of Last-Mile Model",
+   "url": "https://finance.biggo.com/news/b0f562c2-8b30-4472-8a31-cfbd80590cc7",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 4,
+   "last_mile_fit": 1.0,
+   "summary": "New York City Council will vote December 17 on the Delivery Protection Act, potentially forcing an overhaul of Amazon's last-mile delivery network.",
+   "evidence_quote": "The New York City Council will vote on the 17th on an amended version of the \"Delivery Protection Act\" targeting Amazon's last-mile delivery",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "A mandated overhaul of Amazon's DSP delivery model in NYC could alter fleet ownership, contract terms, and commercial auto purchasing structures.",
+   "action": "respond",
+   "watchlist_companies": [],
+   "published": "2026-12-11T13:05:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-12T06:45:54Z",
+   "first_run": "2026-12-12T06-45-54Z",
+   "last_seen": "2026-12-12T06:45:54Z",
+   "last_updated_run": "2026-12-12T06-45-54Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "2907b47af04f"
+   ],
+   "sources": [
+    {
+     "url": "https://finance.biggo.com/news/b0f562c2-8b30-4472-8a31-cfbd80590cc7",
+     "publisher": "finance.biggo",
+     "publisher_key": "finance.biggo",
+     "published": "2026-12-11T13:05:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "delivery driver independent contractor law"
+    }
+   ],
+   "best_tier": 3,
+   "score": 73.4,
+   "age_days": 0.7,
+   "score_parts": {
+    "materiality": 4,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.93,
+    "last_mile_fit": 1.0
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_894ffd240010",
+   "title": "Amazon delivery driver bill heads for vote after months of lobbying and negotiations",
+   "url": "https://queenseagle.com/all/2026/12/11/amazon-delivery-driver-bill-heads-for-vote-after-months-of-lobbying-and-negotiations",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 4,
+   "last_mile_fit": 0.95,
+   "summary": "New York City Council will vote on legislation regulating Amazon and other companies' utilization of third-party delivery contractors across the city.",
+   "evidence_quote": "bill aimed at regulating Amazon and other companies’ use of third-party delivery drivers in the five boroughs.",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Direct municipal regulation of DSPs could alter contractor liabilities, working conditions, and route risk profiles for NYC last-mile delivery fleets.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-11T12:59:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-12T06:45:54Z",
+   "first_run": "2026-12-12T06-45-54Z",
+   "last_seen": "2026-12-12T06:45:54Z",
+   "last_updated_run": "2026-12-12T06-45-54Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "894ffd240010"
+   ],
+   "sources": [
+    {
+     "url": "https://queenseagle.com/all/2026/12/11/amazon-delivery-driver-bill-heads-for-vote-after-months-of-lobbying-and-negotiations",
+     "publisher": "Queens Daily Eagle",
+     "publisher_key": "queens daily eagle",
+     "published": "2026-12-11T12:59:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "Amazon DSP delivery contractors"
+    }
+   ],
+   "best_tier": 3,
+   "score": 72.9,
+   "age_days": 0.7,
+   "score_parts": {
+    "materiality": 4,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.93,
+    "last_mile_fit": 0.95
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_3a9281765c3e",
+   "title": "Amazon's $5 delivery warning puts shoppers on alert",
+   "url": "https://www.msn.com/en-us/news/money/amazons-5-delivery-warning-puts-shoppers-on-alert/ar-AA2jo1EM",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 4,
+   "last_mile_fit": 0.9,
+   "summary": "An upcoming vote on December 17 regarding delivery regulations may impact Amazon Prime costs and delivery operations.",
+   "evidence_quote": "A Dec. 17 vote could significantly affect costs for Amazon Prime members. Learn about the proposed delivery regulations",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Track the December 17 vote; municipal regulations altering last-mile operating models could impact Amazon DSP vehicle volumes and route densities.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-11T14:37:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-12T06:45:54Z",
+   "first_run": "2026-12-12T06-45-54Z",
+   "last_seen": "2026-12-12T06:45:54Z",
+   "last_updated_run": "2026-12-12T06-45-54Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "3a9281765c3e"
+   ],
+   "sources": [
+    {
+     "url": "https://www.msn.com/en-us/news/money/amazons-5-delivery-warning-puts-shoppers-on-alert/ar-AA2jo1EM",
+     "publisher": "TheStreet on MSN",
+     "publisher_key": "thestreet on msn",
+     "published": "2026-12-11T14:37:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "delivery driver independent contractor law"
+    }
+   ],
+   "best_tier": 3,
+   "score": 72.5,
+   "age_days": 0.7,
+   "score_parts": {
+    "materiality": 4,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.94,
+    "last_mile_fit": 0.9
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_0e27f66df791",
+   "title": "Uber Faces US Antitrust Lawsuit Over Alleged Driver Insurance Overcharges",
+   "url": "https://www.businesstoday.com.my/2026/12/12/uber-faces-us-antitrust-lawsuit-over-alleged-driver-insurance-overcharges/",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "tailwind",
+   "materiality": 4,
+   "last_mile_fit": 0.7,
+   "summary": "Uber faces a proposed class-action antitrust lawsuit alleging it overcharges drivers for mandatory commercial auto insurance coverage.",
+   "evidence_quote": "overcharges drivers for commercial auto insurance by requiring them to fund coverage",
+   "companies": [
+    "Uber",
+    "Uber Technologies"
+   ],
+   "implication": "Scrutiny and litigation over platform-mandated commercial auto charges may spur demand for independent, transparently priced telematics-based insurance products for gig fleets.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-11T15:59:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-12T06:45:54Z",
+   "first_run": "2026-12-12T06-45-54Z",
+   "last_seen": "2026-12-12T06:45:54Z",
+   "last_updated_run": "2026-12-12T06-45-54Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "0e27f66df791"
+   ],
+   "sources": [
+    {
+     "url": "https://www.businesstoday.com.my/2026/12/12/uber-faces-us-antitrust-lawsuit-over-alleged-driver-insurance-overcharges/",
+     "publisher": "BusinessToday",
+     "publisher_key": "businesstoday",
+     "published": "2026-12-11T15:59:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"commercial auto\" insurance rates"
+    }
+   ],
+   "best_tier": 3,
+   "score": 70.6,
+   "age_days": 0.6,
+   "score_parts": {
+    "materiality": 4,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.94,
+    "last_mile_fit": 0.7
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_564fd601ac35",
+   "title": "NYC Bill Targeting Amazon’s Delivery Model Heads to Vote",
+   "url": "https://www.theepochtimes.com/us/nyc-bill-targeting-amazons-delivery-model-heads-to-vote-6135804",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 3,
+   "last_mile_fit": 0.85,
+   "summary": "A New York City bill regulating Amazon's delivery model heads to a vote, which Amazon claims could increase delivery costs by five dollars per package.",
+   "evidence_quote": "NYC Bill Targeting Amazon’s Delivery Model Heads to Vote",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Local regulations targeting Amazon's delivery model could squeeze DSP operating margins and affect fleet operations in major urban markets.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-10T16:00:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-12T06:45:54Z",
+   "first_run": "2026-12-12T06-45-54Z",
+   "last_seen": "2026-12-12T06:45:54Z",
+   "last_updated_run": "2026-12-12T06-45-54Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "564fd601ac35"
+   ],
+   "sources": [
+    {
+     "url": "https://www.theepochtimes.com/us/nyc-bill-targeting-amazons-delivery-model-heads-to-vote-6135804",
+     "publisher": "The Epoch Times",
+     "publisher_key": "the epoch times",
+     "published": "2026-12-10T16:00:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "Amazon DSP delivery contractors"
+    }
+   ],
+   "best_tier": 3,
+   "score": 62.8,
+   "age_days": 1.6,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.85,
+    "last_mile_fit": 0.85
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_1effb1c012b7",
+   "title": "Amazon’s delivery system is dangerous. t’s hoping $5 will make you look the other way.",
+   "url": "https://www.msn.com/en-us/news/other/amazon-s-delivery-system-is-dangerous-t-s-hoping-5-will-make-you-look-the-other-way/ar-AA2jiM2u",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 3,
+   "last_mile_fit": 0.85,
+   "summary": "New York City's proposed Delivery Protection Act faces opposition from Amazon amid public scrutiny regarding the safety of its delivery system.",
+   "evidence_quote": "The Delivery Protection Act, supported by New York City Mayor Zohran Mamdani, faces a huge lobbying campaign from Amazon.",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Scrutiny on delivery contractor safety could increase legal liabilities for DSPs while expanding demand for telematics-driven risk management.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-10T10:32:29Z",
+   "date_known": true,
+   "first_seen": "2026-12-12T06:45:54Z",
+   "first_run": "2026-12-12T06-45-54Z",
+   "last_seen": "2026-12-12T06:45:54Z",
+   "last_updated_run": "2026-12-12T06-45-54Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "1effb1c012b7"
+   ],
+   "sources": [
+    {
+     "url": "https://www.msn.com/en-us/news/other/amazon-s-delivery-system-is-dangerous-t-s-hoping-5-will-make-you-look-the-other-way/ar-AA2jiM2u",
+     "publisher": "MS NOW on MSN",
+     "publisher_key": "ms now on msn",
+     "published": "2026-12-10T10:32:29Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "Amazon DSP delivery contractors"
+    }
+   ],
+   "best_tier": 3,
+   "score": 62.5,
+   "age_days": 1.8,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.83,
+    "last_mile_fit": 0.85
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_276f5ae20794",
+   "title": "Gofo restricts heavier package entry amid peak season volume surge",
+   "url": "https://www.supplychaindive.com/news/gofo-restricts-heavier-package-entry-amid-peak-season-volume-surge/877065/",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.5,
+   "summary": "Gofo restricted heavier package shipments during peak season volume spikes, directing shippers to alternative parcel carriers.",
+   "evidence_quote": "Gofo restricts heavier package entry amid peak season volume surge",
+   "companies": [
+    "Gofo"
+   ],
+   "implication": "Context only. Parcel volume overflow during peak periods reshuffles loads among courier fleets but does not alter insurance underwriting requirements.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-11T20:12:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-12T06:45:54Z",
+   "first_run": "2026-12-12T06-45-54Z",
+   "last_seen": "2026-12-12T06:45:54Z",
+   "last_updated_run": "2026-12-12T06-45-54Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": null,
+   "fingerprints": [
+    "276f5ae20794"
+   ],
+   "sources": [
+    {
+     "url": "https://www.supplychaindive.com/news/gofo-restricts-heavier-package-entry-amid-peak-season-volume-surge/877065/",
+     "publisher": "Supply Chain Dive",
+     "publisher_key": "supply chain dive",
+     "published": "2026-12-11T20:12:00Z",
+     "tier": 2,
+     "source_id": "supplychaindive",
+     "query": null
+    },
+    {
+     "url": "https://finance.yahoo.com/small-business/articles/gofo-restricts-heavier-package-entry-201200636.html",
+     "publisher": "Yahoo Finance",
+     "publisher_key": "yahoo finance",
+     "published": "2026-12-11T12:12:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "parcel delivery volumes"
+    }
+   ],
+   "best_tier": 2,
+   "score": 59.6,
+   "age_days": 0.4,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 2,
+    "recency": 0.96,
+    "last_mile_fit": 0.5
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "trade press, 2 independent publishers"
+  },
+  {
+   "id": "ev_0e912cf0fcbc",
+   "title": "The search for America's top wholesale partners is closing soon",
+   "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/the-search-for-americas-top-wholesale-partners-is-closing-soon-600882.aspx",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "tailwind",
+   "materiality": 2,
+   "last_mile_fit": 0.3,
+   "summary": "Industry publication surveys retail brokers to identify top-performing MGAs and wholesale partners.",
+   "evidence_quote": "As a producer or retail broker, your feedback plays a vital role in identifying the MGAs and wholesale partners",
+   "companies": [
+    "Insurance Business America"
+   ],
+   "implication": "Highlights retail broker distribution channels critical for scaling a specialized commercial auto MGA product.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-11T05:34:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-12T06:45:54Z",
+   "first_run": "2026-12-12T06-45-54Z",
+   "last_seen": "2026-12-12T06:45:54Z",
+   "last_updated_run": "2026-12-12T06-45-54Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "competitor_move",
+   "fingerprints": [
+    "0e912cf0fcbc"
+   ],
+   "sources": [
+    {
+     "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/the-search-for-americas-top-wholesale-partners-is-closing-soon-600882.aspx",
+     "publisher": "Insurance Business America",
+     "publisher_key": "insurance business america",
+     "published": "2026-12-11T05:34:00Z",
+     "tier": 2,
+     "source_id": "bing_news",
+     "query": "\"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\""
+    }
+   ],
+   "best_tier": 2,
+   "score": 53.8,
+   "age_days": 1.0,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 2,
+    "recency": 0.9,
+    "last_mile_fit": 0.3
+   },
+   "verification": "Reported",
+   "confidence": "Medium",
+   "confidence_reason": "trade press, single source"
+  },
+  {
+   "id": "ev_4c0f7ea427cd",
+   "title": "FMCSA loses again on withholding federal funding over non-domiciled dispute",
+   "url": "https://www.freightwaves.com/news/fmcsa-loses-again-on-withholding-over-non-domiciled-dispute",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.2,
+   "summary": "An appellate court overturned FMCSA's withholding of federal highway funds over state licensing of non-domiciled commercial drivers.",
+   "evidence_quote": "FMCSA loses again on withholding federal funding over non-domiciled dispute",
+   "companies": [
+    "FMCSA"
+   ],
+   "implication": "Context only. Driver licensing litigation primarily impacts heavy trucking CDL labor pools rather than non-CDL parcel delivery van drivers.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-11T21:15:02Z",
+   "date_known": true,
+   "first_seen": "2026-12-12T06:45:54Z",
+   "first_run": "2026-12-12T06-45-54Z",
+   "last_seen": "2026-12-12T06:45:54Z",
+   "last_updated_run": "2026-12-12T06-45-54Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": null,
+   "fingerprints": [
+    "4c0f7ea427cd"
+   ],
+   "sources": [
+    {
+     "url": "https://www.freightwaves.com/news/fmcsa-loses-again-on-withholding-over-non-domiciled-dispute",
+     "publisher": "FreightWaves",
+     "publisher_key": "freightwaves",
+     "published": "2026-12-11T21:15:02Z",
+     "tier": 2,
+     "source_id": "freightwaves",
+     "query": null
+    }
+   ],
+   "best_tier": 2,
+   "score": 53.7,
+   "age_days": 0.4,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 2,
+    "recency": 0.96,
+    "last_mile_fit": 0.2
+   },
+   "verification": "Reported",
+   "confidence": "Medium",
+   "confidence_reason": "trade press, single source"
+  },
+  {
+   "id": "ev_380e94520c4f",
+   "title": "DoorDash Owes NYC Delivery Workers Millions in Unpaid Wages. The Settlement Goes Beyond Back Pay",
+   "url": "https://www.inc.com/liyana-illyas/doordash-owes-nyc-delivery-workers-millions-in-unpaid-wages-the-settlement-goes-beyond-back-pay/91450041",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.6,
+   "summary": "DoorDash agreed to a $131.5 million settlement regarding NYC delivery worker compensation and wage transparency.",
+   "evidence_quote": "DoorDash's $131.5 million settlement goes beyond unpaid wages, promising greater transparency into how delivery workers are compensated.",
+   "companies": [
+    "DoorDash"
+   ],
+   "implication": "Highlights ongoing legal pressure on gig delivery driver pay and operating conditions in major metro areas.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-11T11:47:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-12T06:45:54Z",
+   "first_run": "2026-12-12T06-45-54Z",
+   "last_seen": "2026-12-12T06:45:54Z",
+   "last_updated_run": "2026-12-12T06-45-54Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "380e94520c4f"
+   ],
+   "sources": [
+    {
+     "url": "https://www.inc.com/liyana-illyas/doordash-owes-nyc-delivery-workers-millions-in-unpaid-wages-the-settlement-goes-beyond-back-pay/91450041",
+     "publisher": "Inc.com",
+     "publisher_key": "inc.com",
+     "published": "2026-12-11T11:47:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    }
+   ],
+   "best_tier": 3,
+   "score": 53.4,
+   "age_days": 0.8,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.92,
+    "last_mile_fit": 0.6
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_f7c6bc135350",
+   "title": "This Week in Tech: AI Coworkers, Delivery Robots, and Data Breaches",
+   "url": "https://www.techrepublic.com/article/this-week-in-tech-ai-coworkers-delivery-robots-and-data-breaches/",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.5,
+   "summary": "Tech roundup notes Amazon is testing stair-climbing delivery robots alongside broader industry AI developments.",
+   "evidence_quote": "Amazon tests stair-climbing delivery robots, and major breaches expose personal data",
+   "companies": [
+    "Amazon",
+    "Google",
+    "Microsoft"
+   ],
+   "implication": "Autonomous last-mile delivery hardware tests may eventually influence courier risk exposure and delivery auto fleets.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-11T07:01:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-12T06:45:54Z",
+   "first_run": "2026-12-12T06-45-54Z",
+   "last_seen": "2026-12-12T06:45:54Z",
+   "last_updated_run": "2026-12-12T06-45-54Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "f7c6bc135350"
+   ],
+   "sources": [
+    {
+     "url": "https://www.techrepublic.com/article/this-week-in-tech-ai-coworkers-delivery-robots-and-data-breaches/",
+     "publisher": "TechRepublic",
+     "publisher_key": "techrepublic",
+     "published": "2026-12-11T07:01:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    }
+   ],
+   "best_tier": 3,
+   "score": 52.1,
+   "age_days": 1.0,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.91,
+    "last_mile_fit": 0.5
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_f34480f02dcd",
+   "title": "United Parcel Service (UPS) Heads Into Early Teamsters Contract Talks",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/united-parcel-ups-heads-early-011614285.html",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.4,
+   "summary": "UPS faces early friction with the Teamsters union ahead of contract negotiations for its 2028 collective bargaining agreement.",
+   "evidence_quote": "United Parcel Service (NYSE:UPS) faces early friction with the International Brotherhood of Teamsters ahead of its 2028 labor contract expiration.",
+   "companies": [
+    "United Parcel Service",
+    "UPS",
+    "International Brotherhood of Teamsters"
+   ],
+   "implication": "Context only. UPS labor unrest could divert parcel volumes to independent couriers and FedEx ISPs over time, potentially expanding Nirvana's target market.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-11T15:59:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-12T06:45:54Z",
+   "first_run": "2026-12-12T06-45-54Z",
+   "last_seen": "2026-12-12T06:45:54Z",
+   "last_updated_run": "2026-12-12T06-45-54Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "f34480f02dcd"
+   ],
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/united-parcel-ups-heads-early-011614285.html",
+     "publisher": "Yahoo Finance",
+     "publisher_key": "yahoo finance",
+     "published": "2026-12-11T15:59:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "parcel delivery volumes"
+    }
+   ],
+   "best_tier": 3,
+   "score": 51.6,
+   "age_days": 0.6,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.94,
+    "last_mile_fit": 0.4
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_e428ed562be3",
+   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+   "lane": "competitor_move",
+   "event_type": "product_launch",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.5,
+   "summary": "Hyprlabs, co-founded by Zoox's co-founder, is developing a shape-shifting delivery robot with a business model aimed at eliminating customer delivery fees.",
+   "evidence_quote": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+   "companies": [
+    "Hyprlabs"
+   ],
+   "implication": "Context only. Emerging sidewalk or micro-delivery robotics could alter long-term vehicle fleet needs, but cargo vans and box trucks dominate near-term last-mile insurance demand.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-12T00:11:21Z",
+   "date_known": true,
+   "first_seen": "2026-12-12T06:45:54Z",
+   "first_run": "2026-12-12T06-45-54Z",
+   "last_seen": "2026-12-12T06:45:54Z",
+   "last_updated_run": "2026-12-12T06-45-54Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": null,
+   "fingerprints": [
+    "e428ed562be3"
+   ],
+   "sources": [
+    {
+     "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+     "publisher": "TechCrunch",
+     "publisher_key": "techcrunch",
+     "published": "2026-12-12T00:11:21Z",
+     "tier": 3,
+     "source_id": "techcrunch",
+     "query": null
+    }
+   ],
+   "best_tier": 3,
+   "score": 51.1,
+   "age_days": 0.3,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.4,
+    "tier": 3,
+    "recency": 0.97,
+    "last_mile_fit": 0.5
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_dbc8b18e69a3",
+   "title": "Court Orders Trump Administration to Release California Highway Funds",
+   "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-administration-california-highway-funds.html",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.2,
+   "summary": "An appeals court ordered the release of withheld California highway funding tied to noncitizen commercial truck licensing rules.",
+   "evidence_quote": "appeals court found that a division of the Transportation Department had acted “contrary to the law” by withholding the funds",
+   "companies": [
+    "Transportation Department"
+   ],
+   "implication": "Context only. Federal-state conflicts over commercial CDL enforcement primarily impact long-haul trucking rather than last-mile delivery van fleets.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-11T13:42:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-12T06:45:54Z",
+   "first_run": "2026-12-12T06-45-54Z",
+   "last_seen": "2026-12-12T06:45:54Z",
+   "last_updated_run": "2026-12-12T06-45-54Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "dbc8b18e69a3"
+   ],
+   "sources": [
+    {
+     "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-administration-california-highway-funds.html",
+     "publisher": "The New York Times",
+     "publisher_key": "the new york times",
+     "published": "2026-12-11T13:42:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    }
+   ],
+   "best_tier": 3,
+   "score": 49.5,
+   "age_days": 0.7,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.93,
+    "last_mile_fit": 0.2
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_73ff41cd80b0",
+   "title": "In the Serve-T-Mobile Deal, the Robot Company Is the Customer",
+   "url": "https://www.ainvest.com/news/in-the-serve-t-mobile-deal-the-robot-company-is-the-customer-2612/",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 1,
+   "last_mile_fit": 0.4,
+   "summary": "Serve Robotics partnered with T-Mobile for connectivity across its existing fleet of approximately 1,700 delivery robots.",
+   "evidence_quote": "Serve will connect 1,700 robots, roughly its existing fleet.",
+   "companies": [
+    "Serve Robotics",
+    "T-Mobile"
+   ],
+   "implication": "Context only. Sidewalk delivery robotics fleet expansion remains minimal relative to commercial auto vehicle delivery fleets.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-11T21:30:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-12T06:45:54Z",
+   "first_run": "2026-12-12T06-45-54Z",
+   "last_seen": "2026-12-12T06:45:54Z",
+   "last_updated_run": "2026-12-12T06-45-54Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "research",
+   "fingerprints": [
+    "73ff41cd80b0"
+   ],
+   "sources": [
+    {
+     "url": "https://www.ainvest.com/news/in-the-serve-t-mobile-deal-the-robot-company-is-the-customer-2612/",
+     "publisher": "ainvest",
+     "publisher_key": "ainvest",
+     "published": "2026-12-11T21:30:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "last-mile delivery market report"
+    }
+   ],
+   "best_tier": 3,
+   "score": 41.9,
+   "age_days": 0.4,
+   "score_parts": {
+    "materiality": 1,
+    "priority": 0.4,
+    "tier": 3,
+    "recency": 0.96,
+    "last_mile_fit": 0.4
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_571a4ca6b797",
+   "title": "After Two Years of Tariff Upheaval, Shoe Brands Are Increasingly Concerned Over Speed-to-market",
+   "url": "https://finance.yahoo.com/economy/policy/articles/two-years-tariff-upheaval-shoe-181749909.html",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 1,
+   "last_mile_fit": 0.2,
+   "summary": "Footwear and fashion brands face tariff challenges and focus on supply chain speed-to-market.",
+   "evidence_quote": "With tariff fatigue mounting, fashion and footwear companies are looking more holistically at their return on investment.",
+   "companies": [],
+   "implication": "Context only.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-11T10:16:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-12T06:45:54Z",
+   "first_run": "2026-12-12T06-45-54Z",
+   "last_seen": "2026-12-12T06:45:54Z",
+   "last_updated_run": "2026-12-12T06-45-54Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "571a4ca6b797"
+   ],
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/economy/policy/articles/two-years-tariff-upheaval-shoe-181749909.html",
+     "publisher": "Yahoo Finance",
+     "publisher_key": "yahoo finance",
+     "published": "2026-12-11T10:16:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "tariffs freight trucking costs"
+    }
+   ],
+   "best_tier": 3,
+   "score": 41.3,
+   "age_days": 0.9,
+   "score_parts": {
+    "materiality": 1,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.92,
+    "last_mile_fit": 0.2
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_7eafc7e1789a",
+   "title": "China to US ocean freight rates flat ahead of pre-Lunar New Year demand",
+   "url": "https://www.kansascity.com/news/business/article318510963.html",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 1,
+   "last_mile_fit": 0.2,
+   "summary": "Ocean freight rates stay flat while holiday pre-Christmas air freight cargo rates climb.",
+   "evidence_quote": "Christmas delivery deadlines increased competition for limited cargo space, and rates are expected to stay elevated",
+   "companies": [],
+   "implication": "Context only.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-11T03:49:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-12T06:45:54Z",
+   "first_run": "2026-12-12T06-45-54Z",
+   "last_seen": "2026-12-12T06:45:54Z",
+   "last_updated_run": "2026-12-12T06-45-54Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "7eafc7e1789a"
+   ],
+   "sources": [
+    {
+     "url": "https://www.kansascity.com/news/business/article318510963.html",
+     "publisher": "The Kansas City Star",
+     "publisher_key": "the kansas city star",
+     "published": "2026-12-11T03:49:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "tariffs freight trucking costs"
+    }
+   ],
+   "best_tier": 3,
+   "score": 40.9,
+   "age_days": 1.1,
+   "score_parts": {
+    "materiality": 1,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.89,
+    "last_mile_fit": 0.2
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_0058f06eac3f",
+   "title": "The Race to Insure Against AI Risks",
+   "url": "https://www.newsweek.com/the-race-to-insure-against-ai-risks-12813367",
+   "lane": "research",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 1,
+   "last_mile_fit": 0.1,
+   "summary": "Insurers are developing specialized coverage for emerging artificial intelligence risks amid pricing uncertainties.",
+   "evidence_quote": "Insurers are developing ways to cover AI risks, but uncertainty over pricing, liability and policy could leave businesses exposed.",
+   "companies": [],
+   "implication": "Context only.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-11T09:19:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-12T06:45:54Z",
+   "first_run": "2026-12-12T06-45-54Z",
+   "last_seen": "2026-12-12T06:45:54Z",
+   "last_updated_run": "2026-12-12T06-45-54Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "competitor_move",
+   "fingerprints": [
+    "0058f06eac3f"
+   ],
+   "sources": [
+    {
+     "url": "https://www.newsweek.com/the-race-to-insure-against-ai-risks-12813367",
+     "publisher": "Newsweek",
+     "publisher_key": "newsweek",
+     "published": "2026-12-11T09:19:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"LEEO\" insurance OR \"Fairmatic\""
+    }
+   ],
+   "best_tier": 3,
+   "score": 40.2,
+   "age_days": 0.9,
+   "score_parts": {
+    "materiality": 1,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.92,
+    "last_mile_fit": 0.1
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_a3a39fad65b3",
+   "title": "AM Best Downgrades Credit Ratings of Curi Insurance Group Members; Maintains Under Review With Negative Implications Status",
+   "url": "https://news.ambest.com/NewsContent.aspx?refnum=279673",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 1,
+   "last_mile_fit": 0.0,
+   "summary": "AM Best downgraded the credit ratings of medical professional liability insurer Curi Insurance Group members.",
+   "evidence_quote": "AM Best Downgrades Credit Ratings of Curi Insurance Group Members; Maintains Under Review With Negative Implications Status",
+   "companies": [
+    "AM Best",
+    "Curi Insurance Group"
+   ],
+   "implication": "Context only.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-11T07:04:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-12T06:45:54Z",
+   "first_run": "2026-12-12T06-45-54Z",
+   "last_seen": "2026-12-12T06:45:54Z",
+   "last_updated_run": "2026-12-12T06-45-54Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "a3a39fad65b3"
+   ],
+   "sources": [
+    {
+     "url": "https://news.ambest.com/NewsContent.aspx?refnum=279673",
+     "publisher": "news.ambest",
+     "publisher_key": "news.ambest",
+     "published": "2026-12-11T07:04:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"nuclear verdicts\" OR \"social inflation\" auto liability"
+    }
+   ],
+   "best_tier": 3,
+   "score": 37.1,
+   "age_days": 1.0,
+   "score_parts": {
+    "materiality": 1,
+    "priority": 0.4,
+    "tier": 3,
+    "recency": 0.91,
+    "last_mile_fit": 0.0
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  }
+ ],
+ "updated": [
+  {
+   "id": "ev_939061f5cee5",
+   "title": "Amazon is losing the fight against Mamdani-backed delivery worker bill",
+   "url": "https://www.msn.com/en-us/news/other/amazon-is-losing-the-fight-against-mamdani-backed-delivery-worker-bill/ar-AA2jhLbV",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 4,
+   "last_mile_fit": 0.9,
+   "summary": "Amended NYC legislation regulating third-party delivery contractor relationships is advancing toward a vote next week despite Amazon's lobbying.",
+   "evidence_quote": "New York City's newly amended legislation to protect third-party delivery workers is headed toward a vote next week.",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Signals imminent policy changes to Amazon's third-party delivery model in NYC, posing a risk to DSP fleet numbers.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-10T10:38:25Z",
+   "date_known": true,
+   "first_seen": "2026-12-11T06:48:58Z",
+   "first_run": "2026-12-11T06-48-58Z",
+   "last_seen": "2026-12-12T06:45:54Z",
+   "last_updated_run": "2026-12-12T06-45-54Z",
+   "update_note": "New corroborating source: Yahoo Finance",
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "competitor_move",
+   "fingerprints": [
+    "939061f5cee5"
+   ],
+   "sources": [
+    {
+     "url": "https://www.msn.com/en-us/news/other/amazon-is-losing-the-fight-against-mamdani-backed-delivery-worker-bill/ar-AA2jhLbV",
+     "publisher": "Yahoo Finance on MSN",
+     "publisher_key": "yahoo finance on msn",
+     "published": "2026-12-10T10:38:25Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "Amazon \"delivery service partner\" insurance"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/article/amazon-is-losing-the-fight-against-mamdani-backed-delivery-worker-bill-183825979.html",
+     "publisher": "Yahoo Finance",
+     "publisher_key": "yahoo finance",
+     "published": "2026-12-10T10:38:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "Amazon \"delivery service partner\" insurance"
+    }
+   ],
+   "best_tier": 3,
+   "score": 74.0,
+   "age_days": 1.8,
+   "score_parts": {
+    "materiality": 4,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.83,
+    "last_mile_fit": 0.9
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "general news, 2 independent publishers"
+  }
+ ],
+ "late_discoveries": [],
+ "quarantine": [],
+ "decisions": [
+  {
+   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+   "publisher": "TechCrunch",
+   "lane": "competitor_move",
+   "event_type": "product_launch",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+   "note": "Context only. Emerging sidewalk or micro-delivery robotics could alter long-term vehicle fleet needs, but cargo vans and box trucks dominate near-term last-mile insurance demand."
+  },
+  {
+   "title": "In the Serve-T-Mobile Deal, the Robot Company Is the Customer",
+   "url": "https://www.ainvest.com/news/in-the-serve-t-mobile-deal-the-robot-company-is-the-customer-2612/",
+   "publisher": "ainvest",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Serve will connect 1,700 robots, roughly its existing fleet.",
+   "note": "Context only. Sidewalk delivery robotics fleet expansion remains minimal relative to commercial auto vehicle delivery fleets."
+  },
+  {
+   "title": "FMCSA loses again on withholding federal funding over non-domiciled dispute",
+   "url": "https://www.freightwaves.com/news/fmcsa-loses-again-on-withholding-over-non-domiciled-dispute",
+   "publisher": "FreightWaves",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "FMCSA loses again on withholding federal funding over non-domiciled dispute",
+   "note": "Context only. Driver licensing litigation primarily impacts heavy trucking CDL labor pools rather than non-CDL parcel delivery van drivers."
+  },
+  {
+   "title": "US aluminum premiums fall 18% as buyers bet Trump will reduce or remove tariffs on Canadian metal",
+   "url": "https://www.msn.com/en-ca/news/other/us-aluminum-premiums-fall-18-as-buyers-bet-trump-will-reduce-or-remove-tariffs-on-canadian-metal/ar-AA2jo7SO",
+   "publisher": "Auto Igloo on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "US aluminum premiums fall 18% as buyers bet Trump will reduce or remove tariffs on Canadian metal",
+   "note": "US Midwest aluminum premiums fell 18 percent amid market expectations that Canadian tariffs might be reduced or eliminated."
+  },
+  {
+   "title": "Gofo restricts heavier package entry amid peak season volume surge",
+   "url": "https://www.supplychaindive.com/news/gofo-restricts-heavier-package-entry-amid-peak-season-volume-surge/877065/",
+   "publisher": "Supply Chain Dive",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Gofo restricts heavier package entry amid peak season volume surge",
+   "note": "Context only. Parcel volume overflow during peak periods reshuffles loads among courier fleets but does not alter insurance underwriting requirements."
+  },
+  {
+   "title": "Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report",
+   "url": "https://www.msn.com/en-us/news/other/trump-offers-iran-300m-medical-lifeline-amid-wartime-shortages-looming-shutdown-report/ar-AA2jnq3r",
+   "publisher": "Fox News on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Trump offers Iran $300M medical lifeline amid wartime shortages",
+   "note": "The US administration proposed a medical aid package to Iran, which Iranian officials rejected."
+  },
+  {
+   "title": "Uber Faces US Antitrust Lawsuit Over Alleged Driver Insurance Overcharges",
+   "url": "https://www.businesstoday.com.my/2026/12/12/uber-faces-us-antitrust-lawsuit-over-alleged-driver-insurance-overcharges/",
+   "publisher": "BusinessToday",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 4,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "overcharges drivers for commercial auto insurance by requiring them to fund coverage",
+   "note": "Scrutiny and litigation over platform-mandated commercial auto charges may spur demand for independent, transparently priced telematics-based insurance products for gig fleets."
+  },
+  {
+   "title": "United Parcel Service (UPS) Heads Into Early Teamsters Contract Talks",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/united-parcel-ups-heads-early-011614285.html",
+   "publisher": "Yahoo Finance",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "United Parcel Service (NYSE:UPS) faces early friction with the International Brotherhood of Teamsters ahead of its 2028 labor contract expiration.",
+   "note": "Context only. UPS labor unrest could divert parcel volumes to independent couriers and FedEx ISPs over time, potentially expanding Nirvana's target market."
+  },
+  {
+   "title": "Tariffs, tensions and trade: India's T&A industry fights back",
+   "url": "https://www.fibre2fashion.com/news/textile-news/tariffs-tensions-and-trade-india-s-t-a-industry-fights-back-315859-newsdetails.htm",
+   "publisher": "Fibre2Fashion",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "India's textile and apparel industry adapts to 2026 trade shocks",
+   "note": "India's textile sector posted export growth despite trade tariffs imposed by the United States."
+  },
+  {
+   "title": "Mayor Mamdani opens new bus lanes to speed up bus rides in the Bronx",
+   "url": "https://www.yahoo.com/news/us/articles/mayor-mamdani-opens-bus-lanes-232300648.html",
+   "publisher": "Yahoo",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Mayor Mamdani opens new bus lanes to speed up bus rides in the Bronx",
+   "note": "New bus lanes were introduced along Fordham Road in the Bronx to accelerate municipal bus transit."
+  },
+  {
+   "title": "Amazon's $5 delivery warning puts shoppers on alert",
+   "url": "https://www.msn.com/en-us/news/money/amazons-5-delivery-warning-puts-shoppers-on-alert/ar-AA2jo1EM",
+   "publisher": "TheStreet on MSN",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 4,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "A Dec. 17 vote could significantly affect costs for Amazon Prime members. Learn about the proposed delivery regulations",
+   "note": "Track the December 17 vote; municipal regulations altering last-mile operating models could impact Amazon DSP vehicle volumes and route densities."
+  },
+  {
+   "title": "Bay County selects All-County football teams",
+   "url": "https://sports.yahoo.com/high-school-sports/articles/bay-county-selects-county-football-222017147.html",
+   "publisher": "Yahoo Sports",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "The All-County selections for Bay County high school football teams were released on Thursday.",
+   "note": "Bay County released its high school All-County football team selections."
+  },
+  {
+   "title": "Myles Garrett changes jersey number Friday but leaves no question about intentions for Sunday",
+   "url": "https://nypost.com/2026/12/11/sports/rams-myles-garrett-practice-return-49ers-game/",
+   "publisher": "New York Post",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Myles Garrett changes jersey number Friday but leaves no question about intentions for Sunday",
+   "note": "NFL defensive end Myles Garrett practiced in a different jersey number for the Rams."
+  },
+  {
+   "title": "Court Orders Trump Administration to Release California Highway Funds",
+   "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-administration-california-highway-funds.html",
+   "publisher": "The New York Times",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "appeals court found that a division of the Transportation Department had acted “contrary to the law” by withholding the funds",
+   "note": "Context only. Federal-state conflicts over commercial CDL enforcement primarily impact long-haul trucking rather than last-mile delivery van fleets."
+  },
+  {
+   "title": "How Canada’s New Foreign Policy Strategy Aims to Reduce Reliance on U.S.",
+   "url": "https://time.com/article/2026/12/11/canada-new-foreign-policy-strategy-reduce-reliance-united-states/",
+   "publisher": "TIME",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Canada's new foreign policy initiative comes as Ottawa and Washington remain locked in a monthslong trade standoff.",
+   "note": "Canada unveiled a foreign policy strategy designed to reduce its economic dependency on the United States amid ongoing trade disputes."
+  },
+  {
+   "title": "Why UCLA men’s basketball spurns analytics for one type of shot",
+   "url": "https://nypost.com/2026/12/11/sports/ucla-mens-basketball-analytics-high-percentage-shots/",
+   "publisher": "New York Post",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Why UCLA men’s basketball spurns analytics for one type of shot",
+   "note": "An analysis discusses shooting selections by the UCLA men's basketball team."
+  },
+  {
+   "title": "NYC Is Poised to Pass a Major Win for Amazon Workers",
+   "url": "https://www.msn.com/en-us/money/general/nyc-is-poised-to-pass-a-major-win-for-amazon-workers/ar-AA2jnkxU",
+   "publisher": "Jacobin on MSN",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 4,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "NYC’s imminent passage of the Delivery Protection Act is not only a major breakthrough in the campaign to unionize Amazon.",
+   "note": "Legislation regulating Amazon delivery could shift DSP contractor dynamics, employee classification, and fleet liability models in New York City."
+  },
+  {
+   "title": "NYC Is Poised to Pass a Major Win for Amazon Workers",
+   "url": "https://jacobin.com/2026/12/new-york-dpa-amazon-teamsters",
+   "publisher": "Jacobin",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 4,
+   "outcome": "merged into existing event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "NYC’s imminent passage of the Delivery Protection Act is not only a major breakthrough",
+   "note": "ev_710b3b5adfb0"
+  },
+  {
+   "title": "New York City to Vote on Amazon Delivery Regulation Bill on the 17th... Countdown to Forced Overhaul of Last-Mile Model",
+   "url": "https://finance.biggo.com/news/b0f562c2-8b30-4472-8a31-cfbd80590cc7",
+   "publisher": "finance.biggo",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 4,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "The New York City Council will vote on the 17th on an amended version of the \"Delivery Protection Act\" targeting Amazon's last-mile delivery",
+   "note": "A mandated overhaul of Amazon's DSP delivery model in NYC could alter fleet ownership, contract terms, and commercial auto purchasing structures."
+  },
+  {
+   "title": "What Mamdani’s Amazon bill means for America’s largest company—and its customers",
+   "url": "https://www.msn.com/en-us/money/economy/what-mamdani-s-amazon-bill-means-for-america-s-largest-company-and-its-customers/ar-AA2jmZGh",
+   "publisher": "The Wall Street Journal on MSN",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 4,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "The Delivery Protection Act aims to expand worker protections, but critics say shoppers will pay the price.",
+   "note": "Assess how regulatory pressure on Amazon delivery contractor arrangements affects DSP fleet solvency, driver turnover, and telematics safety program adherence."
+  },
+  {
+   "title": "What Mamdani’s Amazon Bill Means for America’s Largest Company—and Its Customers",
+   "url": "https://www.wsj.com/tech/new-york-city-delivery-protecton-act-explained-a23dc835",
+   "publisher": "The Wall Street Journal",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "merged into existing event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "The Delivery Protection Act aims to expand worker protections, but critics say shoppers will pay the price.",
+   "note": "ev_9ed7aea31979"
+  },
+  {
+   "title": "Amazon delivery driver bill heads for vote after months of lobbying and negotiations",
+   "url": "https://queenseagle.com/all/2026/12/11/amazon-delivery-driver-bill-heads-for-vote-after-months-of-lobbying-and-negotiations",
+   "publisher": "Queens Daily Eagle",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 4,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "bill aimed at regulating Amazon and other companies’ use of third-party delivery drivers in the five boroughs.",
+   "note": "Direct municipal regulation of DSPs could alter contractor liabilities, working conditions, and route risk profiles for NYC last-mile delivery fleets."
+  },
+  {
+   "title": "Toyota takes the Sienna Woodland to the woodlands",
+   "url": "https://www.denverpost.com/2026/12/11/toyota-takes-the-sienna-woodland-to-the-woodlands-saturday-drive/",
+   "publisher": "The Denver Post",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Toyota calls it the Sienna Woodland Edition, so I took it to the woodlands.",
+   "note": "Automotive review of the Toyota Sienna Woodland Edition minivan."
+  },
+  {
+   "title": "3 Dividend Stocks That Turn Pest Control, Uniform Rentals and Insurance Into Retirement Income",
+   "url": "https://247wallst.com/investing/2026/12/11/3-dividend-stocks-that-turn-pest-control-uniform-rentals-and-insurance-into-retirement-income/",
+   "publisher": "24/7 Wall St.",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Three dividend growers turn that repetition into raises, but one stock has sunk hard while another trades",
+   "note": "Investment analysis covering dividend-paying stocks across pest control, uniform rentals, and insurance."
+  },
+  {
+   "title": "Gofo restricts heavier package entry amid peak season volume surge",
+   "url": "https://finance.yahoo.com/small-business/articles/gofo-restricts-heavier-package-entry-201200636.html",
+   "publisher": "Yahoo Finance",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "merged into existing event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Gofo restricts heavier package entry amid peak season volume surge",
+   "note": "ev_276f5ae20794"
+  },
+  {
+   "title": "Look back: When Quentin Lake said Justin Herbert was 'throwing deli meat'",
+   "url": "https://www.msn.com/en-us/sports/football/look-back-when-quentin-lake-said-justin-herbert-was-throwing-deli-meat/ar-AA2jnhuB",
+   "publisher": "Raiders Wire on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Ahead of the Raiders Week 14 game vs the Chargers we look back a month to when Rams CB Quentin Lake said QB Justin Herbert was 'throwing deli meat'.",
+   "note": "NFL sports commentary regarding Justin Herbert and the Raiders versus Chargers game."
+  },
+  {
+   "title": "DoorDash Owes NYC Delivery Workers Millions in Unpaid Wages. The Settlement Goes Beyond Back Pay",
+   "url": "https://www.inc.com/liyana-illyas/doordash-owes-nyc-delivery-workers-millions-in-unpaid-wages-the-settlement-goes-beyond-back-pay/91450041",
+   "publisher": "Inc.com",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "DoorDash's $131.5 million settlement goes beyond unpaid wages, promising greater transparency into how delivery workers are compensated.",
+   "note": "Highlights ongoing legal pressure on gig delivery driver pay and operating conditions in major metro areas."
+  },
+  {
+   "title": "High-flying Oklahoma State not taking rival Sooners for granted",
+   "url": "https://www.miamiherald.com/sports/college/article318517722.html",
+   "publisher": "Miami Herald",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Oklahoma State coach Steve Lutz isn't about to take anything for granted entering Saturday's Bedlam matchup",
+   "note": "College basketball preview for the Oklahoma State versus Oklahoma rivalry game."
+  },
+  {
+   "title": "What to look for at the Celebration Bowl",
+   "url": "https://www.ajc.com/sports/2026/12/celebration-bowl-prairie-view-south-carolina-state/",
+   "publisher": "The Atlanta Journal-Constitution",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Jahbari Kuykendall, RB: Kuykendall rushed for 88 yards and a touchdown on 10 carries",
+   "note": "College football preview for the Celebration Bowl."
+  },
+  {
+   "title": "Brooks just announced its Christmas shipping deadlines — here’s when to order",
+   "url": "https://www.oregonlive.com/shopping-deals/2026/12/brooks-just-announced-its-christmas-shipping-deadlines-heres-when-to-order.html",
+   "publisher": "OregonLive.com",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Order Brooks running shoes by Dec. 17 at 1 p.m. ET for standard shipping to ensure Christmas delivery",
+   "note": "Brooks Running announces holiday shipping order cut-off dates for standard delivery."
+  },
+  {
+   "title": "After Two Years of Tariff Upheaval, Shoe Brands Are Increasingly Concerned Over Speed-to-market",
+   "url": "https://finance.yahoo.com/economy/policy/articles/two-years-tariff-upheaval-shoe-181749909.html",
+   "publisher": "Yahoo Finance",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "With tariff fatigue mounting, fashion and footwear companies are looking more holistically at their return on investment.",
+   "note": "Context only."
+  },
+  {
+   "title": "The Race to Insure Against AI Risks",
+   "url": "https://www.newsweek.com/the-race-to-insure-against-ai-risks-12813367",
+   "publisher": "Newsweek",
+   "lane": "research",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Insurers are developing ways to cover AI risks, but uncertainty over pricing, liability and policy could leave businesses exposed.",
+   "note": "Context only."
+  },
+  {
+   "title": "Gadi Eisenkot becomes Israel’s new prime minister, what it means for India and US relations",
+   "url": "https://www.indiaweekly.biz/israel-pm-gadi-eisenkot-netanyahu-india-us-relations/",
+   "publisher": "indiaweekly",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Gadi Eisenkot’s rise to power marks a major political shift in Israel, raising questions about its ties with India and the United States.",
+   "note": "Political reporting on Israel's leadership and foreign relations with India and the US."
+  },
+  {
+   "title": "Trump Administration Removes American Bar Association as Law School Accreditor. What Does This Mean for Students?",
+   "url": "https://time.com/article/2026/12/11/american-bar-association-law-school-accreditation-students-impact/",
+   "publisher": "TIME",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "The Trump Administration has stripped the American Bar Association (ABA) of its official authority to accredit law schools",
+   "note": "Federal education policy changes regarding American Bar Association law school accreditation."
+  },
+  {
+   "title": "AM Best Downgrades Credit Ratings of Curi Insurance Group Members; Maintains Under Review With Negative Implications Status",
+   "url": "https://news.ambest.com/NewsContent.aspx?refnum=279673",
+   "publisher": "news.ambest",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "AM Best Downgrades Credit Ratings of Curi Insurance Group Members; Maintains Under Review With Negative Implications Status",
+   "note": "Context only."
+  },
+  {
+   "title": "This Week in Tech: AI Coworkers, Delivery Robots, and Data Breaches",
+   "url": "https://www.techrepublic.com/article/this-week-in-tech-ai-coworkers-delivery-robots-and-data-breaches/",
+   "publisher": "TechRepublic",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Amazon tests stair-climbing delivery robots, and major breaches expose personal data",
+   "note": "Autonomous last-mile delivery hardware tests may eventually influence courier risk exposure and delivery auto fleets."
+  },
+  {
+   "title": "The ‘Banal Horror’ of Third-Country Removals",
+   "url": "https://www.theatlantic.com/ideas/2026/12/supreme-court-trump-dvd-dhs/689753/",
+   "publisher": "The Atlantic",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Must courts credit the assurances negotiated between those countries and the State Department that immigrants will be treated well",
+   "note": "Legal and human rights commentary concerning immigration deportation policies."
+  },
+  {
+   "title": "The search for America's top wholesale partners is closing soon",
+   "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/the-search-for-americas-top-wholesale-partners-is-closing-soon-600882.aspx",
+   "publisher": "Insurance Business America",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "As a producer or retail broker, your feedback plays a vital role in identifying the MGAs and wholesale partners",
+   "note": "Highlights retail broker distribution channels critical for scaling a specialized commercial auto MGA product."
+  },
+  {
+   "title": "China to US ocean freight rates flat ahead of pre-Lunar New Year demand",
+   "url": "https://www.kansascity.com/news/business/article318510963.html",
+   "publisher": "The Kansas City Star",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Christmas delivery deadlines increased competition for limited cargo space, and rates are expected to stay elevated",
+   "note": "Context only."
+  },
+  {
+   "title": "What Is The Health Insurance Marketplace?",
+   "url": "https://www.forbes.com/advisor/health-insurance/marketplace-insurance/",
+   "publisher": "Forbes",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Penny Gusner is a senior insurance writer and analyst at Forbes Advisor. For more than 20 years, she has been helping consumers",
+   "note": "Consumer guide explaining the Health Insurance Marketplace and coverage options."
+  },
+  {
+   "title": "NYC Bill Targeting Amazon’s Delivery Model Heads to Vote",
+   "url": "https://www.theepochtimes.com/us/nyc-bill-targeting-amazons-delivery-model-heads-to-vote-6135804",
+   "publisher": "The Epoch Times",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "NYC Bill Targeting Amazon’s Delivery Model Heads to Vote",
+   "note": "Local regulations targeting Amazon's delivery model could squeeze DSP operating margins and affect fleet operations in major urban markets."
+  },
+  {
+   "title": "Amazon’s delivery system is dangerous. t’s hoping $5 will make you look the other way.",
+   "url": "https://www.msn.com/en-us/news/other/amazon-s-delivery-system-is-dangerous-t-s-hoping-5-will-make-you-look-the-other-way/ar-AA2jiM2u",
+   "publisher": "MS NOW on MSN",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "The Delivery Protection Act, supported by New York City Mayor Zohran Mamdani, faces a huge lobbying campaign from Amazon.",
+   "note": "Scrutiny on delivery contractor safety could increase legal liabilities for DSPs while expanding demand for telematics-driven risk management."
+  },
+  {
+   "title": "Sidoti Events, LLC's December Year-End Virtual Investor Conference",
+   "url": "https://www.wvnews.com/newsfeed/us/sidoti-events-llcs-december-year-end-virtual-investor-conference/article_74ced98f-9110-58ba-be0f-9b31f26066ab.html",
+   "publisher": "WV News",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Sidoti Events, LLC, an affiliate of Sidoti & Company, LLC, has released the presentation schedule",
+   "note": "Sidoti Events announced the presentation schedule and weblinks for its virtual investor conference."
+  },
+  {
+   "title": "Lemonade Homeowners Insurance Review",
+   "url": "https://www.usnews.com/insurance/homeowners-insurance/lemonade",
+   "publisher": "U.S. News & World Report",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Lemonade takes a technology-first approach to homeowners insurance",
+   "note": "A consumer publication reviewed Lemonade's homeowners insurance product and flat-fee technology business model."
+  },
+  {
+   "title": "What Is Hazard Insurance for Homeowners?",
+   "url": "https://www.usnews.com/insurance/homeowners-insurance/what-is-hazard-insurance-for-homeowners",
+   "publisher": "U.S. News & World Report",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Hazard insurance isn’t a separate policy you have to",
+   "note": "An educational guide explains the basics of hazard insurance within homeowners policies."
+  }
+ ],
+ "digest": "- NYC Council will vote December 17 on the Delivery Protection Act, potentially overhauling Amazon's last-mile network, shifting contractor liability, and"
+}
