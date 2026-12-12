@@ -1,0 +1,1263 @@
+{
+ "run_id": "2026-12-12T16-06-35Z",
+ "run_url": "https://github.com/shubhamkumar14/nirvana-intel-monitor/actions/runs/48995460467",
+ "trigger": "schedule",
+ "repo": "shubhamkumar14/nirvana-intel-monitor",
+ "date": "2026-12-12",
+ "started": "2026-12-12T16:06:35Z",
+ "duration_s": 515.1,
+ "baseline": false,
+ "previous_run": "2026-12-12T06-45-54Z",
+ "previous_started": "2026-12-12T06:45:54Z",
+ "classifier": "llm",
+ "model": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+ "counts": {
+  "raw": 395,
+  "unique": 361,
+  "known_skipped": 326,
+  "attached_existing": 2,
+  "prefiltered_out": 1,
+  "too_old": 0,
+  "deferred": 0,
+  "classified": 30,
+  "irrelevant": 22,
+  "quarantined": 0,
+  "new_events": 6,
+  "updated_events": 1,
+  "late_discoveries": 0,
+  "classifier_errors": 0,
+  "new_source_baseline": 0
+ },
+ "evals": {
+  "source_success_rate": 0.958,
+  "verification_pass_rate": 1.0,
+  "date_coverage": 1.0,
+  "median_age_days_new": 0.5,
+  "dedup_ratio": 0.917,
+  "relevance_rate": 0.2
+ },
+ "health": [
+  {
+   "source_id": "insurancejournal",
+   "name": "Insurance Journal",
+   "kind": "rss",
+   "status": "ok",
+   "items": 30,
+   "error": null,
+   "ms": 418
+  },
+  {
+   "source_id": "carriermanagement",
+   "name": "Carrier Management",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 449
+  },
+  {
+   "source_id": "supplychaindive",
+   "name": "Supply Chain Dive",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 90
+  },
+  {
+   "source_id": "freightwaves",
+   "name": "FreightWaves",
+   "kind": "rss",
+   "status": "ok",
+   "items": 56,
+   "error": null,
+   "ms": 141
+  },
+  {
+   "source_id": "prn_insurance",
+   "name": "PR Newswire - Insurance",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 106
+  },
+  {
+   "source_id": "techcrunch",
+   "name": "TechCrunch",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 65
+  },
+  {
+   "source_id": "reinsurancenews",
+   "name": "Reinsurance News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 81
+  },
+  {
+   "source_id": "repairerdriven",
+   "name": "Repairer Driven News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 135
+  },
+  {
+   "source_id": "artemis",
+   "name": "Artemis",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 112
+  },
+  {
+   "source_id": "bing:\"LEEO\" insurance OR \"Fairmatic\"",
+   "name": "Bing News: \"LEEO\" insurance OR \"Fairmatic\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 5,
+   "error": null,
+   "ms": 219
+  },
+  {
+   "source_id": "bing:Progressive \"commercial auto\"",
+   "name": "Bing News: Progressive \"commercial auto\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 7,
+   "error": null,
+   "ms": 222
+  },
+  {
+   "source_id": "bing:\"One80\" last mile delivery insurance",
+   "name": "Bing News: \"One80\" last mile delivery insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 6,
+   "error": null,
+   "ms": 298
+  },
+  {
+   "source_id": "bing:\"Specialty Program Group\" transportation",
+   "name": "Bing News: \"Specialty Program Group\" transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 159
+  },
+  {
+   "source_id": "bing:\"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "name": "Bing News: \"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 193
+  },
+  {
+   "source_id": "bing:\"HDVI\" insurance",
+   "name": "Bing News: \"HDVI\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 171
+  },
+  {
+   "source_id": "bing:\"Cover Whale\"",
+   "name": "Bing News: \"Cover Whale\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 150
+  },
+  {
+   "source_id": "bing:\"InShare\" insurance delivery",
+   "name": "Bing News: \"InShare\" insurance delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 186
+  },
+  {
+   "source_id": "bing:\"TrueNorth\" final mile insurance",
+   "name": "Bing News: \"TrueNorth\" final mile insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 183
+  },
+  {
+   "source_id": "bing:\"Asero\" insurance transportation",
+   "name": "Bing News: \"Asero\" insurance transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 165
+  },
+  {
+   "source_id": "bing:Amazon \"delivery service partner\" insurance",
+   "name": "Bing News: Amazon \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 173
+  },
+  {
+   "source_id": "bing:\"last-mile delivery\" insurance",
+   "name": "Bing News: \"last-mile delivery\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 199
+  },
+  {
+   "source_id": "bing:\"delivery fleet\" insurance launch",
+   "name": "Bing News: \"delivery fleet\" insurance launch",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 165
+  },
+  {
+   "source_id": "bing:\"delivery service partner\" insurance",
+   "name": "Bing News: \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 9,
+   "error": null,
+   "ms": 194
+  },
+  {
+   "source_id": "bing:gig delivery drivers \"commercial auto\" insurance",
+   "name": "Bing News: gig delivery drivers \"commercial auto\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 171
+  },
+  {
+   "source_id": "bing:insurtech \"commercial auto\" funding",
+   "name": "Bing News: insurtech \"commercial auto\" funding",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 224
+  },
+  {
+   "source_id": "bing:telematics insurance fleet MGA",
+   "name": "Bing News: telematics insurance fleet MGA",
+   "kind": "search",
+   "status": "ok",
+   "items": 8,
+   "error": null,
+   "ms": 214
+  },
+  {
+   "source_id": "bing:\"commercial auto\" insurance rates",
+   "name": "Bing News: \"commercial auto\" insurance rates",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 191
+  },
+  {
+   "source_id": "bing:\"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "name": "Bing News: \"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 186
+  },
+  {
+   "source_id": "bing:\"tort reform\" trucking OR delivery",
+   "name": "Bing News: \"tort reform\" trucking OR delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 144
+  },
+  {
+   "source_id": "bing:Amazon DSP delivery contractors",
+   "name": "Bing News: Amazon DSP delivery contractors",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 192
+  },
+  {
+   "source_id": "bing:parcel delivery volumes",
+   "name": "Bing News: parcel delivery volumes",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 181
+  },
+  {
+   "source_id": "bing:\"commercial auto\" market outlook report",
+   "name": "Bing News: \"commercial auto\" market outlook report",
+   "kind": "search",
+   "status": "ok",
+   "items": 8,
+   "error": null,
+   "ms": 342
+  },
+  {
+   "source_id": "bing:last-mile delivery market report",
+   "name": "Bing News: last-mile delivery market report",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 180
+  },
+  {
+   "source_id": "bing:tariffs freight trucking costs",
+   "name": "Bing News: tariffs freight trucking costs",
+   "kind": "search",
+   "status": "ok",
+   "items": 9,
+   "error": null,
+   "ms": 189
+  },
+  {
+   "source_id": "bing:FMCSA insurance minimum",
+   "name": "Bing News: FMCSA insurance minimum",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 177
+  },
+  {
+   "source_id": "bing:delivery driver independent contractor law",
+   "name": "Bing News: delivery driver independent contractor law",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 348
+  },
+  {
+   "source_id": "fedreg:motor carrier insurance",
+   "name": "Federal Register: motor carrier insurance",
+   "kind": "api",
+   "status": "ok",
+   "items": 8,
+   "error": null,
+   "ms": 264
+  },
+  {
+   "source_id": "fedreg:financial responsibility motor carriers",
+   "name": "Federal Register: financial responsibility motor carriers",
+   "kind": "api",
+   "status": "ok",
+   "items": 6,
+   "error": null,
+   "ms": 270
+  },
+  {
+   "source_id": "fedreg:FMCSA delivery",
+   "name": "Federal Register: FMCSA delivery",
+   "kind": "api",
+   "status": "ok",
+   "items": 16,
+   "error": null,
+   "ms": 250
+  },
+  {
+   "source_id": "sec:\"last-mile delivery\" \"commercial auto\"",
+   "name": "SEC EDGAR: \"last-mile delivery\" \"commercial auto\"",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "sec:\"delivery service partners\" insurance",
+   "name": "SEC EDGAR: \"delivery service partners\" insurance",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "page:one80_lastmile",
+   "name": "Page watch: One80 Last Mile Delivery program",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 1981
+  },
+  {
+   "source_id": "page:progressive_proview",
+   "name": "Page watch: Progressive Snapshot ProView",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 584
+  },
+  {
+   "source_id": "page:bbrown_lastmile",
+   "name": "Page watch: Brown & Brown last/final-mile page",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 204
+  },
+  {
+   "source_id": "page:truenorth_finalmile",
+   "name": "Page watch: TrueNorth Final Mile",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 697
+  },
+  {
+   "source_id": "page:asero_transport",
+   "name": "Page watch: Asero Transportation programs",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 169
+  },
+  {
+   "source_id": "page:marsh_dsp",
+   "name": "Page watch: Marsh Amazon DSP insurance",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 281
+  },
+  {
+   "source_id": "page:inshare_geotab",
+   "name": "Page watch: InShare on Geotab Marketplace",
+   "kind": "page",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 949
+  }
+ ],
+ "llm_usage": {
+  "input_tokens": 5873,
+  "output_tokens": 4337,
+  "calls": 3,
+  "errors": 0,
+  "provider": "gemini",
+  "by_model": {
+   "gemini-flash-lite-latest": 3
+  },
+  "model_fallbacks": [
+   "gemini-flash-latest -> gemini-flash-lite-latest",
+   "gemini-flash-latest -> gemini-flash-lite-latest",
+   "gemini-flash-latest -> gemini-flash-lite-latest"
+  ]
+ },
+ "llm_errors": [],
+ "new": [
+  {
+   "id": "ev_c58ddd6e469a",
+   "title": "New York City takes aim at how Amazon delivers your packages",
+   "url": "https://www.msn.com/en-us/news/other/new-york-city-takes-aim-at-how-amazon-delivers-your-packages/ar-AA2jiWWv",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 4,
+   "last_mile_fit": 0.9,
+   "summary": "New York City's proposed Delivery Protection Act would require Amazon to directly employ its NYC delivery drivers.",
+   "evidence_quote": "The Delivery Protection Act would require Amazon to directly employ its New York City delivery drivers",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Potential shift from third-party DSP models to direct employment in NYC could impact policy structures; monitor for risk transfer changes.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-10T14:47:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-12T16:06:35Z",
+   "first_run": "2026-12-12T16-06-35Z",
+   "last_seen": "2026-12-12T16:06:35Z",
+   "last_updated_run": "2026-12-12T16-06-35Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "competitor_move",
+   "fingerprints": [
+    "c58ddd6e469a"
+   ],
+   "sources": [
+    {
+     "url": "https://www.msn.com/en-us/news/other/new-york-city-takes-aim-at-how-amazon-delivers-your-packages/ar-AA2jiWWv",
+     "publisher": "CBS News on MSN",
+     "publisher_key": "cbs news on msn",
+     "published": "2026-12-10T14:47:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"One80\" last mile delivery insurance"
+    }
+   ],
+   "best_tier": 3,
+   "score": 70.7,
+   "age_days": 2.1,
+   "score_parts": {
+    "materiality": 4,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.82,
+    "last_mile_fit": 0.9
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_150da508e5df",
+   "title": "Uber accused of inflating driver insurance costs in class-action lawsuit",
+   "url": "https://www.latimes.com/business/story/2026-12-12/uber-accused-of-inflating-driver-insurance-costs-in-class-action-lawsuit",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 4,
+   "last_mile_fit": 0.3,
+   "summary": "Uber faces a class-action lawsuit accusing the company of charging drivers inflated fees for in-house auto insurance.",
+   "evidence_quote": "Uber accused of inflating driver insurance costs in class-action lawsuit",
+   "companies": [
+    "Uber"
+   ],
+   "implication": "Context only. Highlights driver dissatisfaction and regulatory scrutiny around captive or platform-provided insurance structures, reinforcing the value of transparent MGA offerings.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-12T03:00:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-12T16:06:35Z",
+   "first_run": "2026-12-12T16-06-35Z",
+   "last_seen": "2026-12-12T16:06:35Z",
+   "last_updated_run": "2026-12-12T16-06-35Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "150da508e5df"
+   ],
+   "sources": [
+    {
+     "url": "https://www.latimes.com/business/story/2026-12-12/uber-accused-of-inflating-driver-insurance-costs-in-class-action-lawsuit",
+     "publisher": "Los Angeles Times",
+     "publisher_key": "los angeles times",
+     "published": "2026-12-12T03:00:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"commercial auto\" insurance rates"
+    },
+    {
+     "url": "https://www.msn.com/en-us/money/general/uber-accused-of-inflating-driver-insurance-costs-in-class-action-lawsuit/ar-AA2jpkwx",
+     "publisher": "Los Angeles Times on MSN",
+     "publisher_key": "los angeles times on msn",
+     "published": "2026-12-12T03:00:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"nuclear verdicts\" OR \"social inflation\" auto liability"
+    }
+   ],
+   "best_tier": 3,
+   "score": 67.7,
+   "age_days": 0.5,
+   "score_parts": {
+    "materiality": 4,
+    "priority": 0.4,
+    "tier": 3,
+    "recency": 0.95,
+    "last_mile_fit": 0.3
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "general news, 2 independent publishers"
+  },
+  {
+   "id": "ev_86763e6d7351",
+   "title": "Qualification of Drivers; Exemption Applications; Epilepsy and Seizure Disorders",
+   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25334/qualification-of-drivers-exemption-applications-epilepsy-and-seizure-disorders",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.4,
+   "summary": "FMCSA renewed medical exemptions allowing certain commercial drivers with a history of seizures to operate interstate vehicles.",
+   "evidence_quote": "FMCSA announces its decision to renew exemptions for 14 individuals",
+   "companies": [],
+   "implication": "Context only. Driver medical qualifications are monitored federally, but this specific exemption scale does not materially alter commercial auto risk profiles.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-14T00:00:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-12T16:06:35Z",
+   "first_run": "2026-12-12T16-06-35Z",
+   "last_seen": "2026-12-12T16:06:35Z",
+   "last_updated_run": "2026-12-12T16-06-35Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "86763e6d7351"
+   ],
+   "sources": [
+    {
+     "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25334/qualification-of-drivers-exemption-applications-epilepsy-and-seizure-disorders",
+     "publisher": "Federal Register",
+     "publisher_key": "federal register",
+     "published": "2026-12-14T00:00:00Z",
+     "tier": 1,
+     "source_id": "federal_register",
+     "query": "FMCSA delivery"
+    }
+   ],
+   "best_tier": 1,
+   "score": 60.0,
+   "age_days": 0.0,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 1,
+    "recency": 1.0,
+    "last_mile_fit": 0.4
+   },
+   "verification": "Confirmed (primary source)",
+   "confidence": "High",
+   "confidence_reason": "primary source, single source"
+  },
+  {
+   "id": "ev_b17a34093ad4",
+   "title": "Tesla’s under $30,000 Cybercab appears in buyers’ apps ahead of its first robotaxi deliveries",
+   "url": "https://www.msn.com/en-us/autos/general/tesla-s-under-30-000-cybercab-appears-in-buyers-apps-ahead-of-its-first-robotaxi-deliveries/ar-AA2jpr3k",
+   "lane": "competitor_move",
+   "event_type": "product_launch",
+   "direction": "tailwind",
+   "materiality": 3,
+   "last_mile_fit": 0.3,
+   "summary": "Tesla's Cybercab appeared in mobile apps as autonomous robotaxi deliveries approach.",
+   "evidence_quote": "Tesla’s under $30,000 Cybercab appears in buyers’ apps",
+   "companies": [
+    "Tesla"
+   ],
+   "implication": "Context only. Long-term indicator of autonomous vehicle fleet development, but lacks immediate relevance for traditional cargo vans and box truck fleets.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-12T07:20:36Z",
+   "date_known": true,
+   "first_seen": "2026-12-12T16:06:35Z",
+   "first_run": "2026-12-12T16-06-35Z",
+   "last_seen": "2026-12-12T16:06:35Z",
+   "last_updated_run": "2026-12-12T16-06-35Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "b17a34093ad4"
+   ],
+   "sources": [
+    {
+     "url": "https://www.msn.com/en-us/autos/general/tesla-s-under-30-000-cybercab-appears-in-buyers-apps-ahead-of-its-first-robotaxi-deliveries/ar-AA2jpr3k",
+     "publisher": "Interesting Engineering on MSN",
+     "publisher_key": "interesting engineering on msn",
+     "published": "2026-12-12T07:20:36Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    }
+   ],
+   "best_tier": 3,
+   "score": 57.0,
+   "age_days": 0.4,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.4,
+    "tier": 3,
+    "recency": 0.96,
+    "last_mile_fit": 0.3
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_45aed92b7060",
+   "title": "Ofcom weighs tighter rules for UK parcel couriers",
+   "url": "https://tradersunion.com/news/regulators/show/4679380-ofcom-uk-parcel-courier-rules/",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.5,
+   "summary": "UK regulator Ofcom is considering stricter rules for parcel couriers amid rising delivery errors and consumer complaints.",
+   "evidence_quote": "Ofcom weighs tighter rules for UK parcel couriers",
+   "companies": [],
+   "implication": "Context only. International regulatory oversight on parcel carriers has no direct read-through to US commercial auto insurance underwriting.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-12T04:11:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-12T16:06:35Z",
+   "first_run": "2026-12-12T16-06-35Z",
+   "last_seen": "2026-12-12T16:06:35Z",
+   "last_updated_run": "2026-12-12T16-06-35Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "45aed92b7060"
+   ],
+   "sources": [
+    {
+     "url": "https://tradersunion.com/news/regulators/show/4679380-ofcom-uk-parcel-courier-rules/",
+     "publisher": "tradersunion",
+     "publisher_key": "tradersunion",
+     "published": "2026-12-12T04:11:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "parcel delivery volumes"
+    }
+   ],
+   "best_tier": 3,
+   "score": 52.8,
+   "age_days": 0.5,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.95,
+    "last_mile_fit": 0.5
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_db5906fe8ee5",
+   "title": "ebike Market to Grow from USD 46.39 billion in 2026 to USD 74.98 billion by 2035, at a CAGR of 5.5% — MarketsandMarkets™",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ebike-market-grow-usd-46-133000384.html",
+   "lane": "research",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.2,
+   "summary": "MarketsandMarkets projects global ebike market growth from 2026 to 2035.",
+   "evidence_quote": "ebike Market to Grow from USD 46.39 billion in 2026 to USD 74.98 billion by 2035",
+   "companies": [],
+   "implication": "Context only.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-11T05:30:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-12T16:06:35Z",
+   "first_run": "2026-12-12T16-06-35Z",
+   "last_seen": "2026-12-12T16:06:35Z",
+   "last_updated_run": "2026-12-12T16-06-35Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "research",
+   "fingerprints": [
+    "db5906fe8ee5"
+   ],
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ebike-market-grow-usd-46-133000384.html",
+     "publisher": "Yahoo Finance",
+     "publisher_key": "yahoo finance",
+     "published": "2026-12-11T05:30:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "last-mile delivery market report"
+    }
+   ],
+   "best_tier": 3,
+   "score": 48.5,
+   "age_days": 1.4,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.87,
+    "last_mile_fit": 0.2
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  }
+ ],
+ "updated": [
+  {
+   "id": "ev_5a70154d9a74",
+   "title": "Marsh launches $100 million excess casualty facility for construction",
+   "url": "https://www.businessinsurance.com/marsh-launches-100-million-excess-casualty-facility-for-construction/",
+   "lane": "competitor_move",
+   "event_type": "product_launch",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.1,
+   "summary": "Marsh launched a $100 million Bermuda-based excess casualty facility catering to U.S. construction projects.",
+   "evidence_quote": "Marsh on Thursday launched a $100 million Bermuda-based excess casualty facility, offering coverage for U.S. construction projects.",
+   "companies": [
+    "Marsh"
+   ],
+   "implication": "Context only. Marsh is developing broker-led excess casualty facilities, but focused on construction rather than commercial auto risks.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-10T07:56:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-11T06:48:58Z",
+   "first_run": "2026-12-11T06-48-58Z",
+   "last_seen": "2026-12-12T16:06:35Z",
+   "last_updated_run": "2026-12-12T16-06-35Z",
+   "update_note": "New corroborating source: Coverager",
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "5a70154d9a74",
+    "4a3670d2fc53"
+   ],
+   "sources": [
+    {
+     "url": "https://www.businessinsurance.com/marsh-launches-100-million-excess-casualty-facility-for-construction/",
+     "publisher": "Business Insurance",
+     "publisher_key": "business insurance",
+     "published": "2026-12-10T07:56:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"nuclear verdicts\" OR \"social inflation\" auto liability"
+    },
+    {
+     "url": "https://coverager.com/marsh-launches-100-million-excess-casualty-facility-for-us-construction-projects/",
+     "publisher": "Coverager",
+     "publisher_key": "coverager",
+     "published": "2026-12-12T07:33:00Z",
+     "tier": 2,
+     "source_id": "bing_news",
+     "query": "\"nuclear verdicts\" OR \"social inflation\" auto liability"
+    }
+   ],
+   "best_tier": 2,
+   "score": 51.1,
+   "age_days": 2.3,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.4,
+    "tier": 2,
+    "recency": 0.79,
+    "last_mile_fit": 0.1
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "trade press, 2 independent publishers"
+  }
+ ],
+ "late_discoveries": [],
+ "quarantine": [],
+ "decisions": [
+  {
+   "title": "Qualification of Drivers; Exemption Applications; Epilepsy and Seizure Disorders",
+   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25334/qualification-of-drivers-exemption-applications-epilepsy-and-seizure-disorders",
+   "publisher": "Federal Register",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "FMCSA announces its decision to renew exemptions for 14 individuals",
+   "note": "Context only. Driver medical qualifications are monitored federally, but this specific exemption scale does not materially alter commercial auto risk profiles."
+  },
+  {
+   "title": "Qualification of Drivers; Exemption Applications; Epilepsy and Seizure Disorders",
+   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25332/qualification-of-drivers-exemption-applications-epilepsy-and-seizure-disorders",
+   "publisher": "Federal Register",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "merged into existing event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "FMCSA announces its decision to renew exemptions for 16 individuals",
+   "note": "ev_86763e6d7351"
+  },
+  {
+   "title": "Tesla’s under $30,000 Cybercab appears in buyers’ apps ahead of its first robotaxi deliveries",
+   "url": "https://www.msn.com/en-us/autos/general/tesla-s-under-30-000-cybercab-appears-in-buyers-apps-ahead-of-its-first-robotaxi-deliveries/ar-AA2jpr3k",
+   "publisher": "Interesting Engineering on MSN",
+   "lane": "competitor_move",
+   "event_type": "product_launch",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Tesla’s under $30,000 Cybercab appears in buyers’ apps",
+   "note": "Context only. Long-term indicator of autonomous vehicle fleet development, but lacks immediate relevance for traditional cargo vans and box truck fleets."
+  },
+  {
+   "title": "India's Real Estate Market In 2027: Five Trends Homebuyers Should Watch",
+   "url": "https://www.ndtv.com/business-news/indias-real-estate-market-in-2027-five-trends-homebuyers-should-watch-12455139",
+   "publisher": "NDTV",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "India's Real Estate Market In 2027",
+   "note": "Article discussing India's residential real estate market trends for 2027."
+  },
+  {
+   "title": "Is That 25-Year-Old Refrigerator Actually Costing You More Than a New One Would?",
+   "url": "https://www.aol.com/articles/25-old-refrigerator-actually-costing-143204000.html",
+   "publisher": "AOL",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Is That 25-Year-Old Refrigerator Actually Costing You",
+   "note": "Consumer guidance piece evaluating energy efficiency and longevity of old refrigerators."
+  },
+  {
+   "title": "You Can Now Apply for a U.S. Passport Entirely Online, but Only If You Fit One of Two Profiles",
+   "url": "https://www.latintimes.com/online-us-passport-application-pilot-eligibility-602646",
+   "publisher": "Latin Times",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "You Can Now Apply for a U.S. Passport Entirely Online",
+   "note": "Report on the expansion of the US State Department's online passport application pilot."
+  },
+  {
+   "title": "A dancer met her future husband. Then she had to fight for her life.",
+   "url": "https://www.yahoo.com/lifestyle/family-relationships/articles/dancer-met-her-future-husband-130755842.html",
+   "publisher": "Yahoo",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "A dancer met her future husband. Then she had to fight for her life.",
+   "note": "Human interest story about a dancer overcoming personal health challenges."
+  },
+  {
+   "title": "Expanded Publix store welcomes Marietta shoppers to new facility",
+   "url": "https://www.wsbtv.com/news/local/cobb-county/expanded-publix-store-welcomes-marietta-shoppers-new-facility/TVG7YUPBYNHB5FQ24NLIQOFSAY/",
+   "publisher": "WSB-TV Channel 2",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Expanded Publix store welcomes Marietta shoppers",
+   "note": "Local news coverage of a new Publix supermarket opening in Marietta."
+  },
+  {
+   "title": "DHT Holdings: Riding The Top Of A Cycle That Is Already Softening - Sell",
+   "url": "https://seekingalpha.com/article/4977360-dht-holdings-riding-the-top-of-a-cycle-that-is-already-softening-sell",
+   "publisher": "Seeking Alpha",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "DHT Holdings: Riding The Top Of A Cycle",
+   "note": "Financial analysis covering softening freight rates and market conditions for DHT Holdings oil tankers."
+  },
+  {
+   "title": "Ofcom weighs tighter rules for UK parcel couriers",
+   "url": "https://tradersunion.com/news/regulators/show/4679380-ofcom-uk-parcel-courier-rules/",
+   "publisher": "tradersunion",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Ofcom weighs tighter rules for UK parcel couriers",
+   "note": "Context only. International regulatory oversight on parcel carriers has no direct read-through to US commercial auto insurance underwriting."
+  },
+  {
+   "title": "NYC is on pace for its fewest murders since 1944. Liang Jiecai’s killing has muted the celebration",
+   "url": "https://apnews.com/article/crime-new-york-subway-liang-jiecai-murders-a2e7f9ee0fa05956aeba2292061e1601",
+   "publisher": "Associated Press News",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "NYC is on pace for its fewest murders since 1944",
+   "note": "Crime reporting on New York City's annual murder rate trends."
+  },
+  {
+   "title": "Uber accused of inflating driver insurance costs in class-action lawsuit",
+   "url": "https://www.latimes.com/business/story/2026-12-12/uber-accused-of-inflating-driver-insurance-costs-in-class-action-lawsuit",
+   "publisher": "Los Angeles Times",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "materiality": 4,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Uber accused of inflating driver insurance costs in class-action lawsuit",
+   "note": "Context only. Highlights driver dissatisfaction and regulatory scrutiny around captive or platform-provided insurance structures, reinforcing the value of transparent MGA offerings."
+  },
+  {
+   "title": "Uber accused of inflating driver insurance costs in class-action lawsuit",
+   "url": "https://www.msn.com/en-us/money/general/uber-accused-of-inflating-driver-insurance-costs-in-class-action-lawsuit/ar-AA2jpkwx",
+   "publisher": "Los Angeles Times on MSN",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "materiality": 4,
+   "outcome": "merged into existing event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Uber accused of inflating driver insurance costs in class-action lawsuit",
+   "note": "ev_150da508e5df"
+  },
+  {
+   "title": "Nearly 79 years of India-Canada ties can a new trade deal bring the two nations closer?",
+   "url": "https://www.indiaweekly.biz/nearly-79-years-of-india-canada-ties-can-a-new-trade-deal-bring-the-two-nations-closer/",
+   "publisher": "indiaweekly",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Nearly 79 years of India-Canada ties",
+   "note": "Geopolitical news report on trade discussions and diplomatic ties between India and Canada."
+  },
+  {
+   "title": "Nearly 79 years of India-Canada ties can a new trade deal bring the two nations closer?",
+   "url": "https://www.indiaweekly.biz/india-canada-trade-deal-cepa-relations/",
+   "publisher": "indiaweekly",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Nearly 79 years of India-Canada ties",
+   "note": "News coverage concerning bilateral trade negotiations between India and Canada."
+  },
+  {
+   "title": "Office Moves in Washington DC: How to Relocate Without Losing Productivity",
+   "url": "https://www.intelligentliving.co/office-moves-washington-dc-relocate/",
+   "publisher": "Intelligent Living",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Office Moves in Washington DC",
+   "note": "Logistics and planning tips for commercial office relocations in Washington, DC."
+  },
+  {
+   "title": "Flu illnesses surpass 8 million for this season: CDC",
+   "url": "https://abcnews.com/video/138869774/",
+   "publisher": "ABC News",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Flu illnesses surpass 8 million for this season: CDC",
+   "note": "CDC public health tracking data detailing total US flu illnesses and hospitalizations."
+  },
+  {
+   "title": "Moving Into a Washington DC Apartment: Building Rules, Elevators and Parking Permits Explained",
+   "url": "https://www.intelligentliving.co/moving-into-washington-dc-apartment-rules/",
+   "publisher": "Intelligent Living",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Moving Into a Washington DC Apartment",
+   "note": "Guidance on apartment move-in rules, elevator reservations, and parking permits in Washington, DC."
+  },
+  {
+   "title": "High-scoring Oklahoma State takes on rival Oklahoma in Bedlam",
+   "url": "https://www.cbssports.com/college-basketball/news/high-scoring-oklahoma-state-takes-on-rival-oklahoma-in-bedlam/",
+   "publisher": "CBS Sports",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "High-scoring Oklahoma State takes on rival Oklahoma",
+   "note": "Sports preview covering an upcoming college basketball matchup between Oklahoma State and Oklahoma."
+  },
+  {
+   "title": "Bay Area road boss allegedly steered $2.4M in taxpayer cash to fund wife’s posh lifestyle",
+   "url": "https://nypost.com/2026/12/11/us-news/ex-bay-area-transit-official-charged-in-2-4m-fraud-scheme/",
+   "publisher": "New York Post",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Bay Area road boss allegedly steered $2.4M",
+   "note": "Corruption allegations involving a California transportation management official."
+  },
+  {
+   "title": "Companies Are Racing to Deploy AI Agents. A Former Waymo Executive Says They’re Skipping a Crucial Step",
+   "url": "https://www.inc.com/ray-fernandez/anthropic-dario-amodei-waymo-executive-companies-deploying-ai-agents/91449927",
+   "publisher": "Inc.com",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Companies Are Racing to Deploy AI Agents. A Former Waymo Executive Says They’re Skipping a Crucial Step",
+   "note": "Inc article discusses AI deployment strategies and testing cycles following Anthropic's announcement."
+  },
+  {
+   "title": "Shoe Brands Say Speed-to-market Is as Important a Concern as Tariffs",
+   "url": "https://www.msn.com/en-us/news/other/shoe-brands-say-speed-to-market-is-as-important-a-concern-as-tariffs/ar-AA2jn9hY",
+   "publisher": "Footwear News on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Shoe Brands Say Speed-to-market Is as Important a Concern as Tariffs",
+   "note": "Footwear industry commentary on speed-to-market and tariffs."
+  },
+  {
+   "title": "Roundup: Oil field wastewater / Texas data centers / The delivery race",
+   "url": "https://www.businessreport.com/roundup-oil-field-wastewater-texas-data-centers-the-delivery-race/",
+   "publisher": "Baton Rouge Business Report",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Roundup: Oil field wastewater / Texas data centers / The delivery race",
+   "note": "Business report roundup mentions grants for treating oil field wastewater and data centers."
+  },
+  {
+   "title": "ebike Market to Grow from USD 46.39 billion in 2026 to USD 74.98 billion by 2035, at a CAGR of 5.5% — MarketsandMarkets™",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ebike-market-grow-usd-46-133000384.html",
+   "publisher": "Yahoo Finance",
+   "lane": "research",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "ebike Market to Grow from USD 46.39 billion in 2026 to USD 74.98 billion by 2035",
+   "note": "Context only."
+  },
+  {
+   "title": "New York City takes aim at how Amazon delivers your packages",
+   "url": "https://www.msn.com/en-us/news/other/new-york-city-takes-aim-at-how-amazon-delivers-your-packages/ar-AA2jiWWv",
+   "publisher": "CBS News on MSN",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 4,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "The Delivery Protection Act would require Amazon to directly employ its New York City delivery drivers",
+   "note": "Potential shift from third-party DSP models to direct employment in NYC could impact policy structures; monitor for risk transfer changes."
+  },
+  {
+   "title": "Pa. Jury Delivers Latest J&J Talc Win as Maryland Judge Tosses $1.5B Punitive Damages Verdict",
+   "url": "https://www.law.com/thelegalintelligencer/2026/12/10/pa-jury-delivers-latest-jj-talc-win-as-maryland-judge-tosses-15b-punitive-damages-verdict/",
+   "publisher": "Law.com",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Pa. Jury Delivers Latest J&J Talc Win as Maryland Judge Tosses $1.5B Punitive Damages Verdict",
+   "note": "Legal report on J&J talc verdicts in Maryland and Pennsylvania."
+  },
+  {
+   "title": "Average Cost Of Car Insurance 2026",
+   "url": "https://www.forbes.com/advisor/car-insurance/average-cost-of-car-insurance/",
+   "publisher": "Forbes",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Average Cost Of Car Insurance 2026",
+   "note": "Forbes consumer guide on average personal car insurance costs for 2026."
+  },
+  {
+   "title": "Voices: The two words that show how companies fail disabled people like me",
+   "url": "https://www.msn.com/en-us/news/other/voices-the-two-words-that-show-how-companies-fail-disabled-people-like-me/ar-AA2jgdAD",
+   "publisher": "The Independent on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "The woeful conditions most parcel delivery drivers are operating under",
+   "note": "Opinion piece highlighting difficult operating conditions for parcel delivery drivers."
+  },
+  {
+   "title": "Best extended car warranty for high-mileage cars",
+   "url": "https://www.usatoday.com/story/cars/maintenance/repairs/best-extended-car-warranties-for-high-mileage-cars/93145685007/",
+   "publisher": "USA TODAY",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Best extended car warranty for high-mileage cars",
+   "note": "USA TODAY consumer guide for extended car warranties on high-mileage personal vehicles."
+  },
+  {
+   "title": "华安中证全指软件开发ETF（561010）12月7日申赎清单调整：浪潮软件增持居前，其余成份股数量未现明显减持",
+   "url": "https://finance.sina.com.cn/money/fund/aiassistant/etfssqd/2026-12-07/doc-inkchcza3534300.shtml",
+   "publisher": "新浪财经",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "华安中证全指软件开发ETF（561010）12月7日申赎清单调整",
+   "note": "Chinese financial report detailing software development ETF creation/redemption list adjustments."
+  }
+ ],
+ "digest": "- NYC proposed the Delivery Protection Act requiring Amazon to directly employ its delivery drivers, potentially shifting third-party DSP models to direct employment and impacting risk transfer structures [1].\n- Uber faces a class-action lawsuit for allegedly inflating driver insurance costs, highlighting driver dissatisfaction and regulatory scrutiny around platform-provided insurance that reinforces the value of transparent MGA offerings [2]."
+}
