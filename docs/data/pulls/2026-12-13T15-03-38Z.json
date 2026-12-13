@@ -1,0 +1,936 @@
+{
+ "run_id": "2026-12-13T15-03-38Z",
+ "run_url": "https://github.com/shubhamkumar14/nirvana-intel-monitor/actions/runs/49125258752",
+ "trigger": "schedule",
+ "repo": "shubhamkumar14/nirvana-intel-monitor",
+ "date": "2026-12-13",
+ "started": "2026-12-13T15:03:38Z",
+ "duration_s": 241.7,
+ "baseline": false,
+ "previous_run": "2026-12-13T05-23-03Z",
+ "previous_started": "2026-12-13T05:23:03Z",
+ "classifier": "llm",
+ "model": "gemini:gemini-flash-latest",
+ "counts": {
+  "raw": 402,
+  "unique": 368,
+  "known_skipped": 345,
+  "attached_existing": 0,
+  "prefiltered_out": 2,
+  "too_old": 0,
+  "deferred": 0,
+  "classified": 19,
+  "irrelevant": 15,
+  "quarantined": 0,
+  "new_events": 4,
+  "updated_events": 0,
+  "late_discoveries": 0,
+  "classifier_errors": 0,
+  "new_source_baseline": 0
+ },
+ "evals": {
+  "source_success_rate": 0.958,
+  "verification_pass_rate": 1.0,
+  "date_coverage": 1.0,
+  "median_age_days_new": 0.55,
+  "dedup_ratio": 0.948,
+  "relevance_rate": 0.211
+ },
+ "health": [
+  {
+   "source_id": "insurancejournal",
+   "name": "Insurance Journal",
+   "kind": "rss",
+   "status": "ok",
+   "items": 30,
+   "error": null,
+   "ms": 420
+  },
+  {
+   "source_id": "carriermanagement",
+   "name": "Carrier Management",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 444
+  },
+  {
+   "source_id": "supplychaindive",
+   "name": "Supply Chain Dive",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 131
+  },
+  {
+   "source_id": "freightwaves",
+   "name": "FreightWaves",
+   "kind": "rss",
+   "status": "ok",
+   "items": 56,
+   "error": null,
+   "ms": 142
+  },
+  {
+   "source_id": "prn_insurance",
+   "name": "PR Newswire - Insurance",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 164
+  },
+  {
+   "source_id": "techcrunch",
+   "name": "TechCrunch",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 78
+  },
+  {
+   "source_id": "reinsurancenews",
+   "name": "Reinsurance News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 292
+  },
+  {
+   "source_id": "repairerdriven",
+   "name": "Repairer Driven News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 143
+  },
+  {
+   "source_id": "artemis",
+   "name": "Artemis",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 164
+  },
+  {
+   "source_id": "bing:\"LEEO\" insurance OR \"Fairmatic\"",
+   "name": "Bing News: \"LEEO\" insurance OR \"Fairmatic\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 248
+  },
+  {
+   "source_id": "bing:Progressive \"commercial auto\"",
+   "name": "Bing News: Progressive \"commercial auto\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 7,
+   "error": null,
+   "ms": 198
+  },
+  {
+   "source_id": "bing:\"One80\" last mile delivery insurance",
+   "name": "Bing News: \"One80\" last mile delivery insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 7,
+   "error": null,
+   "ms": 148
+  },
+  {
+   "source_id": "bing:\"Specialty Program Group\" transportation",
+   "name": "Bing News: \"Specialty Program Group\" transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 172
+  },
+  {
+   "source_id": "bing:\"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "name": "Bing News: \"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 188
+  },
+  {
+   "source_id": "bing:\"HDVI\" insurance",
+   "name": "Bing News: \"HDVI\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 148
+  },
+  {
+   "source_id": "bing:\"Cover Whale\"",
+   "name": "Bing News: \"Cover Whale\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 193
+  },
+  {
+   "source_id": "bing:\"InShare\" insurance delivery",
+   "name": "Bing News: \"InShare\" insurance delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 297
+  },
+  {
+   "source_id": "bing:\"TrueNorth\" final mile insurance",
+   "name": "Bing News: \"TrueNorth\" final mile insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 197
+  },
+  {
+   "source_id": "bing:\"Asero\" insurance transportation",
+   "name": "Bing News: \"Asero\" insurance transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 165
+  },
+  {
+   "source_id": "bing:Amazon \"delivery service partner\" insurance",
+   "name": "Bing News: Amazon \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 349
+  },
+  {
+   "source_id": "bing:\"last-mile delivery\" insurance",
+   "name": "Bing News: \"last-mile delivery\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 200
+  },
+  {
+   "source_id": "bing:\"delivery fleet\" insurance launch",
+   "name": "Bing News: \"delivery fleet\" insurance launch",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 149
+  },
+  {
+   "source_id": "bing:\"delivery service partner\" insurance",
+   "name": "Bing News: \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 9,
+   "error": null,
+   "ms": 223
+  },
+  {
+   "source_id": "bing:gig delivery drivers \"commercial auto\" insurance",
+   "name": "Bing News: gig delivery drivers \"commercial auto\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 183
+  },
+  {
+   "source_id": "bing:insurtech \"commercial auto\" funding",
+   "name": "Bing News: insurtech \"commercial auto\" funding",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 145
+  },
+  {
+   "source_id": "bing:telematics insurance fleet MGA",
+   "name": "Bing News: telematics insurance fleet MGA",
+   "kind": "search",
+   "status": "ok",
+   "items": 7,
+   "error": null,
+   "ms": 226
+  },
+  {
+   "source_id": "bing:\"commercial auto\" insurance rates",
+   "name": "Bing News: \"commercial auto\" insurance rates",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 182
+  },
+  {
+   "source_id": "bing:\"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "name": "Bing News: \"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 250
+  },
+  {
+   "source_id": "bing:\"tort reform\" trucking OR delivery",
+   "name": "Bing News: \"tort reform\" trucking OR delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 246
+  },
+  {
+   "source_id": "bing:Amazon DSP delivery contractors",
+   "name": "Bing News: Amazon DSP delivery contractors",
+   "kind": "search",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 223
+  },
+  {
+   "source_id": "bing:parcel delivery volumes",
+   "name": "Bing News: parcel delivery volumes",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 288
+  },
+  {
+   "source_id": "bing:\"commercial auto\" market outlook report",
+   "name": "Bing News: \"commercial auto\" market outlook report",
+   "kind": "search",
+   "status": "ok",
+   "items": 7,
+   "error": null,
+   "ms": 184
+  },
+  {
+   "source_id": "bing:last-mile delivery market report",
+   "name": "Bing News: last-mile delivery market report",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 185
+  },
+  {
+   "source_id": "bing:tariffs freight trucking costs",
+   "name": "Bing News: tariffs freight trucking costs",
+   "kind": "search",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 201
+  },
+  {
+   "source_id": "bing:FMCSA insurance minimum",
+   "name": "Bing News: FMCSA insurance minimum",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 172
+  },
+  {
+   "source_id": "bing:delivery driver independent contractor law",
+   "name": "Bing News: delivery driver independent contractor law",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 195
+  },
+  {
+   "source_id": "fedreg:motor carrier insurance",
+   "name": "Federal Register: motor carrier insurance",
+   "kind": "api",
+   "status": "ok",
+   "items": 8,
+   "error": null,
+   "ms": 99
+  },
+  {
+   "source_id": "fedreg:financial responsibility motor carriers",
+   "name": "Federal Register: financial responsibility motor carriers",
+   "kind": "api",
+   "status": "ok",
+   "items": 6,
+   "error": null,
+   "ms": 116
+  },
+  {
+   "source_id": "fedreg:FMCSA delivery",
+   "name": "Federal Register: FMCSA delivery",
+   "kind": "api",
+   "status": "ok",
+   "items": 16,
+   "error": null,
+   "ms": 170
+  },
+  {
+   "source_id": "sec:\"last-mile delivery\" \"commercial auto\"",
+   "name": "SEC EDGAR: \"last-mile delivery\" \"commercial auto\"",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "sec:\"delivery service partners\" insurance",
+   "name": "SEC EDGAR: \"delivery service partners\" insurance",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "page:one80_lastmile",
+   "name": "Page watch: One80 Last Mile Delivery program",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 1238
+  },
+  {
+   "source_id": "page:progressive_proview",
+   "name": "Page watch: Progressive Snapshot ProView",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 611
+  },
+  {
+   "source_id": "page:bbrown_lastmile",
+   "name": "Page watch: Brown & Brown last/final-mile page",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 172
+  },
+  {
+   "source_id": "page:truenorth_finalmile",
+   "name": "Page watch: TrueNorth Final Mile",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 513
+  },
+  {
+   "source_id": "page:asero_transport",
+   "name": "Page watch: Asero Transportation programs",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 187
+  },
+  {
+   "source_id": "page:marsh_dsp",
+   "name": "Page watch: Marsh Amazon DSP insurance",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 530
+  },
+  {
+   "source_id": "page:inshare_geotab",
+   "name": "Page watch: InShare on Geotab Marketplace",
+   "kind": "page",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 888
+  }
+ ],
+ "llm_usage": {
+  "input_tokens": 3503,
+  "output_tokens": 2780,
+  "calls": 2,
+  "errors": 0,
+  "provider": "gemini",
+  "by_model": {
+   "gemini-flash-latest": 2
+  }
+ },
+ "llm_errors": [],
+ "new": [
+  {
+   "id": "ev_a16756774546",
+   "title": "What Makes a Last Mile Delivery Platform Truly Enterprise Grade",
+   "url": "https://baltimorepostexaminer.com/what-makes-a-last-mile-delivery-platform-truly-enterprise-grade/2026/12/13",
+   "lane": "research",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.7,
+   "summary": "Analysis describing core system capabilities required for enterprise-grade last-mile platforms, including routing, telematics tracking, and analytics coordination.",
+   "evidence_quote": "enterprise-grade last mile delivery platform brings planning, routing, execution, tracking, billing, verification, analytics",
+   "companies": [],
+   "implication": "Highlights potential fleet management software integration partners that capture operational and telematics data for Nirvana's underwriting pipeline.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-13T03:34:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-13T15:03:38Z",
+   "first_run": "2026-12-13T15-03-38Z",
+   "last_seen": "2026-12-13T15:03:38Z",
+   "last_updated_run": "2026-12-13T15-03-38Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "research",
+   "fingerprints": [
+    "a16756774546"
+   ],
+   "sources": [
+    {
+     "url": "https://baltimorepostexaminer.com/what-makes-a-last-mile-delivery-platform-truly-enterprise-grade/2026/12/13",
+     "publisher": "Baltimore Post-Examiner",
+     "publisher_key": "baltimore post-examiner",
+     "published": "2026-12-13T03:34:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "last-mile delivery market report"
+    }
+   ],
+   "best_tier": 3,
+   "score": 54.8,
+   "age_days": 0.5,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.95,
+    "last_mile_fit": 0.7
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_2e4fa4d31566",
+   "title": "Holiday Delivery Costs Rise Due to Fuel Surcharges and Steeper Free Shipping Thresholds",
+   "url": "https://www.usnews.com/news/best-states/new-york/articles/2026-12-13/holiday-delivery-costs-rise-due-to-fuel-surcharges-and-steeper-free-shipping-thresholds",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "tailwind",
+   "materiality": 2,
+   "last_mile_fit": 0.5,
+   "summary": "Holiday shipping expenses for US delivery climbed due to carrier fuel surcharges, postage increases, and stricter free-shipping criteria.",
+   "evidence_quote": "Holiday Delivery Costs Rise Due to Fuel Surcharges and Steeper Free Shipping Thresholds",
+   "companies": [],
+   "implication": "Margin pressures on parcel delivery operators amplify courier fleet interest in telematics-based insurance that reduces overhead costs.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-13T01:48:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-13T15:03:38Z",
+   "first_run": "2026-12-13T15-03-38Z",
+   "last_seen": "2026-12-13T15:03:38Z",
+   "last_updated_run": "2026-12-13T15-03-38Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "2e4fa4d31566"
+   ],
+   "sources": [
+    {
+     "url": "https://www.usnews.com/news/best-states/new-york/articles/2026-12-13/holiday-delivery-costs-rise-due-to-fuel-surcharges-and-steeper-free-shipping-thresholds",
+     "publisher": "U.S. News & World Report",
+     "publisher_key": "u.s. news & world report",
+     "published": "2026-12-13T01:48:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    }
+   ],
+   "best_tier": 3,
+   "score": 52.7,
+   "age_days": 0.6,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.95,
+    "last_mile_fit": 0.5
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_09d837666e1b",
+   "title": "More freight to haul, less room to store — turns out the warehouse squeeze isn't just about imports",
+   "url": "https://www.msn.com/en-us/news/other/more-freight-to-haul-less-room-to-store-turns-out-the-warehouse-squeeze-isnt-just-about-imports/ar-AA2js6t5",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.3,
+   "summary": "Rising warehouse space scarcity and import influxes in the US are elevating storage costs, impacting retailer logistics and freight shipping rates.",
+   "evidence_quote": "Warehouse costs in the U.S. are rising sharply due to limited space and increased imports",
+   "companies": [],
+   "implication": "Context only. Upstream warehousing cost inflation may indirectly pressure logistics margins, though direct impact on last-mile auto insurance is low.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-13T02:30:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-13T15:03:38Z",
+   "first_run": "2026-12-13T15-03-38Z",
+   "last_seen": "2026-12-13T15:03:38Z",
+   "last_updated_run": "2026-12-13T15-03-38Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "09d837666e1b"
+   ],
+   "sources": [
+    {
+     "url": "https://www.msn.com/en-us/news/other/more-freight-to-haul-less-room-to-store-turns-out-the-warehouse-squeeze-isnt-just-about-imports/ar-AA2js6t5",
+     "publisher": "FreightWire on MSN",
+     "publisher_key": "freightwire on msn",
+     "published": "2026-12-13T02:30:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "tariffs freight trucking costs"
+    }
+   ],
+   "best_tier": 3,
+   "score": 50.7,
+   "age_days": 0.5,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.95,
+    "last_mile_fit": 0.3
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_e523bc3d0f60",
+   "title": "NIST’s Famous AI Risk Management Framework Of 2023 Gets Updated To New Super Intelligence Version 2.0",
+   "url": "https://www.forbes.com/sites/lanceeliot/2026/12/11/nists-famous-ai-risk-management-framework-of-2023-gets-updated-to-new-super-intelligence-version-20/",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 1,
+   "last_mile_fit": 0.0,
+   "summary": "NIST released a version 2.0 draft update to its AI Risk Management Framework.",
+   "evidence_quote": "NIST’s Famous AI Risk Management Framework Of 2023 Gets Updated",
+   "companies": [],
+   "implication": "Context only. Relevant to general AI model governance, but has no direct bearing on commercial auto underwriting.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-11T07:52:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-13T15:03:38Z",
+   "first_run": "2026-12-13T15-03-38Z",
+   "last_seen": "2026-12-13T15:03:38Z",
+   "last_updated_run": "2026-12-13T15-03-38Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "competitor_move",
+   "fingerprints": [
+    "e523bc3d0f60"
+   ],
+   "sources": [
+    {
+     "url": "https://www.forbes.com/sites/lanceeliot/2026/12/11/nists-famous-ai-risk-management-framework-of-2023-gets-updated-to-new-super-intelligence-version-20/",
+     "publisher": "Forbes",
+     "publisher_key": "forbes",
+     "published": "2026-12-11T07:52:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"LEEO\" insurance OR \"Fairmatic\""
+    }
+   ],
+   "best_tier": 3,
+   "score": 37.4,
+   "age_days": 2.3,
+   "score_parts": {
+    "materiality": 1,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.8,
+    "last_mile_fit": 0.0
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  }
+ ],
+ "updated": [],
+ "late_discoveries": [],
+ "quarantine": [],
+ "decisions": [
+  {
+   "title": "South Korea's cesarean section rate surpasses 70% for first time",
+   "url": "https://www.msn.com/en-xl/news/other/south-koreas-cesarean-section-rate-surpasses-70-for-first-time/ar-AA2jqWB0",
+   "publisher": "The Chosun Ilbo on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "cesarean section delivery rate surpassed 70%",
+   "note": "South Korea's cesarean section rate has exceeded 70 percent for the first time, including among first-time mothers in their twenties."
+  },
+  {
+   "title": "Top 50 Orioles of All Time: #47, Darren O’Day",
+   "url": "https://sports.yahoo.com/mlb/articles/top-50-orioles-time-47-140000038.html",
+   "publisher": "Yahoo Sports",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Top 50 Orioles of All Time: #47, Darren O’Day",
+   "note": "Retrospective article ranking former pitcher Darren O'Day among historical Baltimore Orioles players."
+  },
+  {
+   "title": "Biological weapons are the overlooked threat in Trump’s national security agenda",
+   "url": "https://thehill.com/opinion/national-security/6275813-funding-strategic-national-stockpile/",
+   "publisher": "The Hill",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Biological weapons are the overlooked threat in Trump’s national security agenda",
+   "note": "Opinion piece urging presidential budget allocation to address biological defense threats and fund national medical stockpiles."
+  },
+  {
+   "title": "Piston slap: The specialty-car valuation trap (part II)",
+   "url": "https://www.msn.com/en-us/news/other/piston-slap-the-specialty-car-valuation-trap-part-ii/ar-AA2jstOw",
+   "publisher": "Hagerty on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Piston slap: The specialty-car valuation trap (part II)",
+   "note": "Automotive Q&A addressing mileage-related valuation challenges for collectible consumer sports cars."
+  },
+  {
+   "title": "‘A Rookie With No Filter,’ ‘HOF Yaxel Lendeborg Clip Unlocked’ — NBA Fans React to Warriors Rookie’s Candor After Win Over Slumping Cavaliers",
+   "url": "https://sports.yahoo.com/nba/articles/rookie-no-filter-hof-yaxel-122112789.html",
+   "publisher": "Yahoo Sports",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Warriors Rookie’s Candor After Win Over Slumping Cavaliers",
+   "note": "Fan reactions to candid postgame commentary by an NBA rookie following a game against the Cavaliers."
+  },
+  {
+   "title": "A Tale of Trump’s Two Vice Presidents’ Cities",
+   "url": "https://www.realclearpolitics.com/uncategorized/links/a-tale-of-trumps-two-vice-presidents-cities-2026-12-13",
+   "publisher": "RealClearPolitics",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "A Tale of Trump’s Two Vice Presidents’ Cities",
+   "note": "Political commentary contrasting municipal leadership and policies across two US cities."
+  },
+  {
+   "title": "Winners and Losers of 2026",
+   "url": "https://www.realclearpolitics.com/uncategorized/links/winners-and-losers-of-2026-2026-12-13",
+   "publisher": "RealClearPolitics",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Winners and Losers of 2026",
+   "note": "Year-end roundup listing political and sports figures framed as notable winners and losers in 2026."
+  },
+  {
+   "title": "What Makes a Last Mile Delivery Platform Truly Enterprise Grade",
+   "url": "https://baltimorepostexaminer.com/what-makes-a-last-mile-delivery-platform-truly-enterprise-grade/2026/12/13",
+   "publisher": "Baltimore Post-Examiner",
+   "lane": "research",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "enterprise-grade last mile delivery platform brings planning, routing, execution, tracking, billing, verification, analytics",
+   "note": "Highlights potential fleet management software integration partners that capture operational and telematics data for Nirvana's underwriting pipeline."
+  },
+  {
+   "title": "Rock music’s devastating year: A look at 130 artists who have died in 2026",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/rock-music-devastating-look-130-110211226.html",
+   "publisher": "Yahoo",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Rock music’s devastating year: A look at 130 artists who have died in 2026",
+   "note": "Retrospective memorial piece covering the deaths of notable rock music artists throughout 2026."
+  },
+  {
+   "title": "Editorial: Uncle Sam is giving back billions in refunds for illegal tariffs. How much did you get?",
+   "url": "https://www.chicagotribune.com/2026/12/13/editorial-uncle-sam-is-giving-back-billions-in-refunds-for-illegal-tariffs-how-much-did-you-get/",
+   "publisher": "Chicago Tribune",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Uncle Sam is giving back billions in refunds for illegal tariffs.",
+   "note": "Editorial examining government tariff refund distributions issued to corporate importers."
+  },
+  {
+   "title": "More freight to haul, less room to store — turns out the warehouse squeeze isn't just about imports",
+   "url": "https://www.msn.com/en-us/news/other/more-freight-to-haul-less-room-to-store-turns-out-the-warehouse-squeeze-isnt-just-about-imports/ar-AA2js6t5",
+   "publisher": "FreightWire on MSN",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Warehouse costs in the U.S. are rising sharply due to limited space and increased imports",
+   "note": "Context only. Upstream warehousing cost inflation may indirectly pressure logistics margins, though direct impact on last-mile auto insurance is low."
+  },
+  {
+   "title": "Last days to mail holiday gifts via USPS this year",
+   "url": "https://www.yahoo.com/news/us/articles/last-days-mail-holiday-gifts-100404728.html",
+   "publisher": "Yahoo",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Last days to mail holiday gifts via USPS this year",
+   "note": "Public notice outlining USPS parcel mailing deadlines to guarantee delivery before the Christmas holiday."
+  },
+  {
+   "title": "New Mom Wakes Up in Hospital With No Memory of Last 2 Days—Then Learns Why",
+   "url": "https://www.newsweek.com/mom-wakes-up-in-hospital-with-no-memory-of-last-2-days-learns-why-12808439",
+   "publisher": "Newsweek",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "New Mom Wakes Up in Hospital With No Memory of Last 2 Days",
+   "note": "Feature article covering an individual's personal postpartum health crisis and memory loss."
+  },
+  {
+   "title": "He went to buy a couch; that's when he found out he could be sent back to prison",
+   "url": "https://www.npr.org/2026/12/13/nx-s1-6065237/supreme-court-ruling-prison",
+   "publisher": "NPR",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "He went to buy a couch; that's when he found out he could be sent back to prison",
+   "note": "Reporting on judicial limitations concerning federal compassionate release programs and clemency petitions."
+  },
+  {
+   "title": "Scammers Use A.I. to Turn Holiday Shopping Into Big Paydays",
+   "url": "https://www.nytimes.com/2026/12/13/business/holiday-shopping-fraud-ai.html",
+   "publisher": "The New York Times",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Scammers Use A.I. to Turn Holiday Shopping Into Big Paydays",
+   "note": "Report on online retail fraud spikes and artificial intelligence utilization by cybercriminals during peak holiday shopping."
+  },
+  {
+   "title": "Holiday Delivery Costs Rise Due to Fuel Surcharges and Steeper Free Shipping Thresholds",
+   "url": "https://www.usnews.com/news/best-states/new-york/articles/2026-12-13/holiday-delivery-costs-rise-due-to-fuel-surcharges-and-steeper-free-shipping-thresholds",
+   "publisher": "U.S. News & World Report",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Holiday Delivery Costs Rise Due to Fuel Surcharges and Steeper Free Shipping Thresholds",
+   "note": "Margin pressures on parcel delivery operators amplify courier fleet interest in telematics-based insurance that reduces overhead costs."
+  },
+  {
+   "title": "Drake Maye, AJ Brown reportedly could play in regular season finale if the game means something",
+   "url": "https://www.msn.com/en-us/sports/football/drake-maye-aj-brown-reportedly-could-play-in-regular-season-finale-if-the-game-means-something/ar-AA2jqV7g",
+   "publisher": "Boston.com on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "could play in regular season finale if the game means something",
+   "note": "NFL report regarding injury return scenarios for players ahead of regular season finale games."
+  },
+  {
+   "title": "NIST’s Famous AI Risk Management Framework Of 2023 Gets Updated To New Super Intelligence Version 2.0",
+   "url": "https://www.forbes.com/sites/lanceeliot/2026/12/11/nists-famous-ai-risk-management-framework-of-2023-gets-updated-to-new-super-intelligence-version-20/",
+   "publisher": "Forbes",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "NIST’s Famous AI Risk Management Framework Of 2023 Gets Updated",
+   "note": "Context only. Relevant to general AI model governance, but has no direct bearing on commercial auto underwriting."
+  },
+  {
+   "title": "Texas' hemp industry expected a save from the federal ban. They're losing hope",
+   "url": "https://www.msn.com/en-us/news/other/texas-hemp-industry-expected-a-save-from-the-federal-ban-theyre-losing-hope/ar-AA2j8pvS",
+   "publisher": "San Antonio Express-News on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Texas' hemp industry expected a save from the federal ban. They're losing hope",
+   "note": "Coverage of legislative challenges and regulatory impact regarding federal prohibitions on the Texas hemp sector."
+  }
+ ],
+ "digest": "- Rising fuel surcharges and delivery expenses are driving up US holiday shipping costs, increasing last-mile courier fleet demand for telematics-based insurance that"
+}
