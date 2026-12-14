@@ -1,0 +1,1135 @@
+{
+ "run_id": "2026-12-14T04-36-41Z",
+ "run_url": "https://github.com/shubhamkumar14/nirvana-intel-monitor/actions/runs/49213493216",
+ "trigger": "schedule",
+ "repo": "shubhamkumar14/nirvana-intel-monitor",
+ "date": "2026-12-14",
+ "started": "2026-12-14T04:36:41Z",
+ "duration_s": 190.5,
+ "baseline": false,
+ "previous_run": "2026-12-13T15-03-38Z",
+ "previous_started": "2026-12-13T15:03:38Z",
+ "classifier": "llm",
+ "model": "gemini:gemini-flash-latest",
+ "counts": {
+  "raw": 404,
+  "unique": 370,
+  "known_skipped": 336,
+  "attached_existing": 2,
+  "prefiltered_out": 8,
+  "too_old": 0,
+  "deferred": 0,
+  "classified": 24,
+  "irrelevant": 20,
+  "quarantined": 0,
+  "new_events": 4,
+  "updated_events": 2,
+  "late_discoveries": 0,
+  "classifier_errors": 0,
+  "new_source_baseline": 0
+ },
+ "evals": {
+  "source_success_rate": 0.958,
+  "verification_pass_rate": 1.0,
+  "date_coverage": 1.0,
+  "median_age_days_new": 0.9,
+  "dedup_ratio": 0.935,
+  "relevance_rate": 0.167
+ },
+ "health": [
+  {
+   "source_id": "insurancejournal",
+   "name": "Insurance Journal",
+   "kind": "rss",
+   "status": "ok",
+   "items": 30,
+   "error": null,
+   "ms": 379
+  },
+  {
+   "source_id": "carriermanagement",
+   "name": "Carrier Management",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 380
+  },
+  {
+   "source_id": "supplychaindive",
+   "name": "Supply Chain Dive",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 112
+  },
+  {
+   "source_id": "freightwaves",
+   "name": "FreightWaves",
+   "kind": "rss",
+   "status": "ok",
+   "items": 56,
+   "error": null,
+   "ms": 99
+  },
+  {
+   "source_id": "prn_insurance",
+   "name": "PR Newswire - Insurance",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 76
+  },
+  {
+   "source_id": "techcrunch",
+   "name": "TechCrunch",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 45
+  },
+  {
+   "source_id": "reinsurancenews",
+   "name": "Reinsurance News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 334
+  },
+  {
+   "source_id": "repairerdriven",
+   "name": "Repairer Driven News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 97
+  },
+  {
+   "source_id": "artemis",
+   "name": "Artemis",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 156
+  },
+  {
+   "source_id": "bing:\"LEEO\" insurance OR \"Fairmatic\"",
+   "name": "Bing News: \"LEEO\" insurance OR \"Fairmatic\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 290
+  },
+  {
+   "source_id": "bing:Progressive \"commercial auto\"",
+   "name": "Bing News: Progressive \"commercial auto\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 7,
+   "error": null,
+   "ms": 228
+  },
+  {
+   "source_id": "bing:\"One80\" last mile delivery insurance",
+   "name": "Bing News: \"One80\" last mile delivery insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 6,
+   "error": null,
+   "ms": 185
+  },
+  {
+   "source_id": "bing:\"Specialty Program Group\" transportation",
+   "name": "Bing News: \"Specialty Program Group\" transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 161
+  },
+  {
+   "source_id": "bing:\"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "name": "Bing News: \"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 226
+  },
+  {
+   "source_id": "bing:\"HDVI\" insurance",
+   "name": "Bing News: \"HDVI\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 136
+  },
+  {
+   "source_id": "bing:\"Cover Whale\"",
+   "name": "Bing News: \"Cover Whale\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 195
+  },
+  {
+   "source_id": "bing:\"InShare\" insurance delivery",
+   "name": "Bing News: \"InShare\" insurance delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 241
+  },
+  {
+   "source_id": "bing:\"TrueNorth\" final mile insurance",
+   "name": "Bing News: \"TrueNorth\" final mile insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 152
+  },
+  {
+   "source_id": "bing:\"Asero\" insurance transportation",
+   "name": "Bing News: \"Asero\" insurance transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 3,
+   "error": null,
+   "ms": 240
+  },
+  {
+   "source_id": "bing:Amazon \"delivery service partner\" insurance",
+   "name": "Bing News: Amazon \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 173
+  },
+  {
+   "source_id": "bing:\"last-mile delivery\" insurance",
+   "name": "Bing News: \"last-mile delivery\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 216
+  },
+  {
+   "source_id": "bing:\"delivery fleet\" insurance launch",
+   "name": "Bing News: \"delivery fleet\" insurance launch",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 145
+  },
+  {
+   "source_id": "bing:\"delivery service partner\" insurance",
+   "name": "Bing News: \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 9,
+   "error": null,
+   "ms": 174
+  },
+  {
+   "source_id": "bing:gig delivery drivers \"commercial auto\" insurance",
+   "name": "Bing News: gig delivery drivers \"commercial auto\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 148
+  },
+  {
+   "source_id": "bing:insurtech \"commercial auto\" funding",
+   "name": "Bing News: insurtech \"commercial auto\" funding",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 134
+  },
+  {
+   "source_id": "bing:telematics insurance fleet MGA",
+   "name": "Bing News: telematics insurance fleet MGA",
+   "kind": "search",
+   "status": "ok",
+   "items": 7,
+   "error": null,
+   "ms": 136
+  },
+  {
+   "source_id": "bing:\"commercial auto\" insurance rates",
+   "name": "Bing News: \"commercial auto\" insurance rates",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 204
+  },
+  {
+   "source_id": "bing:\"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "name": "Bing News: \"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 163
+  },
+  {
+   "source_id": "bing:\"tort reform\" trucking OR delivery",
+   "name": "Bing News: \"tort reform\" trucking OR delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 179
+  },
+  {
+   "source_id": "bing:Amazon DSP delivery contractors",
+   "name": "Bing News: Amazon DSP delivery contractors",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 162
+  },
+  {
+   "source_id": "bing:parcel delivery volumes",
+   "name": "Bing News: parcel delivery volumes",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 154
+  },
+  {
+   "source_id": "bing:\"commercial auto\" market outlook report",
+   "name": "Bing News: \"commercial auto\" market outlook report",
+   "kind": "search",
+   "status": "ok",
+   "items": 8,
+   "error": null,
+   "ms": 156
+  },
+  {
+   "source_id": "bing:last-mile delivery market report",
+   "name": "Bing News: last-mile delivery market report",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 150
+  },
+  {
+   "source_id": "bing:tariffs freight trucking costs",
+   "name": "Bing News: tariffs freight trucking costs",
+   "kind": "search",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 222
+  },
+  {
+   "source_id": "bing:FMCSA insurance minimum",
+   "name": "Bing News: FMCSA insurance minimum",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 259
+  },
+  {
+   "source_id": "bing:delivery driver independent contractor law",
+   "name": "Bing News: delivery driver independent contractor law",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 219
+  },
+  {
+   "source_id": "fedreg:motor carrier insurance",
+   "name": "Federal Register: motor carrier insurance",
+   "kind": "api",
+   "status": "ok",
+   "items": 8,
+   "error": null,
+   "ms": 142
+  },
+  {
+   "source_id": "fedreg:financial responsibility motor carriers",
+   "name": "Federal Register: financial responsibility motor carriers",
+   "kind": "api",
+   "status": "ok",
+   "items": 6,
+   "error": null,
+   "ms": 141
+  },
+  {
+   "source_id": "fedreg:FMCSA delivery",
+   "name": "Federal Register: FMCSA delivery",
+   "kind": "api",
+   "status": "ok",
+   "items": 16,
+   "error": null,
+   "ms": 95
+  },
+  {
+   "source_id": "sec:\"last-mile delivery\" \"commercial auto\"",
+   "name": "SEC EDGAR: \"last-mile delivery\" \"commercial auto\"",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "sec:\"delivery service partners\" insurance",
+   "name": "SEC EDGAR: \"delivery service partners\" insurance",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "page:one80_lastmile",
+   "name": "Page watch: One80 Last Mile Delivery program",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 1293
+  },
+  {
+   "source_id": "page:progressive_proview",
+   "name": "Page watch: Progressive Snapshot ProView",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 409
+  },
+  {
+   "source_id": "page:bbrown_lastmile",
+   "name": "Page watch: Brown & Brown last/final-mile page",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 127
+  },
+  {
+   "source_id": "page:truenorth_finalmile",
+   "name": "Page watch: TrueNorth Final Mile",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 409
+  },
+  {
+   "source_id": "page:asero_transport",
+   "name": "Page watch: Asero Transportation programs",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 120
+  },
+  {
+   "source_id": "page:marsh_dsp",
+   "name": "Page watch: Marsh Amazon DSP insurance",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 599
+  },
+  {
+   "source_id": "page:inshare_geotab",
+   "name": "Page watch: InShare on Geotab Marketplace",
+   "kind": "page",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 2068
+  }
+ ],
+ "llm_usage": {
+  "input_tokens": 4824,
+  "output_tokens": 3680,
+  "calls": 3,
+  "errors": 0,
+  "provider": "gemini",
+  "by_model": {
+   "gemini-flash-latest": 3
+  }
+ },
+ "llm_errors": [],
+ "new": [
+  {
+   "id": "ev_ffe6b091b5b9",
+   "title": "Amazon's Union Fight Isn't About Wages. It's About $8 Billion a Point.",
+   "url": "https://www.ainvest.com/news/amazons-union-fight-is-not-about-wages-its-about-8-billion-a-point-2612/",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 4,
+   "last_mile_fit": 0.9,
+   "summary": "Amazon faces multi-jurisdiction labor and regulatory fights challenging its control over delivery drivers in New York, California, and British Columbia.",
+   "evidence_quote": "Amazon faces coordinated labor and regulatory fights in British Columbia, California and New York targeting control of delivery drivers",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Joint-employer challenges to Amazon's DSP model could alter commercial auto buyer relationships, shifting fleet policy purchasing from local DSPs to corporate programs.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-13T07:24:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-14T04:36:41Z",
+   "first_run": "2026-12-14T04-36-41Z",
+   "last_seen": "2026-12-14T04:36:41Z",
+   "last_updated_run": "2026-12-14T04-36-41Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "ffe6b091b5b9"
+   ],
+   "sources": [
+    {
+     "url": "https://www.ainvest.com/news/amazons-union-fight-is-not-about-wages-its-about-8-billion-a-point-2612/",
+     "publisher": "ainvest",
+     "publisher_key": "ainvest",
+     "published": "2026-12-13T07:24:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "delivery driver independent contractor law"
+    }
+   ],
+   "best_tier": 3,
+   "score": 72.2,
+   "age_days": 0.9,
+   "score_parts": {
+    "materiality": 4,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.92,
+    "last_mile_fit": 0.9
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_6142c485c1c0",
+   "title": "Menin’s ‘Christmas miracle’ on anti-Amazon bill may still mean coal in your stocking",
+   "url": "https://nypost.com/2026/12/13/opinion/menins-christmas-miracle-on-anti-amazon-bill-may-still-mean-coal-in-your-stocking/",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 3,
+   "last_mile_fit": 0.8,
+   "summary": "New legislation introduces strict rules on Amazon and peers, threatening small contractor fleets performing last-mile parcel deliveries.",
+   "evidence_quote": "threatening to crush the small contractors that now handle “last mile deliveries”",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Regulatory pressure on Amazon delivery contractors could strain DSP margins and fleet solvency in key metropolitan target markets.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-13T16:34:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-14T04:36:41Z",
+   "first_run": "2026-12-14T04-36-41Z",
+   "last_seen": "2026-12-14T04:36:41Z",
+   "last_updated_run": "2026-12-14T04-36-41Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "6142c485c1c0"
+   ],
+   "sources": [
+    {
+     "url": "https://nypost.com/2026/12/13/opinion/menins-christmas-miracle-on-anti-amazon-bill-may-still-mean-coal-in-your-stocking/",
+     "publisher": "New York Post",
+     "publisher_key": "new york post",
+     "published": "2026-12-13T16:34:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    }
+   ],
+   "best_tier": 3,
+   "score": 63.8,
+   "age_days": 0.5,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.95,
+    "last_mile_fit": 0.8
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_e851d51cee5c",
+   "title": "Walmart Spark Drivers in RI May Get Payouts as Probes Continue",
+   "url": "https://upriseri.com/article/walmart-spark-drivers-in-ri-may-get-payouts-as-probes-continue/",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.6,
+   "summary": "Walmart Spark gig drivers in Rhode Island may receive FTC settlement compensation as the retailer faces ongoing regulatory scrutiny.",
+   "evidence_quote": "Rhode Island Walmart Spark delivery drivers may qualify for nationwide FTC settlement payouts as the company faces ongoing subpoenas and lawsuits.",
+   "companies": [
+    "Walmart"
+   ],
+   "implication": "Persistent regulatory scrutiny of gig driver compensation supports focusing commercial auto underwriting on structured DSP/ISP fleets rather than crowdsourced models.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-13T08:01:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-14T04:36:41Z",
+   "first_run": "2026-12-14T04-36-41Z",
+   "last_seen": "2026-12-14T04:36:41Z",
+   "last_updated_run": "2026-12-14T04-36-41Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "e851d51cee5c"
+   ],
+   "sources": [
+    {
+     "url": "https://upriseri.com/article/walmart-spark-drivers-in-ri-may-get-payouts-as-probes-continue/",
+     "publisher": "Uprise RI",
+     "publisher_key": "uprise ri",
+     "published": "2026-12-13T08:01:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "delivery driver independent contractor law"
+    }
+   ],
+   "best_tier": 3,
+   "score": 53.3,
+   "age_days": 0.9,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.92,
+    "last_mile_fit": 0.6
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_377db2220081",
+   "title": "Mamdani is facing off with Amazon – and Amazon is playing dirty",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/10/zohran-mamdani-amazon-delivery",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 1,
+   "last_mile_fit": 0.2,
+   "summary": "Amazon is facing political friction and placing notices on customer packages warning of steep cost increases.",
+   "evidence_quote": "The company has placed warnings of alarming cost increases on customer packages – but the claim is highly misleading",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Context only. Political friction over Amazon delivery costs does not offer actionable commercial auto underwriting insights at this stage.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-10T08:36:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-14T04:36:41Z",
+   "first_run": "2026-12-14T04-36-41Z",
+   "last_seen": "2026-12-14T04:36:41Z",
+   "last_updated_run": "2026-12-14T04-36-41Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "research",
+   "fingerprints": [
+    "377db2220081"
+   ],
+   "sources": [
+    {
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/10/zohran-mamdani-amazon-delivery",
+     "publisher": "The Guardian",
+     "publisher_key": "the guardian",
+     "published": "2026-12-10T08:36:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "last-mile delivery market report"
+    }
+   ],
+   "best_tier": 3,
+   "score": 37.8,
+   "age_days": 3.8,
+   "score_parts": {
+    "materiality": 1,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.68,
+    "last_mile_fit": 0.2
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  }
+ ],
+ "updated": [
+  {
+   "id": "ev_28500bc76fe3",
+   "title": "Mamdani, NYC Council strike deal on revised Amazon delivery bill ahead of Dec. 17 vote",
+   "url": "https://www.msn.com/en-us/news/other/mamdani-nyc-council-strike-deal-on-revised-amazon-delivery-bill-ahead-of-dec-17-vote/ar-AA2jhzQW",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 3,
+   "last_mile_fit": 0.8,
+   "summary": "NYC leadership reached an agreement on an amended bill regulating Amazon delivery contractors ahead of a mid-December vote.",
+   "evidence_quote": "finalized a deal on an amended delivery bill regulating Amazon's contractors, prompting warnings of 5,000 job losses.",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Operational restrictions on Amazon contractors in NYC could affect local fleet route density, operating costs, and overall vehicle counts.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-10T07:53:25Z",
+   "date_known": true,
+   "first_seen": "2026-12-11T06:48:58Z",
+   "first_run": "2026-12-11T06-48-58Z",
+   "last_seen": "2026-12-14T04:36:41Z",
+   "last_updated_run": "2026-12-14T04-36-41Z",
+   "update_note": "New corroborating source: Fox Business",
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "research",
+   "fingerprints": [
+    "28500bc76fe3"
+   ],
+   "sources": [
+    {
+     "url": "https://www.msn.com/en-us/news/other/mamdani-nyc-council-strike-deal-on-revised-amazon-delivery-bill-ahead-of-dec-17-vote/ar-AA2jhzQW",
+     "publisher": "Fox Business on MSN",
+     "publisher_key": "fox business on msn",
+     "published": "2026-12-10T07:53:25Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "last-mile delivery market report"
+    },
+    {
+     "url": "https://www.foxbusiness.com/politics/mamdani-nyc-council-strike-deal-revised-amazon-delivery-bill-dec-17-vote",
+     "publisher": "Fox Business",
+     "publisher_key": "fox business",
+     "published": "2026-12-10T07:53:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "delivery driver independent contractor law"
+    }
+   ],
+   "best_tier": 3,
+   "score": 62.7,
+   "age_days": 3.9,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.68,
+    "last_mile_fit": 0.8
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "general news, 2 independent publishers"
+  },
+  {
+   "id": "ev_8c2071c4c943",
+   "title": "NYC mayor, council reach deal to advance bill on Amazon delivery regulations",
+   "url": "https://abcnews.com/GMA/News/new-york-city-mayor-city-council-reach-deal/story?id=138812869",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 3,
+   "last_mile_fit": 0.8,
+   "summary": "NYC officials finalized an agreement on the Delivery Protection Act regulating Amazon delivery worker practices.",
+   "evidence_quote": "reached an agreement on the Delivery Protection Act, intended to regulate how Amazon hires delivery workers",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Reinforces NYC's regulatory focus on delivery logistics; fleet partners operating in the city may face compliance overhead impacting operational margins.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-09T21:25:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-11T06:48:58Z",
+   "first_run": "2026-12-11T06-48-58Z",
+   "last_seen": "2026-12-14T04:36:41Z",
+   "last_updated_run": "2026-12-14T04-36-41Z",
+   "update_note": "New corroborating source: Good Morning America",
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "competitor_move",
+   "fingerprints": [
+    "8c2071c4c943"
+   ],
+   "sources": [
+    {
+     "url": "https://abcnews.com/GMA/News/new-york-city-mayor-city-council-reach-deal/story?id=138812869",
+     "publisher": "ABC News",
+     "publisher_key": "abc news",
+     "published": "2026-12-09T21:25:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "Amazon \"delivery service partner\" insurance"
+    },
+    {
+     "url": "https://www.goodmorningamerica.com/news/story/new-york-city-mayor-city-council-reach-deal-138812869",
+     "publisher": "Good Morning America",
+     "publisher_key": "good morning america",
+     "published": "2026-12-09T21:25:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "Amazon \"delivery service partner\" insurance"
+    }
+   ],
+   "best_tier": 3,
+   "score": 62.3,
+   "age_days": 4.3,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.65,
+    "last_mile_fit": 0.8
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "general news, 2 independent publishers"
+  }
+ ],
+ "late_discoveries": [],
+ "quarantine": [],
+ "decisions": [
+  {
+   "title": "Woolies loses $180m in five days after hack",
+   "url": "https://www.msn.com/en-au/money/general/woolies-loses-180m-in-five-days-after-hack/ar-AA2jtYvG",
+   "publisher": "news.com.au on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Shutting down online stores and warehouse systems has cost Woolworths $180m in revenue in just five days.",
+   "note": "Australian retailer Woolworths faced $180 million in lost revenue over five days due to an IT systems shutdown."
+  },
+  {
+   "title": "Ichor Holdings: Higher Margins, Stronger Earnings, And A Bigger 2027 Opportunity",
+   "url": "https://seekingalpha.com/article/4977488-ichor-holdings-higher-margins-stronger-earnings-and-a-bigger-2027-opportunity",
+   "publisher": "Seeking Alpha",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Ichor Holdings is way off of its highs, while it has kept building revenue, earnings, growth capacity, and margins.",
+   "note": "An equity research analysis covers revenue, margins, and financial positioning for semiconductor supplier Ichor Holdings."
+  },
+  {
+   "title": "GS Engineering & Construction partners with Hanjin for robot delivery in apartments",
+   "url": "https://www.msn.com/en-xl/technology/tech-companies/gs-engineering-construction-partners-with-hanjin-for-robot-delivery-in-apartments/ar-AA2jtijq",
+   "publisher": "The Chosun Ilbo on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "GS Engineering & Construction has begun developing future residential services utilizing robot delivery technology together with comprehensive logistics company Hanjin.",
+   "note": "GS Engineering & Construction teamed up with logistics firm Hanjin to develop residential robot delivery services in South Korea."
+  },
+  {
+   "title": "Menin’s ‘Christmas miracle’ on anti-Amazon bill may still mean coal in your stocking",
+   "url": "https://nypost.com/2026/12/13/opinion/menins-christmas-miracle-on-anti-amazon-bill-may-still-mean-coal-in-your-stocking/",
+   "publisher": "New York Post",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "threatening to crush the small contractors that now handle “last mile deliveries”",
+   "note": "Regulatory pressure on Amazon delivery contractors could strain DSP margins and fleet solvency in key metropolitan target markets."
+  },
+  {
+   "title": "Alabama Captain Expected to Enter 2027 NFL Draft: Report",
+   "url": "https://sports.yahoo.com/nfl/articles/alabama-captain-expected-enter-2027-024958240.html",
+   "publisher": "Yahoo Sports",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "An Alabama team captain is expected to enter the 2027 NFL Draft after a new report emerged on Sunday night.",
+   "note": "An Alabama football team captain plans to enter the 2027 NFL Draft."
+  },
+  {
+   "title": "Jared Goff Reveals Why He Ignored Wide-Open Amon-Ra St. Brown Following Jameson Williams Drop",
+   "url": "https://sports.yahoo.com/nfl/articles/jared-goff-reveals-why-ignored-003621924.html",
+   "publisher": "Yahoo Sports",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Jared Goff revealed why he passed up a wide-open Amon-Ra St. Brown to give Jameson Williams another chance",
+   "note": "Detroit Lions quarterback Jared Goff addressed a game passing decision involving receiver Amon-Ra St. Brown."
+  },
+  {
+   "title": "Pos Malaysia Partners with Anchanto to Scale Pos Fulfill's Operations",
+   "url": "https://finance.yahoo.com/small-business/articles/pos-malaysia-partners-anchanto-scale-030800725.html",
+   "publisher": "Yahoo Finance",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Pos Malaysia Berhad (\"Pos Malaysia\") has partnered with Anchanto to accelerate the growth of Pos Fulfill",
+   "note": "Pos Malaysia collaborated with software provider Anchanto to scale its fulfillment operations in Malaysia."
+  },
+  {
+   "title": "FindOfficeFurniture.com Marks More than 150,000 Businesses Served as Online Office Furniture Retailer Heads into 2027",
+   "url": "https://finance.yahoo.com/small-business/articles/findofficefurniture-com-marks-more-150-005700080.html",
+   "publisher": "Yahoo Finance",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "FindOfficeFurniture.com, a Milwaukee-based online office furniture retailer, has served more than 150,000 businesses",
+   "note": "Online office furniture retailer FindOfficeFurniture.com announced reaching 150,000 customers served."
+  },
+  {
+   "title": "NYS utility costs continue to rise despite lower energy use",
+   "url": "https://www.yahoo.com/news/us/articles/nys-utility-costs-continue-rise-221903139.html",
+   "publisher": "Yahoo",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "utility prices have risen sharply in recent years, straining household finances, creating",
+   "note": "A report from the New York State Comptroller found utility prices increased sharply despite lower residential consumption."
+  },
+  {
+   "title": "Wawa, Speedway and four other gas chains accused of AI price-fixing in proposed class action",
+   "url": "https://cryptobriefing.com/wawa-speedway-kalibrate-ai-gas-price-lawsuit/",
+   "publisher": "Crypto Briefing",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "A proposed class action accuses Wawa, Speedway and four other chains of using Kalibrate's AI pricing software to inflate gas prices.",
+   "note": "A proposed class action accuses gas station chains of colluding to inflate fuel prices using AI pricing software."
+  },
+  {
+   "title": "The moment naked, panicked woman escaped Michigan ‘serial killer’ and begged for help: ‘He’s chasing me’",
+   "url": "https://nypost.com/2026/12/13/us-news/naked-panicked-woman-escaped-michigan-serial-killer-and-begged-for-help-hes-chasing-me/",
+   "publisher": "New York Post",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "The only woman known to have escaped suspected Michigan serial killer Duane Reynolds was terrified and begging for help",
+   "note": "News coverage of a woman escaping an alleged criminal suspect in Michigan."
+  },
+  {
+   "title": "‘Unbelievable’ consistency sees Amon-Ra St. Brown make NFL history",
+   "url": "https://www.mlive.com/lions/2026/12/unbelievable-consistency-sees-amon-ra-st-brown-make-nfl-history.html",
+   "publisher": "mlive",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Since entering the league in 2021, St. Brown’s been the model of reliability.",
+   "note": "Detroit Lions player Amon-Ra St. Brown achieved historical NFL receiving milestones."
+  },
+  {
+   "title": "Is Cuba Next? Even More Regime Change Attempts on the Horizon.",
+   "url": "https://www.yahoo.com/news/politics/articles/cuba-next-even-more-regime-160030488.html",
+   "publisher": "Yahoo",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Marco Rubio's maximum-pressure campaign is crushing Cuban civilians.",
+   "note": "News commentary on United States foreign policy and sanctions concerning Cuba."
+  },
+  {
+   "title": "Walmart Spark Drivers in RI May Get Payouts as Probes Continue",
+   "url": "https://upriseri.com/article/walmart-spark-drivers-in-ri-may-get-payouts-as-probes-continue/",
+   "publisher": "Uprise RI",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Rhode Island Walmart Spark delivery drivers may qualify for nationwide FTC settlement payouts as the company faces ongoing subpoenas and lawsuits.",
+   "note": "Persistent regulatory scrutiny of gig driver compensation supports focusing commercial auto underwriting on structured DSP/ISP fleets rather than crowdsourced models."
+  },
+  {
+   "title": "Mashaba again bets on the basics",
+   "url": "https://www.citizen.co.za/news/mashaba-again-bets-on-the-basics/",
+   "publisher": "The Citizen",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Mashaba has returned to the office he left in 2019 when he resigned amid disagreements with the DA leadership.",
+   "note": "South African municipal political news regarding Herman Mashaba."
+  },
+  {
+   "title": "Titans vs Detroit Lions score, live updates, stats, highlights from Week 14 NFL game",
+   "url": "https://www.msn.com/en-us/sports/football/titans-vs-detroit-lions-score-live-updates-stats-highlights-from-week-14-nfl-game/ar-AA2jsplZ",
+   "publisher": "The Tennessean on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "The Tennessee Titans are back on the road to face the Detroit Lions in an NFL Week 14 game.",
+   "note": "NFL game reporting and live score updates for Titans versus Lions."
+  },
+  {
+   "title": "Amazon's Union Fight Isn't About Wages. It's About $8 Billion a Point.",
+   "url": "https://www.ainvest.com/news/amazons-union-fight-is-not-about-wages-its-about-8-billion-a-point-2612/",
+   "publisher": "ainvest",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 4,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Amazon faces coordinated labor and regulatory fights in British Columbia, California and New York targeting control of delivery drivers",
+   "note": "Joint-employer challenges to Amazon's DSP model could alter commercial auto buyer relationships, shifting fleet policy purchasing from local DSPs to corporate programs."
+  },
+  {
+   "title": "PVIAC indoor track season opens at Smith College: Top performers and results from Week 1’s early session",
+   "url": "https://www.masslive.com/highschoolsports/2026/12/pviac-indoor-track-season-opens-at-smith-college-top-performers-and-results-from-week-1s-early-session.html",
+   "publisher": "MassLive",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Morgan Marini, Tanner Biagini and other Western Massachusetts standouts opened the indoor track season",
+   "note": "High school indoor track meet results from Western Massachusetts."
+  },
+  {
+   "title": "Scammers use AI to turn holiday shopping into big paydays",
+   "url": "https://www.seattletimes.com/business/scammers-use-ai-to-turn-holiday-shopping-into-big-paydays/",
+   "publisher": "The Seattle Times",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Visa blocked 15% more fraud attempts on Black Friday as criminals use artificial intelligence tools to supercharge their tactics.",
+   "note": "Visa reported an increase in blocked fraud attempts during holiday shopping driven by AI scam tools."
+  },
+  {
+   "title": "Holiday hilarity in ‘Dashing Through the Snow’ at Prince William Little Theatre",
+   "url": "https://dctheaterarts.org/2026/12/13/holiday-hilarity-in-dashing-through-the-snow-at-prince-william-little-theatre/",
+   "publisher": "DC Theater Arts",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "It’s four days before Christmas in the tiny town of Tinsel, Texas, and a colorful parade of eccentric guests arrives",
+   "note": "A review of a local holiday theater production in Virginia."
+  },
+  {
+   "title": "Robert Singleton, a Freedom Rider who shaped African American Studies at UCLA, dies at 90",
+   "url": "https://www.dailypress.com/2026/12/11/obit-robert-singleton/",
+   "publisher": "Daily Press",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Robert Singleton, an educator and civil rights activist who spearheaded Freedom Rides as a University of California, Los Angeles student and later helped create the school’s Center",
+   "note": "Civil rights activist and educator Robert Singleton, who helped lead Freedom Rides and founded UCLA's African American Studies Center, has died at 90."
+  },
+  {
+   "title": "CUPB Recruitment 2026 – Apply Online for 11 LDC, UDC and More Posts",
+   "url": "https://www.freejobalert.com/articles/cupb-recruitment-2026-ldc-udc-technical-assistant-3089505",
+   "publisher": "freejobalert",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "The Central University of Punjab (CUPB) has announced the Recruitment 2026 notification for 11 vacancies, including Technical Assistant Computer Lab.-01, UDC, LDC, and Cook posts.",
+   "note": "The Central University of Punjab has released a recruitment notification advertising 11 non-teaching vacancies across clerical, technical, and support roles."
+  },
+  {
+   "title": "Mamdani is facing off with Amazon – and Amazon is playing dirty",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/10/zohran-mamdani-amazon-delivery",
+   "publisher": "The Guardian",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "The company has placed warnings of alarming cost increases on customer packages – but the claim is highly misleading",
+   "note": "Context only. Political friction over Amazon delivery costs does not offer actionable commercial auto underwriting insights at this stage."
+  },
+  {
+   "title": "Real REMAX Group sets 2027 pay for CTO, other top execs: REwire",
+   "url": "https://www.inman.com/2026/12/10/rewire-real-estate-tech-news-ftc/",
+   "publisher": "Inman",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "FTC credit repair case, Doorify MLS launches on Cribio, Real REMAX Group sets 2027 executive pay, LPT ranks No. 6 on Deloitte's Fast 500.",
+   "note": "A real estate news digest reports on executive compensation decisions at Real REMAX Group alongside unrelated real estate industry updates."
+  }
+ ],
+ "digest": "- Amazon faces multi-jurisdiction regulatory challenges to DSP driver control, threatening to shift commercial auto policy purchasing from independent local DSPs to centralized"
+}
