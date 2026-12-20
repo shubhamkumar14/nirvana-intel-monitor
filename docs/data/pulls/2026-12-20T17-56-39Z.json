@@ -1,0 +1,1017 @@
+{
+ "run_id": "2026-12-20T17-56-39Z",
+ "run_url": "https://github.com/shubhamkumar14/nirvana-intel-monitor/actions/runs/50659786820",
+ "trigger": "schedule",
+ "repo": "shubhamkumar14/nirvana-intel-monitor",
+ "date": "2026-12-20",
+ "started": "2026-12-20T17:56:39Z",
+ "duration_s": 353.6,
+ "baseline": false,
+ "previous_run": "2026-12-20T07-08-58Z",
+ "previous_started": "2026-12-20T07:08:58Z",
+ "classifier": "llm",
+ "model": "gemini:gemini-flash-latest",
+ "counts": {
+  "raw": 415,
+  "unique": 384,
+  "known_skipped": 350,
+  "attached_existing": 1,
+  "prefiltered_out": 4,
+  "too_old": 0,
+  "deferred": 0,
+  "classified": 29,
+  "irrelevant": 27,
+  "quarantined": 0,
+  "new_events": 2,
+  "updated_events": 1,
+  "late_discoveries": 0,
+  "classifier_errors": 0,
+  "new_source_baseline": 0
+ },
+ "evals": {
+  "source_success_rate": 0.958,
+  "verification_pass_rate": 1.0,
+  "date_coverage": 1.0,
+  "median_age_days_new": 0.6,
+  "dedup_ratio": 0.924,
+  "relevance_rate": 0.069
+ },
+ "health": [
+  {
+   "source_id": "insurancejournal",
+   "name": "Insurance Journal",
+   "kind": "rss",
+   "status": "ok",
+   "items": 30,
+   "error": null,
+   "ms": 479
+  },
+  {
+   "source_id": "carriermanagement",
+   "name": "Carrier Management",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 503
+  },
+  {
+   "source_id": "supplychaindive",
+   "name": "Supply Chain Dive",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 140
+  },
+  {
+   "source_id": "freightwaves",
+   "name": "FreightWaves",
+   "kind": "rss",
+   "status": "ok",
+   "items": 56,
+   "error": null,
+   "ms": 244
+  },
+  {
+   "source_id": "prn_insurance",
+   "name": "PR Newswire - Insurance",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 179
+  },
+  {
+   "source_id": "techcrunch",
+   "name": "TechCrunch",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 142
+  },
+  {
+   "source_id": "reinsurancenews",
+   "name": "Reinsurance News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 204
+  },
+  {
+   "source_id": "repairerdriven",
+   "name": "Repairer Driven News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 904
+  },
+  {
+   "source_id": "artemis",
+   "name": "Artemis",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 174
+  },
+  {
+   "source_id": "bing:\"LEEO\" insurance OR \"Fairmatic\"",
+   "name": "Bing News: \"LEEO\" insurance OR \"Fairmatic\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 313
+  },
+  {
+   "source_id": "bing:Progressive \"commercial auto\"",
+   "name": "Bing News: Progressive \"commercial auto\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 245
+  },
+  {
+   "source_id": "bing:\"One80\" last mile delivery insurance",
+   "name": "Bing News: \"One80\" last mile delivery insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 6,
+   "error": null,
+   "ms": 177
+  },
+  {
+   "source_id": "bing:\"Specialty Program Group\" transportation",
+   "name": "Bing News: \"Specialty Program Group\" transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 186
+  },
+  {
+   "source_id": "bing:\"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "name": "Bing News: \"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 226
+  },
+  {
+   "source_id": "bing:\"HDVI\" insurance",
+   "name": "Bing News: \"HDVI\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 3,
+   "error": null,
+   "ms": 190
+  },
+  {
+   "source_id": "bing:\"Cover Whale\"",
+   "name": "Bing News: \"Cover Whale\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 208
+  },
+  {
+   "source_id": "bing:\"InShare\" insurance delivery",
+   "name": "Bing News: \"InShare\" insurance delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 146
+  },
+  {
+   "source_id": "bing:\"TrueNorth\" final mile insurance",
+   "name": "Bing News: \"TrueNorth\" final mile insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 170
+  },
+  {
+   "source_id": "bing:\"Asero\" insurance transportation",
+   "name": "Bing News: \"Asero\" insurance transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 213
+  },
+  {
+   "source_id": "bing:Amazon \"delivery service partner\" insurance",
+   "name": "Bing News: Amazon \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 247
+  },
+  {
+   "source_id": "bing:\"last-mile delivery\" insurance",
+   "name": "Bing News: \"last-mile delivery\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 195
+  },
+  {
+   "source_id": "bing:\"delivery fleet\" insurance launch",
+   "name": "Bing News: \"delivery fleet\" insurance launch",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 186
+  },
+  {
+   "source_id": "bing:\"delivery service partner\" insurance",
+   "name": "Bing News: \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 191
+  },
+  {
+   "source_id": "bing:gig delivery drivers \"commercial auto\" insurance",
+   "name": "Bing News: gig delivery drivers \"commercial auto\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 192
+  },
+  {
+   "source_id": "bing:insurtech \"commercial auto\" funding",
+   "name": "Bing News: insurtech \"commercial auto\" funding",
+   "kind": "search",
+   "status": "ok",
+   "items": 3,
+   "error": null,
+   "ms": 183
+  },
+  {
+   "source_id": "bing:telematics insurance fleet MGA",
+   "name": "Bing News: telematics insurance fleet MGA",
+   "kind": "search",
+   "status": "ok",
+   "items": 6,
+   "error": null,
+   "ms": 255
+  },
+  {
+   "source_id": "bing:\"commercial auto\" insurance rates",
+   "name": "Bing News: \"commercial auto\" insurance rates",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 215
+  },
+  {
+   "source_id": "bing:\"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "name": "Bing News: \"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 174
+  },
+  {
+   "source_id": "bing:\"tort reform\" trucking OR delivery",
+   "name": "Bing News: \"tort reform\" trucking OR delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 201
+  },
+  {
+   "source_id": "bing:Amazon DSP delivery contractors",
+   "name": "Bing News: Amazon DSP delivery contractors",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 214
+  },
+  {
+   "source_id": "bing:parcel delivery volumes",
+   "name": "Bing News: parcel delivery volumes",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 210
+  },
+  {
+   "source_id": "bing:\"commercial auto\" market outlook report",
+   "name": "Bing News: \"commercial auto\" market outlook report",
+   "kind": "search",
+   "status": "ok",
+   "items": 3,
+   "error": null,
+   "ms": 235
+  },
+  {
+   "source_id": "bing:last-mile delivery market report",
+   "name": "Bing News: last-mile delivery market report",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 232
+  },
+  {
+   "source_id": "bing:tariffs freight trucking costs",
+   "name": "Bing News: tariffs freight trucking costs",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 230
+  },
+  {
+   "source_id": "bing:FMCSA insurance minimum",
+   "name": "Bing News: FMCSA insurance minimum",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 175
+  },
+  {
+   "source_id": "bing:delivery driver independent contractor law",
+   "name": "Bing News: delivery driver independent contractor law",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 199
+  },
+  {
+   "source_id": "fedreg:motor carrier insurance",
+   "name": "Federal Register: motor carrier insurance",
+   "kind": "api",
+   "status": "ok",
+   "items": 7,
+   "error": null,
+   "ms": 277
+  },
+  {
+   "source_id": "fedreg:financial responsibility motor carriers",
+   "name": "Federal Register: financial responsibility motor carriers",
+   "kind": "api",
+   "status": "ok",
+   "items": 7,
+   "error": null,
+   "ms": 239
+  },
+  {
+   "source_id": "fedreg:FMCSA delivery",
+   "name": "Federal Register: FMCSA delivery",
+   "kind": "api",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 250
+  },
+  {
+   "source_id": "sec:\"last-mile delivery\" \"commercial auto\"",
+   "name": "SEC EDGAR: \"last-mile delivery\" \"commercial auto\"",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "sec:\"delivery service partners\" insurance",
+   "name": "SEC EDGAR: \"delivery service partners\" insurance",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "page:one80_lastmile",
+   "name": "Page watch: One80 Last Mile Delivery program",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 1876
+  },
+  {
+   "source_id": "page:progressive_proview",
+   "name": "Page watch: Progressive Snapshot ProView",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 612
+  },
+  {
+   "source_id": "page:bbrown_lastmile",
+   "name": "Page watch: Brown & Brown last/final-mile page",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 414
+  },
+  {
+   "source_id": "page:truenorth_finalmile",
+   "name": "Page watch: TrueNorth Final Mile",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 938
+  },
+  {
+   "source_id": "page:asero_transport",
+   "name": "Page watch: Asero Transportation programs",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 237
+  },
+  {
+   "source_id": "page:marsh_dsp",
+   "name": "Page watch: Marsh Amazon DSP insurance",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 915
+  },
+  {
+   "source_id": "page:inshare_geotab",
+   "name": "Page watch: InShare on Geotab Marketplace",
+   "kind": "page",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 962
+  }
+ ],
+ "llm_usage": {
+  "input_tokens": 5108,
+  "output_tokens": 4573,
+  "calls": 3,
+  "errors": 0,
+  "provider": "gemini",
+  "by_model": {
+   "gemini-flash-latest": 3
+  }
+ },
+ "llm_errors": [],
+ "new": [
+  {
+   "id": "ev_c5938fab000d",
+   "title": "Bundle your Sam’s Club and Walmart+ memberships for free delivery, streaming services, and more",
+   "url": "https://www.zdnet.com/home-and-office/walmart-plus-sams-club-membership-bundle-deal/",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "tailwind",
+   "materiality": 2,
+   "last_mile_fit": 0.3,
+   "summary": "Walmart introduces a combined membership bundle linking Sam's Club and Walmart+ subscriptions, offering free home delivery and streaming perks.",
+   "evidence_quote": "Bundle your Sam’s Club and Walmart+ memberships for free delivery",
+   "companies": [
+    "Walmart",
+    "Sam's Club"
+   ],
+   "implication": "Bundled membership promotions stimulate higher retail delivery orders, bolstering last-mile parcel volumes and contractor fleet demand.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-20T03:00:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-20T17:56:39Z",
+   "first_run": "2026-12-20T17-56-39Z",
+   "last_seen": "2026-12-20T17:56:39Z",
+   "last_updated_run": "2026-12-20T17-56-39Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "c5938fab000d"
+   ],
+   "sources": [
+    {
+     "url": "https://www.zdnet.com/home-and-office/walmart-plus-sams-club-membership-bundle-deal/",
+     "publisher": "ZDNET",
+     "publisher_key": "zdnet",
+     "published": "2026-12-20T03:00:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    }
+   ],
+   "best_tier": 3,
+   "score": 50.6,
+   "age_days": 0.6,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.94,
+    "last_mile_fit": 0.3
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_7ee500151d7a",
+   "title": "Southern California Companies Are Tariff-Proofing Supply Chains With Flexible Sourcing and Pricing",
+   "url": "https://www.latimes.com/b2b/consumer-goods-retail/story/2026-12-20/tariff-proof-supply-chain-southern-california",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 1,
+   "last_mile_fit": 0.1,
+   "summary": "Southern California businesses manage tariff risks by diversifying supplier networks, utilizing bonded warehousing, and updating pricing models.",
+   "evidence_quote": "cutting tariff exposure with diversified suppliers, bonded warehouses and smarter pricing.",
+   "companies": [],
+   "implication": "Context only. Regional warehousing adjustments to tariffs do not currently indicate significant shifts for last-mile delivery insurance.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-20T02:22:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-20T17:56:39Z",
+   "first_run": "2026-12-20T17-56-39Z",
+   "last_seen": "2026-12-20T17:56:39Z",
+   "last_updated_run": "2026-12-20T17-56-39Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "7ee500151d7a"
+   ],
+   "sources": [
+    {
+     "url": "https://www.latimes.com/b2b/consumer-goods-retail/story/2026-12-20/tariff-proof-supply-chain-southern-california",
+     "publisher": "Los Angeles Times",
+     "publisher_key": "los angeles times",
+     "published": "2026-12-20T02:22:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "tariffs freight trucking costs"
+    }
+   ],
+   "best_tier": 3,
+   "score": 40.6,
+   "age_days": 0.6,
+   "score_parts": {
+    "materiality": 1,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.94,
+    "last_mile_fit": 0.1
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  }
+ ],
+ "updated": [
+  {
+   "id": "ev_f06c4f5df395",
+   "title": "NYC's Amazon delivery law could reshape how your packages reach your door",
+   "url": "https://wgxa.tv/news/nation-world/nycs-amazon-delivery-law-could-reshape-how-your-packages-reach-your-door",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 4,
+   "last_mile_fit": 0.9,
+   "summary": "New York City is set to regulate Amazon's delivery operations, raising questions about worker protections and operating models.",
+   "evidence_quote": "NYC's Amazon delivery law could reshape how your packages reach your door",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Context only.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-17T09:46:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-18T07:18:44Z",
+   "first_run": "2026-12-18T07-18-44Z",
+   "last_seen": "2026-12-20T17:56:39Z",
+   "last_updated_run": "2026-12-20T17-56-39Z",
+   "update_note": "New corroborating source: KSNV News 3 Las Vegas",
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "f06c4f5df395"
+   ],
+   "sources": [
+    {
+     "url": "https://wgxa.tv/news/nation-world/nycs-amazon-delivery-law-could-reshape-how-your-packages-reach-your-door",
+     "publisher": "WGXA",
+     "publisher_key": "wgxa",
+     "published": "2026-12-17T09:46:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "delivery driver independent contractor law"
+    },
+    {
+     "url": "https://news3lv.com/news/nation-world/nycs-amazon-delivery-law-could-reshape-how-your-packages-reach-your-door",
+     "publisher": "KSNV News 3 Las Vegas",
+     "publisher_key": "ksnv news 3 las vegas",
+     "published": "2026-12-17T06:45:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "delivery driver independent contractor law"
+    }
+   ],
+   "best_tier": 3,
+   "score": 72.3,
+   "age_days": 3.3,
+   "score_parts": {
+    "materiality": 4,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.72,
+    "last_mile_fit": 0.9
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "general news, 2 independent publishers"
+  }
+ ],
+ "late_discoveries": [],
+ "quarantine": [],
+ "decisions": [
+  {
+   "title": "Borderlands Mexico: Cargo theft falls 27.6%, but violent attacks persist",
+   "url": "https://www.freightwaves.com/news/borderlands-mexico-cargo-theft-falls-27-6-but-violent-attacks-persist",
+   "publisher": "FreightWaves",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Mexico is reporting significant declines in cargo truck theft",
+   "note": "Mexico reports a 27.6% drop in cargo truck thefts, though industry officials caution that violent truck hijackings remain frequent."
+  },
+  {
+   "title": "'Brutally crushed': Trump's popularity with GOP slides as Democrats prepare for new Congress",
+   "url": "https://www.msn.com/en-us/news/other/brutally-crushed-trump-s-popularity-with-gop-slides-as-democrats-prepare-for-new-congress/vi-AA2jZbMB",
+   "publisher": "MS NOW on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "repealing trump’s tariffs and addressing the cost of living.",
+   "note": "House Democrats outline early legislative priorities including healthcare subsidies, cost of living measures, and tariff reversals."
+  },
+  {
+   "title": "He Restored a 1981 Camaro Z28. Here’s How Much It Cost: “I’m Not Going To Get Much For It”",
+   "url": "https://guessingheadlights.com/he-restored-a-1981-camaro-z28-heres-how-much-it-cost-im-not-going-to-get-much-for-it/",
+   "publisher": "guessingheadlights.com",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "I like to make a profit on every car I build",
+   "note": "A car restorer breaks down the costs and modest profit expectations from rebuilding a vintage 1981 Camaro Z28."
+  },
+  {
+   "title": "NFL playoff picture: How the Panthers can clinch the NFC South in Week 15",
+   "url": "https://www.msn.com/en-us/sports/football/nfl-playoff-picture-how-the-panthers-can-clinch-the-nfc-south-in-week-15/ar-AA2jZUBV",
+   "publisher": "SB Nation on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "The Panthers can clinch the NFC South in Week 15.",
+   "note": "An overview of NFL playoff qualification scenarios detailing how the Carolina Panthers could clinch the NFC South division."
+  },
+  {
+   "title": "This is a house of cards: Experts say the US health care system is not prepared for a major calamity",
+   "url": "https://www.msn.com/en-us/news/other/this-is-a-house-of-cards-experts-say-the-us-health-care-system-is-not-prepared-for-a-major-calamity/ar-AA2jXG9d",
+   "publisher": "CNN on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "US health care system is not prepared for a major calamity",
+   "note": "Officials and healthcare experts find the US medical system unprepared to handle large surges of casualties from potential military conflicts."
+  },
+  {
+   "title": "Bengals announce inactives ahead of Week 15 showdown vs Panthers",
+   "url": "https://www.msn.com/en-us/sports/football/bengals-announce-inactives-ahead-of-week-15-showdown-vs-panthers/ar-AA2jZjgS",
+   "publisher": "Sports Illustrated on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Cincinnati Bengals Announce Inactives Ahead of Week 15 Showdown vs Panthers.",
+   "note": "The Cincinnati Bengals publish their list of inactive players before their Week 15 matchup against Carolina."
+  },
+  {
+   "title": "We’ve Found Some Serious Super Sunday Savings on Apple, Samsung, Keurig, HP and Much More",
+   "url": "https://www.cnet.com/news-live/live-amazon-super-sunday-deals/",
+   "publisher": "CNET",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "We're live-tracking all the best deals in Amazon's Super Sunday sale",
+   "note": "CNET compiles consumer holiday discounts across major electronics brands during an Amazon Super Sunday retail promotion."
+  },
+  {
+   "title": "A Congressman’s Family Bought Akamai Stock Weeks Before the Cyber Rally",
+   "url": "https://247wallst.com/investing/2026/12/20/a-congressmans-family-bought-akamai-stock-weeks-before-the-cyber-rally/",
+   "publisher": "24/7 Wall St.",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "quietly bought Akamai weeks before cybersecurity stocks surged",
+   "note": "Public disclosures reveal a congressional family partnership purchased stock in Akamai shortly before a rally in cybersecurity shares."
+  },
+  {
+   "title": "Carney says he will work through Christmas to secure US tariff relief",
+   "url": "https://www.msn.com/en-ca/news/other/carney-says-he-will-work-through-christmas-to-secure-us-tariff-relief/ar-AA2jZxfq",
+   "publisher": "#Investing on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "secure US tariff relief",
+   "note": "Mark Carney states he will continue negotiations over the holidays to obtain tariff relief from the United States."
+  },
+  {
+   "title": "Delivery driver gifted THOUSANDS after viral Christmas carol",
+   "url": "https://www.foxnews.com/video/6409956779112",
+   "publisher": "Fox News",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Delivery driver Amos Jackson was surprised with a gift from the Dunn family",
+   "note": "A delivery driver receives thousands of dollars in gifts from the community after a doorbell video of his singing goes viral."
+  },
+  {
+   "title": "India Post Expands Public Services as Letter Volumes Shrink in Andhra Pradesh",
+   "url": "https://urbanacres.in/india-post-expands-public-se-ua6aaa7b4a90f049fa/",
+   "publisher": "Urban Acres",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "India Post services in Andhra Pradesh now cover Aadhaar, passports and exports",
+   "note": "India Post in Andhra Pradesh expands citizen services into passports and identity verification as traditional mail volumes decline."
+  },
+  {
+   "title": "Paramedics use cars and drones to rush lifesaving blood to crash scenes",
+   "url": "https://apnews.com/article/prehospital-blood-transfusions-drones-hospital-crash-e0524d52420149ddb462eb7ad3ac86a5",
+   "publisher": "Associated Press News",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "delivery drones in Florida, paramedics are finding faster ways to bring lifesaving blood",
+   "note": "Paramedics in Florida and Kansas deploy drones and specialized refrigerated vehicles to deliver blood supplies to accident scenes."
+  },
+  {
+   "title": "Bundle your Sam’s Club and Walmart+ memberships for free delivery, streaming services, and more",
+   "url": "https://www.zdnet.com/home-and-office/walmart-plus-sams-club-membership-bundle-deal/",
+   "publisher": "ZDNET",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Bundle your Sam’s Club and Walmart+ memberships for free delivery",
+   "note": "Bundled membership promotions stimulate higher retail delivery orders, bolstering last-mile parcel volumes and contractor fleet demand."
+  },
+  {
+   "title": "Southern California Companies Are Tariff-Proofing Supply Chains With Flexible Sourcing and Pricing",
+   "url": "https://www.latimes.com/b2b/consumer-goods-retail/story/2026-12-20/tariff-proof-supply-chain-southern-california",
+   "publisher": "Los Angeles Times",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "cutting tariff exposure with diversified suppliers, bonded warehouses and smarter pricing.",
+   "note": "Context only. Regional warehousing adjustments to tariffs do not currently indicate significant shifts for last-mile delivery insurance."
+  },
+  {
+   "title": "Ted Cruz’s college sports overhaul clears Congress, heads to Trump’s desk",
+   "url": "https://www.texastribune.org/2026/12/20/texas-ted-cruz-college-sports-bill-protect-college-sports-act-passes-congress/",
+   "publisher": "The Texas Tribune",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "sweeping legislation caps athlete pay and transfers",
+   "note": "Federal legislation overhauling college athlete compensation, transfer limits, and antitrust regulations passes Congress."
+  },
+  {
+   "title": "These Are The Top Simpsons Holiday Episodes According To Fans",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/top-simpsons-holiday-episodes-according-053500750.html",
+   "publisher": "Yahoo",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "These Are The Top Simpsons Holiday Episodes According To Fans",
+   "note": "A retrospective rankings list highlights fan-favorite holiday and Christmas episodes from The Simpsons animated television series."
+  },
+  {
+   "title": "The best last-minute deals on Pokémon: 30th Celebration, Mega Forces Tins, Ascended Heroes, Lego, and more",
+   "url": "https://mashable.com/life/best-last-minute-christmas-amazon-super-sunday-pokemon-deals-2026-clone",
+   "publisher": "Mashable",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "best last-minute deals on Pokémon",
+   "note": "Mashable highlights holiday retail deals and discounted pricing on Pokémon trading cards, collectible tins, and Lego sets."
+  },
+  {
+   "title": "2 suspected tuberculosis cases reported at Appleton Detention Facility",
+   "url": "https://kstp.com/kstp-news/top-news/2-suspected-tuberculosis-cases-reported-at-appleton-detention-facility/",
+   "publisher": "KSTP",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "2 suspected tuberculosis cases reported at Appleton Detention Facility",
+   "note": "Officials report two suspected cases of tuberculosis among detainees held at the Appleton ICE detention facility."
+  },
+  {
+   "title": "Retailers switch to alternative delivery options after Bpost's collapse",
+   "url": "https://www.brusselstimes.com/2458460/retailers-switch-to-alternative-delivery-options-after-bposts-collapse",
+   "publisher": "The Brussels Times",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Retailers switch to alternative delivery options after Bpost's collapse",
+   "note": "Belgian e-commerce merchants shift to alternative parcel carriers after technical failures and label-generation disruptions shut down Bpost services."
+  },
+  {
+   "title": "Wisconsin Badgers Get Huge Jalen Brown News",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/wisconsin-badgers-huge-jalen-brown-215001762.html",
+   "publisher": "Yahoo Sports",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Wisconsin Badgers Get Huge Jalen Brown News",
+   "note": "Sports report covering collegiate recruitment developments for the Wisconsin Badgers football team involving prospect Jalen Brown."
+  },
+  {
+   "title": "3 Key Insights Investors Should Know About FF EAI Robotics Ecosystem Stock",
+   "url": "https://www.fool.com/earnings/takeaways/2026/12/19/3-key-insights-investors-should-know-about-ff-eai-robotics-ecosystem-stock/",
+   "publisher": "The Motley Fool",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Software licensing, not hardware, is the long-term monetization bet",
+   "note": "An analysis of FF EAI Robotics Ecosystem stock discusses software licensing monetization versus hardware commercialization."
+  },
+  {
+   "title": "Forget 'The Boys,' Netflix's 6-Episode Superhero Thriller Is Officially Returning for Season 2",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/forget-boys-netflixs-6-episode-202712536.html",
+   "publisher": "Yahoo",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "As Timothée Chalamet took the “Saturday Night Live” stage",
+   "note": "Entertainment news discussing a Netflix superhero series and a Saturday Night Live appearance."
+  },
+  {
+   "title": "A Deep Dive Into Iowa QB Hank Brown’s Fiancée & Their Relationship",
+   "url": "https://www.tvinsider.com/swooon/1344465/hank-brown-wife-brooke-walden-relationship-details/",
+   "publisher": "TV Insider",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Brown transferred to Iowa in 2025 and became the starting QB this football season.",
+   "note": "A lifestyle article covering college football quarterback Hank Brown's engagement and relationship."
+  },
+  {
+   "title": "Middle East and Africa Mobile Homes Market Forecast to Grow from $490 Million (2026) to $780 Million by 2031, Profiling Red Sea International, TSSC Group, DuBox & 17 Other Key ...",
+   "url": "https://markets.businessinsider.com/news-release/2026/12/18/3424604/28124/en/middle-east-and-africa-mobile-homes-market-forecast-to-grow-from-490-million-2026-to-780-million-by-2031-profiling-red-sea-international-tssc-group-dubox-17-other-key-players-5z1eci",
+   "publisher": "Markets Insider",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Middle East and Africa Mobile Homes - Market Share Analysis, Industry Trends & Statistics, Growth Forecasts (2026-2031)",
+   "note": "A market forecast examines the mobile homes industry across the Middle East and Africa through 2031."
+  },
+  {
+   "title": "El falso mito de la cosmética en pieles reactivas según una experta: lo que de verdad funciona para calmar rojeces y tratar arrugas",
+   "url": "https://www.hola.com/belleza/20261218938794/falso-mito-cosmetica-pieles-reactivas-rojeces-arrugas/",
+   "publisher": "HOLA.com",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Descubrimos cómo la biotecnología, los péptidos y los activos botánicos de alta tolerancia",
+   "note": "A Spanish-language cosmetics article details anti-aging skincare treatments and peptide biotechnology for sensitive skin."
+  },
+  {
+   "title": "Market open: ASX set to end the week in a positive mood",
+   "url": "https://www.msn.com/en-au/news/other/market-open-asx-set-to-end-the-week-in-a-positive-mood/ar-AA2jOoai",
+   "publisher": "HotCopper on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "The ASX is tipped for a firmer start today following Wall Street’s strong technology-led recovery.",
+   "note": "A financial report covers the opening trends of the Australian stock exchange following Wall Street technology gains."
+  },
+  {
+   "title": "GM社長にテスラ出身幹部 バーラCEOの後継候補か",
+   "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021140933.shtml",
+   "publisher": "神戸新聞",
+   "lane": "irrelevant",
+   "event_type": "leadership",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "米自動車大手ゼネラル・モーターズ（ＧＭ）は１５日、マーク・ロイス社長の後任に製品開発担当のスターリング・アンダーソン上級副社長を起用すると発表した。",
+   "note": "General Motors announced former Tesla executive Sterling Anderson will succeed Mark Reuss as president in January 2027."
+  },
+  {
+   "title": "15 exceptional British crime series to watch over the holidays",
+   "url": "https://www.latimes.com/entertainment-arts/list/best-british-crime-series-tv-what-to-watch-holidays",
+   "publisher": "Los Angeles Times",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Here are 15 great series to watch.",
+   "note": "A television guide recommends fifteen British crime drama series to watch over the holiday season."
+  },
+  {
+   "title": "Morningstar anbefaler nu køb af C25-gigant: Ser potentiale på knap 30 pct.",
+   "url": "https://www.euroinvestor.dk/nyheder/morningstar-anbefaler-nu-koeb-af-c25-gigant-ser-potentiale-paa-knap-30-pct",
+   "publisher": "Euroinvestor",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Analysehuset Morningstar mener, at der er mere at komme efter i den danske vindmøllegigant Vestas.",
+   "note": "Morningstar upgraded Danish wind turbine manufacturer Vestas to a buy recommendation with thirty percent upside potential."
+  }
+ ],
+ "digest": "- New York City is regulating Amazon delivery operations regarding operating models and worker protections, which could alter urban delivery fleet structures and risk profiles for telematics underwriting [3"
+}
