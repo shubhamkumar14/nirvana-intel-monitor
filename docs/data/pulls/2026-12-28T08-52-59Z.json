@@ -1,0 +1,1349 @@
+{
+ "run_id": "2026-12-28T08-52-59Z",
+ "run_url": "https://github.com/shubhamkumar14/nirvana-intel-monitor/actions/runs/52260558463",
+ "trigger": "schedule",
+ "repo": "shubhamkumar14/nirvana-intel-monitor",
+ "date": "2026-12-28",
+ "started": "2026-12-28T08:52:59Z",
+ "duration_s": 335.6,
+ "baseline": false,
+ "previous_run": "2026-12-27T18-35-54Z",
+ "previous_started": "2026-12-27T18:35:54Z",
+ "classifier": "llm",
+ "model": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+ "counts": {
+  "raw": 390,
+  "unique": 359,
+  "known_skipped": 313,
+  "attached_existing": 3,
+  "prefiltered_out": 16,
+  "too_old": 0,
+  "deferred": 0,
+  "classified": 27,
+  "irrelevant": 21,
+  "quarantined": 0,
+  "new_events": 6,
+  "updated_events": 3,
+  "late_discoveries": 0,
+  "classifier_errors": 0,
+  "new_source_baseline": 0
+ },
+ "evals": {
+  "source_success_rate": 0.958,
+  "verification_pass_rate": 1.0,
+  "date_coverage": 1.0,
+  "median_age_days_new": 0.6499999999999999,
+  "dedup_ratio": 0.925,
+  "relevance_rate": 0.222
+ },
+ "health": [
+  {
+   "source_id": "insurancejournal",
+   "name": "Insurance Journal",
+   "kind": "rss",
+   "status": "ok",
+   "items": 30,
+   "error": null,
+   "ms": 516
+  },
+  {
+   "source_id": "carriermanagement",
+   "name": "Carrier Management",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 514
+  },
+  {
+   "source_id": "supplychaindive",
+   "name": "Supply Chain Dive",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 217
+  },
+  {
+   "source_id": "freightwaves",
+   "name": "FreightWaves",
+   "kind": "rss",
+   "status": "ok",
+   "items": 56,
+   "error": null,
+   "ms": 230
+  },
+  {
+   "source_id": "prn_insurance",
+   "name": "PR Newswire - Insurance",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 172
+  },
+  {
+   "source_id": "techcrunch",
+   "name": "TechCrunch",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 152
+  },
+  {
+   "source_id": "reinsurancenews",
+   "name": "Reinsurance News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 190
+  },
+  {
+   "source_id": "repairerdriven",
+   "name": "Repairer Driven News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 1030
+  },
+  {
+   "source_id": "artemis",
+   "name": "Artemis",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 298
+  },
+  {
+   "source_id": "bing:\"LEEO\" insurance OR \"Fairmatic\"",
+   "name": "Bing News: \"LEEO\" insurance OR \"Fairmatic\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 635
+  },
+  {
+   "source_id": "bing:Progressive \"commercial auto\"",
+   "name": "Bing News: Progressive \"commercial auto\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 177
+  },
+  {
+   "source_id": "bing:\"One80\" last mile delivery insurance",
+   "name": "Bing News: \"One80\" last mile delivery insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 6,
+   "error": null,
+   "ms": 208
+  },
+  {
+   "source_id": "bing:\"Specialty Program Group\" transportation",
+   "name": "Bing News: \"Specialty Program Group\" transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 188
+  },
+  {
+   "source_id": "bing:\"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "name": "Bing News: \"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 233
+  },
+  {
+   "source_id": "bing:\"HDVI\" insurance",
+   "name": "Bing News: \"HDVI\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 6,
+   "error": null,
+   "ms": 231
+  },
+  {
+   "source_id": "bing:\"Cover Whale\"",
+   "name": "Bing News: \"Cover Whale\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 228
+  },
+  {
+   "source_id": "bing:\"InShare\" insurance delivery",
+   "name": "Bing News: \"InShare\" insurance delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 216
+  },
+  {
+   "source_id": "bing:\"TrueNorth\" final mile insurance",
+   "name": "Bing News: \"TrueNorth\" final mile insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 3,
+   "error": null,
+   "ms": 236
+  },
+  {
+   "source_id": "bing:\"Asero\" insurance transportation",
+   "name": "Bing News: \"Asero\" insurance transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 3,
+   "error": null,
+   "ms": 204
+  },
+  {
+   "source_id": "bing:Amazon \"delivery service partner\" insurance",
+   "name": "Bing News: Amazon \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 3,
+   "error": null,
+   "ms": 208
+  },
+  {
+   "source_id": "bing:\"last-mile delivery\" insurance",
+   "name": "Bing News: \"last-mile delivery\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 204
+  },
+  {
+   "source_id": "bing:\"delivery fleet\" insurance launch",
+   "name": "Bing News: \"delivery fleet\" insurance launch",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 304
+  },
+  {
+   "source_id": "bing:\"delivery service partner\" insurance",
+   "name": "Bing News: \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 3,
+   "error": null,
+   "ms": 224
+  },
+  {
+   "source_id": "bing:gig delivery drivers \"commercial auto\" insurance",
+   "name": "Bing News: gig delivery drivers \"commercial auto\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 225
+  },
+  {
+   "source_id": "bing:insurtech \"commercial auto\" funding",
+   "name": "Bing News: insurtech \"commercial auto\" funding",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 262
+  },
+  {
+   "source_id": "bing:telematics insurance fleet MGA",
+   "name": "Bing News: telematics insurance fleet MGA",
+   "kind": "search",
+   "status": "ok",
+   "items": 7,
+   "error": null,
+   "ms": 221
+  },
+  {
+   "source_id": "bing:\"commercial auto\" insurance rates",
+   "name": "Bing News: \"commercial auto\" insurance rates",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 267
+  },
+  {
+   "source_id": "bing:\"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "name": "Bing News: \"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 237
+  },
+  {
+   "source_id": "bing:\"tort reform\" trucking OR delivery",
+   "name": "Bing News: \"tort reform\" trucking OR delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 231
+  },
+  {
+   "source_id": "bing:Amazon DSP delivery contractors",
+   "name": "Bing News: Amazon DSP delivery contractors",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 258
+  },
+  {
+   "source_id": "bing:parcel delivery volumes",
+   "name": "Bing News: parcel delivery volumes",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 232
+  },
+  {
+   "source_id": "bing:\"commercial auto\" market outlook report",
+   "name": "Bing News: \"commercial auto\" market outlook report",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 211
+  },
+  {
+   "source_id": "bing:last-mile delivery market report",
+   "name": "Bing News: last-mile delivery market report",
+   "kind": "search",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 227
+  },
+  {
+   "source_id": "bing:tariffs freight trucking costs",
+   "name": "Bing News: tariffs freight trucking costs",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 243
+  },
+  {
+   "source_id": "bing:FMCSA insurance minimum",
+   "name": "Bing News: FMCSA insurance minimum",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 233
+  },
+  {
+   "source_id": "bing:delivery driver independent contractor law",
+   "name": "Bing News: delivery driver independent contractor law",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 229
+  },
+  {
+   "source_id": "fedreg:motor carrier insurance",
+   "name": "Federal Register: motor carrier insurance",
+   "kind": "api",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 292
+  },
+  {
+   "source_id": "fedreg:financial responsibility motor carriers",
+   "name": "Federal Register: financial responsibility motor carriers",
+   "kind": "api",
+   "status": "ok",
+   "items": 5,
+   "error": null,
+   "ms": 277
+  },
+  {
+   "source_id": "fedreg:FMCSA delivery",
+   "name": "Federal Register: FMCSA delivery",
+   "kind": "api",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 249
+  },
+  {
+   "source_id": "sec:\"last-mile delivery\" \"commercial auto\"",
+   "name": "SEC EDGAR: \"last-mile delivery\" \"commercial auto\"",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "sec:\"delivery service partners\" insurance",
+   "name": "SEC EDGAR: \"delivery service partners\" insurance",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "page:one80_lastmile",
+   "name": "Page watch: One80 Last Mile Delivery program",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 2105
+  },
+  {
+   "source_id": "page:progressive_proview",
+   "name": "Page watch: Progressive Snapshot ProView",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 773
+  },
+  {
+   "source_id": "page:bbrown_lastmile",
+   "name": "Page watch: Brown & Brown last/final-mile page",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 211
+  },
+  {
+   "source_id": "page:truenorth_finalmile",
+   "name": "Page watch: TrueNorth Final Mile",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 850
+  },
+  {
+   "source_id": "page:asero_transport",
+   "name": "Page watch: Asero Transportation programs",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 270
+  },
+  {
+   "source_id": "page:marsh_dsp",
+   "name": "Page watch: Marsh Amazon DSP insurance",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 858
+  },
+  {
+   "source_id": "page:inshare_geotab",
+   "name": "Page watch: InShare on Geotab Marketplace",
+   "kind": "page",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 2176
+  }
+ ],
+ "llm_usage": {
+  "input_tokens": 5476,
+  "output_tokens": 3873,
+  "calls": 3,
+  "errors": 0,
+  "provider": "gemini",
+  "by_model": {
+   "gemini-flash-lite-latest": 3
+  },
+  "model_fallbacks": [
+   "gemini-flash-latest -> gemini-flash-lite-latest",
+   "gemini-flash-latest -> gemini-flash-lite-latest",
+   "gemini-flash-latest -> gemini-flash-lite-latest"
+  ]
+ },
+ "llm_errors": [],
+ "new": [
+  {
+   "id": "ev_92aa9c1c1210",
+   "title": "How Small Businesses Can Budget for Hidden Freight and Shipping Costs",
+   "url": "https://bnonews.com/index.php/2026/12/how-small-businesses-can-budget-for-hidden-freight-and-shipping-costs/",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 3,
+   "last_mile_fit": 0.8,
+   "summary": "Small businesses spend heavily on shipping with a large percentage going to unbudgeted accessorial fees and surcharges.",
+   "evidence_quote": "more than 36 percent of the total costs go toward unbudgeted surcharges and accessorial fees",
+   "companies": [],
+   "implication": "High auxiliary shipping costs pressure fleet operator margins, emphasizing the need for predictable commercial auto insurance pricing.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-27T16:00:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-28T08:52:59Z",
+   "first_run": "2026-12-28T08-52-59Z",
+   "last_seen": "2026-12-28T08:52:59Z",
+   "last_updated_run": "2026-12-28T08-52-59Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "92aa9c1c1210"
+   ],
+   "sources": [
+    {
+     "url": "https://bnonews.com/index.php/2026/12/how-small-businesses-can-budget-for-hidden-freight-and-shipping-costs/",
+     "publisher": "BNO News",
+     "publisher_key": "bno news",
+     "published": "2026-12-27T16:00:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "parcel delivery volumes"
+    }
+   ],
+   "best_tier": 3,
+   "score": 63.5,
+   "age_days": 0.7,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.93,
+    "last_mile_fit": 0.8
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_09bcc7440b60",
+   "title": "FedEx Stock Has Gained About Twice as Much as UPS Stock in 2026. Here's the One I Think Looks Better for 2027.",
+   "url": "https://www.fool.com/investing/2026/12/27/fedex-stock-has-gained-about-twice-as-much-as-ups-stock-in-2026-here-s-the-one-i-think-looks-better-for-2027/",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 3,
+   "last_mile_fit": 0.7,
+   "summary": "Financial comparison of FedEx and UPS performance in operating profit and revenue metrics for 2026.",
+   "evidence_quote": "FedEx Stock Has Gained About Twice as Much as UPS Stock in 2026",
+   "companies": [
+    "FedEx",
+    "UPS"
+   ],
+   "implication": "Monitor major parcel carrier financial health as an indicator of delivery fleet volumes and capacity expansion.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-27T19:12:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-28T08:52:59Z",
+   "first_run": "2026-12-28T08-52-59Z",
+   "last_seen": "2026-12-28T08:52:59Z",
+   "last_updated_run": "2026-12-28T08-52-59Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "09bcc7440b60"
+   ],
+   "sources": [
+    {
+     "url": "https://www.fool.com/investing/2026/12/27/fedex-stock-has-gained-about-twice-as-much-as-ups-stock-in-2026-here-s-the-one-i-think-looks-better-for-2027/",
+     "publisher": "The Motley Fool",
+     "publisher_key": "the motley fool",
+     "published": "2026-12-27T19:12:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    }
+   ],
+   "best_tier": 3,
+   "score": 62.7,
+   "age_days": 0.6,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.95,
+    "last_mile_fit": 0.7
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_10a9003d77ca",
+   "title": "Global shipping banks on resilience",
+   "url": "https://www.thehindubusinessline.com/economy/logistics/global-shipping-banks-on-resilience/article71862333.ece",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 2,
+   "last_mile_fit": 0.2,
+   "summary": "Global shipping markets face cost pressures from geopolitical tensions and tariffs.",
+   "evidence_quote": "Global shipping faces renewed shocks as geopolitics and tariffs push freight rates higher",
+   "companies": [],
+   "implication": "Context only.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-27T22:45:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-28T08:52:59Z",
+   "first_run": "2026-12-28T08-52-59Z",
+   "last_seen": "2026-12-28T08:52:59Z",
+   "last_updated_run": "2026-12-28T08-52-59Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "10a9003d77ca"
+   ],
+   "sources": [
+    {
+     "url": "https://www.thehindubusinessline.com/economy/logistics/global-shipping-banks-on-resilience/article71862333.ece",
+     "publisher": "The Hindu BusinessLine",
+     "publisher_key": "the hindu businessline",
+     "published": "2026-12-27T22:45:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "tariffs freight trucking costs"
+    }
+   ],
+   "best_tier": 3,
+   "score": 49.9,
+   "age_days": 0.4,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.96,
+    "last_mile_fit": 0.2
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_0ef61e5b83d2",
+   "title": "The GEICO Camel Is Back. For Berkshire Investors, It's a Cost Line.",
+   "url": "https://www.ainvest.com/news/the-geico-camel-is-back-for-berkshire-investors-its-a-cost-line-2612/",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.1,
+   "summary": "GEICO reported an increase in its expense ratio driven by rising commissions and advertising costs.",
+   "evidence_quote": "GEICO's expense ratio rose 2.5 points this year",
+   "companies": [
+    "GEICO"
+   ],
+   "implication": "Context only.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-28T00:48:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-28T08:52:59Z",
+   "first_run": "2026-12-28T08-52-59Z",
+   "last_seen": "2026-12-28T08:52:59Z",
+   "last_updated_run": "2026-12-28T08-52-59Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "competitor_move",
+   "fingerprints": [
+    "0ef61e5b83d2"
+   ],
+   "sources": [
+    {
+     "url": "https://www.ainvest.com/news/the-geico-camel-is-back-for-berkshire-investors-its-a-cost-line-2612/",
+     "publisher": "ainvest",
+     "publisher_key": "ainvest",
+     "published": "2026-12-28T00:48:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "Progressive \"commercial auto\""
+    }
+   ],
+   "best_tier": 3,
+   "score": 47.0,
+   "age_days": 0.3,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.4,
+    "tier": 3,
+    "recency": 0.97,
+    "last_mile_fit": 0.1
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_20748898f2ea",
+   "title": "Allied Trust and Corebridge deals clear final approvals",
+   "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/allied-trust-and-corebridge-deals-clear-final-approvals-601787.aspx",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.0,
+   "summary": "Allied Trust Insurance and Corebridge deals cleared final regulatory approvals from the Texas Department of Insurance.",
+   "evidence_quote": "Allied Trust and Corebridge deals clear final approvals",
+   "companies": [
+    "Allied Trust Insurance Co.",
+    "Porch Insurance Reciprocal Exchange"
+   ],
+   "implication": "Context only regarding M&A activity in property-casualty insurance.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-21T23:28:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-28T08:52:59Z",
+   "first_run": "2026-12-28T08-52-59Z",
+   "last_seen": "2026-12-28T08:52:59Z",
+   "last_updated_run": "2026-12-28T08-52-59Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "competitor_move",
+   "fingerprints": [
+    "20748898f2ea"
+   ],
+   "sources": [
+    {
+     "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/allied-trust-and-corebridge-deals-clear-final-approvals-601787.aspx",
+     "publisher": "Insurance Business America",
+     "publisher_key": "insurance business america",
+     "published": "2026-12-21T23:28:00Z",
+     "tier": 2,
+     "source_id": "bing_news",
+     "query": "\"TrueNorth\" final mile insurance"
+    }
+   ],
+   "best_tier": 2,
+   "score": 43.2,
+   "age_days": 6.4,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.4,
+    "tier": 2,
+    "recency": 0.53,
+    "last_mile_fit": 0.0
+   },
+   "verification": "Reported",
+   "confidence": "Medium",
+   "confidence_reason": "trade press, single source"
+  },
+  {
+   "id": "ev_0b6829d0ec92",
+   "title": "Illinois watchdog warns households could cover $2 billion gap in data center hookup costs",
+   "url": "https://www.thecooldown.com/green-tech/illinois-data-center-hookup-costs-households/",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 1,
+   "last_mile_fit": 0.0,
+   "summary": "Utility cost allocation warnings regarding data center hookup expenses in Illinois.",
+   "evidence_quote": "Illinois watchdog warns households could cover $2 billion gap in data center hookup costs",
+   "companies": [],
+   "implication": "Context only.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-27T16:00:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-28T08:52:59Z",
+   "first_run": "2026-12-28T08-52-59Z",
+   "last_seen": "2026-12-28T08:52:59Z",
+   "last_updated_run": "2026-12-28T08-52-59Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "0b6829d0ec92"
+   ],
+   "sources": [
+    {
+     "url": "https://www.thecooldown.com/green-tech/illinois-data-center-hookup-costs-households/",
+     "publisher": "The Cool Down",
+     "publisher_key": "the cool down",
+     "published": "2026-12-27T16:00:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    }
+   ],
+   "best_tier": 3,
+   "score": 39.5,
+   "age_days": 0.7,
+   "score_parts": {
+    "materiality": 1,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.93,
+    "last_mile_fit": 0.0
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  }
+ ],
+ "updated": [
+  {
+   "id": "ev_f5d3ddb50a82",
+   "title": "Beinsure Reports US Property Catastrophe Reinsurance Rate Cuts of Up to 25%",
+   "url": "https://www.jsonline.com/press-release/story/282937/beinsure-reports-us-property-catastrophe-reinsurance-rate-cuts-of-up-to-25/",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 3,
+   "last_mile_fit": 0.5,
+   "summary": "Beinsure reports US property catastrophe reinsurance rates fell up to 25%, while noting commercial auto trends.",
+   "evidence_quote": "Beinsure Reports US Property Catastrophe Reinsurance Rate Cuts of Up to 25%",
+   "companies": [],
+   "implication": "Broader reinsurance market relief may indirectly stabilize commercial auto capacity, though commercial auto severity remains under pressure.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-27T05:49:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-27T18:35:54Z",
+   "first_run": "2026-12-27T18-35-54Z",
+   "last_seen": "2026-12-28T08:52:59Z",
+   "last_updated_run": "2026-12-28T08-52-59Z",
+   "update_note": "New corroborating source: Detroit Free Press",
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "f5d3ddb50a82"
+   ],
+   "sources": [
+    {
+     "url": "https://www.jsonline.com/press-release/story/282937/beinsure-reports-us-property-catastrophe-reinsurance-rate-cuts-of-up-to-25/",
+     "publisher": "Milwaukee Journal Sentinel",
+     "publisher_key": "milwaukee journal sentinel",
+     "published": "2026-12-27T05:49:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"commercial auto\" insurance rates"
+    },
+    {
+     "url": "https://www.freep.com/press-release/story/286169/beinsure-reports-us-property-catastrophe-reinsurance-rate-cuts-of-up-to-25/",
+     "publisher": "Detroit Free Press",
+     "publisher_key": "detroit free press",
+     "published": "2026-12-27T05:54:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"commercial auto\" insurance rates"
+    }
+   ],
+   "best_tier": 3,
+   "score": 62.9,
+   "age_days": 1.1,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.89,
+    "last_mile_fit": 0.5
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "general news, 2 independent publishers"
+  },
+  {
+   "id": "ev_f94a92833ee2",
+   "title": "Azuga Joins AVANT to Bring Connected Fleet Solutions to Trusted Advisors",
+   "url": "https://www.tmcnet.com/usubmit/2026/12/21/10499015.htm",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 3,
+   "last_mile_fit": 0.4,
+   "summary": "Azuga partnered with technology solutions distributor AVANT to distribute its connected fleet and telematics solutions to business advisors.",
+   "evidence_quote": "Azuga, a Bridgestone company and provider of connected fleet solutions, today announced a partnership with AVANT",
+   "companies": [
+    "Azuga",
+    "Bridgestone",
+    "AVANT"
+   ],
+   "implication": "Azuga expands distribution of telematics hardware to commercial fleets, potentially providing Nirvana integration opportunities or competitive tracking in fleet monitoring.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-20T16:00:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-21T21:51:13Z",
+   "first_run": "2026-12-21T21-51-13Z",
+   "last_seen": "2026-12-28T08:52:59Z",
+   "last_updated_run": "2026-12-28T08-52-59Z",
+   "update_note": "New corroborating source: Morningstar",
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "discovery",
+   "fingerprints": [
+    "f94a92833ee2"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tmcnet.com/usubmit/2026/12/21/10499015.htm",
+     "publisher": "TMCnet",
+     "publisher_key": "tmcnet",
+     "published": "2026-12-20T16:00:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "telematics insurance fleet MGA"
+    },
+    {
+     "url": "https://www.morningstar.com/news/business-wire/20261221784232/azuga-joins-avant-to-bring-connected-fleet-solutions-to-trusted-advisors",
+     "publisher": "Morningstar",
+     "publisher_key": "morningstar",
+     "published": "2026-12-21T01:02:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "telematics insurance fleet MGA"
+    }
+   ],
+   "best_tier": 3,
+   "score": 53.5,
+   "age_days": 7.7,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.4,
+    "tier": 3,
+    "recency": 0.47,
+    "last_mile_fit": 0.4
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "general news, 2 independent publishers"
+  },
+  {
+   "id": "ev_554f2580db98",
+   "title": "Tesla Delivers First Cybercab to Private Customer Amid US Scrutiny",
+   "url": "https://www.usnews.com/news/top-news/articles/2026-12-23/tesla-delivers-first-cybercab-to-private-customer-amid-us-scrutiny",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.2,
+   "summary": "Tesla delivered its first Cybercab to a private customer amid US regulatory scrutiny.",
+   "evidence_quote": "Tesla Delivers First Cybercab to Private Customer Amid US Scrutiny",
+   "companies": [
+    "Tesla"
+   ],
+   "implication": "Context only",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-23T05:07:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-23T19:42:42Z",
+   "first_run": "2026-12-23T19-42-42Z",
+   "last_seen": "2026-12-28T08:52:59Z",
+   "last_updated_run": "2026-12-28T08-52-59Z",
+   "update_note": "New corroborating source: Insurance Journal",
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "554f2580db98"
+   ],
+   "sources": [
+    {
+     "url": "https://www.usnews.com/news/top-news/articles/2026-12-23/tesla-delivers-first-cybercab-to-private-customer-amid-us-scrutiny",
+     "publisher": "U.S. News & World Report",
+     "publisher_key": "u.s. news & world report",
+     "published": "2026-12-23T05:07:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    },
+    {
+     "url": "https://www.insurancejournal.com/news/national/2026/12/28/897069.htm",
+     "publisher": "Insurance Journal",
+     "publisher_key": "insurance journal",
+     "published": "2026-12-28T06:00:17Z",
+     "tier": 2,
+     "source_id": "insurancejournal",
+     "query": null
+    }
+   ],
+   "best_tier": 2,
+   "score": 51.3,
+   "age_days": 5.2,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 2,
+    "recency": 0.6,
+    "last_mile_fit": 0.2
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "trade press, 2 independent publishers"
+  }
+ ],
+ "late_discoveries": [],
+ "quarantine": [],
+ "decisions": [
+  {
+   "title": "The GEICO Camel Is Back. For Berkshire Investors, It's a Cost Line.",
+   "url": "https://www.ainvest.com/news/the-geico-camel-is-back-for-berkshire-investors-its-a-cost-line-2612/",
+   "publisher": "ainvest",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "GEICO's expense ratio rose 2.5 points this year",
+   "note": "Context only."
+  },
+  {
+   "title": "Brown still sees the upside in struggling backup center James Wiseman",
+   "url": "https://www.msn.com/en-us/news/other/brown-still-sees-the-upside-in-struggling-backup-center-james-wiseman/ar-AA2ksiM8",
+   "publisher": "HoopsHype on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Brown still sees the upside in struggling backup center James Wiseman",
+   "note": "A basketball commentary piece discussing player James Wiseman."
+  },
+  {
+   "title": "Swiggy Rider Balances Physics Degree With Deliveries, Earns Praise Online",
+   "url": "https://www.ndtv.com/offbeat/swiggy-rider-balances-physics-degree-with-deliveries-earns-praise-online-12520899",
+   "publisher": "NDTV",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Swiggy Rider Balances Physics Degree With Deliveries",
+   "note": "A delivery rider in Mumbai balances his physics degree studies with delivery work."
+  },
+  {
+   "title": "Top 10 Best Same-Day Delivery Services in India in 2027",
+   "url": "https://www.inventiva.co.in/trends/top-10-best-same-day-delivery-services-in-india-in-2027/",
+   "publisher": "Inventiva",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Top 10 Best Same-Day Delivery Services in India in 2027",
+   "note": "An overview of delivery services in India highlighting technology platforms for real-time tracking."
+  },
+  {
+   "title": "Yoest: Private equity buying emergency services",
+   "url": "https://www.bostonherald.com/2026/12/28/yoest-private-equity-buying-emergency-services/",
+   "publisher": "Boston Herald",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Private equity buying emergency services",
+   "note": "An opinion piece on private equity investment in emergency services."
+  },
+  {
+   "title": "83 percent runs in boundaries: Sooryavanshi turns T20 batting into six-hitting hunt",
+   "url": "https://www.msn.com/en-ca/news/other/83-percent-runs-in-boundaries-sooryavanshi-turns-t20-batting-into-six-hitting-hunt/ar-AA2ksdpw",
+   "publisher": "India Today on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Sooryavanshi turns T20 batting into six-hitting hunt",
+   "note": "Cricket match reporting on a player's batting performance."
+  },
+  {
+   "title": "Top 10 Best Route Optimisation Software in India in 2027",
+   "url": "https://www.inventiva.co.in/trends/top-10-best-route-optimisation-software-in-india-in-2027/",
+   "publisher": "Inventiva",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Top 10 Best Route Optimisation Software in India in 2027",
+   "note": "A review of route optimization software companies operating in India."
+  },
+  {
+   "title": "Global shipping banks on resilience",
+   "url": "https://www.thehindubusinessline.com/economy/logistics/global-shipping-banks-on-resilience/article71862333.ece",
+   "publisher": "The Hindu BusinessLine",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Global shipping faces renewed shocks as geopolitics and tariffs push freight rates higher",
+   "note": "Context only."
+  },
+  {
+   "title": "'If it's in the slot, you have to hit it': Vaibhav Sooryavanshi explains fearless approach",
+   "url": "https://sports.yahoo.com/cricket/articles/slot-hit-vaibhav-sooryavanshi-explains-064100941.html",
+   "publisher": "Yahoo Sports",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Vaibhav Sooryavanshi scored 66 from 25 balls",
+   "note": "Post-match interview comments from a cricket player."
+  },
+  {
+   "title": "Trump says US has a 'chance to free Cuba' as concerned Caribbean nations offer to mediate",
+   "url": "https://www.msn.com/en-us/news/other/caribbean-bloc-offers-to-mediate-warns-of-serious-impact-from-possible-us-action-in-cuba/ar-AA2kqpYx",
+   "publisher": "CNN on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Caribbean nations fearful of US military action on Cuba have offered to mediate",
+   "note": "Political news regarding diplomatic tensions involving Cuba and the US."
+  },
+  {
+   "title": "Can't-Miss Play: Montaric Brown's second INT of the night comes at critical moment in fourth quarter",
+   "url": "https://www.nfl.com/videos/can-t-miss-play-montaric-brown-s-second-int-of-the-night-comes-at-critical-moment-in-fourth-quarter",
+   "publisher": "NFL",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Montaric Brown's second INT of the night comes at critical moment",
+   "note": "NFL game highlight coverage."
+  },
+  {
+   "title": "Travis Kelce likely facing fine for flipping off Nick Bosa in Week 16",
+   "url": "https://www.msn.com/en-us/sports/football/travis-kelce-likely-facing-fine-for-flipping-off-nick-bosa-in-week-16/ar-AA2kr0Fm",
+   "publisher": "Arrowhead Pride on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Travis Kelce likely facing fine for flipping off Nick Bosa",
+   "note": "NFL disciplinary news regarding player conduct."
+  },
+  {
+   "title": "FedEx Stock Has Gained About Twice as Much as UPS Stock in 2026. Here's the One I Think Looks Better for 2027.",
+   "url": "https://www.fool.com/investing/2026/12/27/fedex-stock-has-gained-about-twice-as-much-as-ups-stock-in-2026-here-s-the-one-i-think-looks-better-for-2027/",
+   "publisher": "The Motley Fool",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "FedEx Stock Has Gained About Twice as Much as UPS Stock in 2026",
+   "note": "Monitor major parcel carrier financial health as an indicator of delivery fleet volumes and capacity expansion."
+  },
+  {
+   "title": "Trump Says US Has Launched Strikes on Cuba's Drone and Missile Program",
+   "url": "https://www.usnews.com/news/world/articles/2026-12-28/trump-says-us-has-launched-strikes-on-cubas-drone-and-missile-program",
+   "publisher": "U.S. News & World Report",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "President Donald Trump says the U.S. has launched strikes to “eliminate\" Cuba's drone",
+   "note": "Reporting on US military strikes targeting drone and missile programs in Cuba."
+  },
+  {
+   "title": "Two Brothers Couldn’t Get Their Team Into the NBA — but a Deal on 10 Pages of Yellow Paper Reportedly Brought Them About $750M",
+   "url": "https://sports.yahoo.com/sports-business/articles/two-brothers-couldn-t-team-023733236.html",
+   "publisher": "Yahoo Sports",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "When the NBA absorbed four ABA teams in 1976, the Silna brothers were left out",
+   "note": "Historical business agreement details involving NBA and ABA team mergers."
+  },
+  {
+   "title": "Stowaway cat gives birth after 160-mile trip",
+   "url": "https://www.yahoo.com/lifestyle/pets-animals/articles/stowaway-cat-gives-birth-160-072616348.html",
+   "publisher": "Yahoo",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Stowaway cat gives birth after 160-mile trip",
+   "note": "A delivery van driver discovers a stowaway cat that gives birth after a long trip."
+  },
+  {
+   "title": "Cadeler Secures Significant Foundation Transport and Installation Contract With Undisclosed Client",
+   "url": "https://finance.yahoo.com/energy/articles/cadeler-secures-significant-foundation-transport-070000326.html",
+   "publisher": "Yahoo Finance",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Cadeler Secures Significant Foundation Transport and Installation Contract",
+   "note": "Cadeler secures an offshore wind installation contract in Europe."
+  },
+  {
+   "title": "Illinois watchdog warns households could cover $2 billion gap in data center hookup costs",
+   "url": "https://www.thecooldown.com/green-tech/illinois-data-center-hookup-costs-households/",
+   "publisher": "The Cool Down",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Illinois watchdog warns households could cover $2 billion gap in data center hookup costs",
+   "note": "Context only."
+  },
+  {
+   "title": "How Small Businesses Can Budget for Hidden Freight and Shipping Costs",
+   "url": "https://bnonews.com/index.php/2026/12/how-small-businesses-can-budget-for-hidden-freight-and-shipping-costs/",
+   "publisher": "BNO News",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "more than 36 percent of the total costs go toward unbudgeted surcharges and accessorial fees",
+   "note": "High auxiliary shipping costs pressure fleet operator margins, emphasizing the need for predictable commercial auto insurance pricing."
+  },
+  {
+   "title": "Strengthening Local Fulfillment Capabilities: VAYLO Partners with Pik Pak Logistics to Enhance Its Warehousing and Delivery Network in Australia",
+   "url": "https://www.financialcontent.com/article/firstpublisher-2026-12-28-strengthening-local-fulfillment-capabilities-vaylo-partners-with-pik-pak-logistics-to-enhance-its-warehousing-and-delivery-network-in-australia",
+   "publisher": "financialcontent",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "VAYLO Partners with Pik Pak Logistics to Enhance Its Warehousing and Delivery Network in Australia",
+   "note": "VAYLO partners with Pik Pak Logistics to enhance fulfillment and warehousing in Australia."
+  },
+  {
+   "title": "Three More Key Starters Are Back For Iowa Football. Here's What It Means",
+   "url": "https://sports.yahoo.com/college-football/articles/three-more-key-starters-back-210037362.html",
+   "publisher": "Yahoo Sports",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Three More Key Starters Are Back For Iowa Football",
+   "note": "An article discussing college football player returns and offensive continuity for Iowa."
+  },
+  {
+   "title": "Disturbing moment woman hurls racist abuse at Asian man on California train, makes chilling Jacky Liang threat",
+   "url": "https://www.yahoo.com/news/us/articles/disturbing-moment-woman-hurls-racist-174136583.html",
+   "publisher": "Yahoo",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Disturbing moment woman hurls racist abuse at Asian man on California train",
+   "note": "A news report covering a racist incident on a California train."
+  },
+  {
+   "title": "China's express delivery sector hits 200 billion parcels annually, making a leap in scale and sophistication",
+   "url": "http://en.people.cn/n3/2026/1228/c90000-20533599.html",
+   "publisher": "People's Daily Online",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "China's express delivery sector hits 200 billion parcels annually",
+   "note": "China's express delivery sector reached 200 billion parcels annually, scaling up its logistics network."
+  },
+  {
+   "title": "Best veterans and military car insurance in 2027",
+   "url": "https://www.cnbc.com/select/best-cheap-car-insurance-veterans-military/",
+   "publisher": "CNBC",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Best veterans and military car insurance in 2027",
+   "note": "A personal auto insurance roundup focused on veterans and military families."
+  },
+  {
+   "title": "The brain’s own defenses may be helping Parkinson’s spread. Penn scientists found a way to block it",
+   "url": "https://www.msn.com/en-us/science/biochemistry/the-brain-s-own-defenses-may-be-helping-parkinson-s-spread-penn-scientists-found-a-way-to-block-it/ar-AA2kiCxU",
+   "publisher": "Inc.com on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "The brain’s own defenses may be helping Parkinson’s spread",
+   "note": "Scientific research on blocking a protein linked to the spread of Parkinson's disease."
+  },
+  {
+   "title": "Pay-Per-Mile Insurance Was Built for People Who Barely Drive. Retirees Are That Customer.",
+   "url": "https://247wallst.com/personal-finance/2026/12/22/pay-per-mile-insurance-was-built-for-people-who-barely-drive-retirees-are-that-customer/",
+   "publisher": "24/7 Wall St.",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Pay-Per-Mile Insurance Was Built for People Who Barely Drive. Retirees Are That Customer.",
+   "note": "An analysis of pay-per-mile personal auto insurance targeted at retirees."
+  },
+  {
+   "title": "Allied Trust and Corebridge deals clear final approvals",
+   "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/allied-trust-and-corebridge-deals-clear-final-approvals-601787.aspx",
+   "publisher": "Insurance Business America",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Allied Trust and Corebridge deals clear final approvals",
+   "note": "Context only regarding M&A activity in property-casualty insurance."
+  }
+ ],
+ "digest": "- Small businesses face heavy unbudgeted accessorial fees and shipping surcharges, squeezing fleet margins and increasing the demand for predictable commercial auto insurance pricing [1].\n- Azuga partnered with AVANT to distribute connected fleet and telematics solutions, expanding telematics access that could impact fleet monitoring competition or integration tracking [8].\n- US property catastrophe reinsurance rates fell up to 25%, potentially stabilizing broader reinsurance capacity while commercial auto severity remains under pressure [7]."
+}
