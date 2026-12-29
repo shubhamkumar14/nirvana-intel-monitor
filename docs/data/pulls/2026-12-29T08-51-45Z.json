@@ -1,0 +1,1594 @@
+{
+ "run_id": "2026-12-29T08-51-45Z",
+ "run_url": "https://github.com/shubhamkumar14/nirvana-intel-monitor/actions/runs/52485352857",
+ "trigger": "schedule",
+ "repo": "shubhamkumar14/nirvana-intel-monitor",
+ "date": "2026-12-29",
+ "started": "2026-12-29T08:51:45Z",
+ "duration_s": 369.3,
+ "baseline": false,
+ "previous_run": "2026-12-28T23-31-19Z",
+ "previous_started": "2026-12-28T23:31:19Z",
+ "classifier": "llm",
+ "model": "gemini:gemini-flash-latest",
+ "counts": {
+  "raw": 371,
+  "unique": 349,
+  "known_skipped": 310,
+  "attached_existing": 3,
+  "prefiltered_out": 8,
+  "too_old": 0,
+  "deferred": 0,
+  "classified": 27,
+  "irrelevant": 17,
+  "quarantined": 0,
+  "new_events": 10,
+  "updated_events": 3,
+  "late_discoveries": 0,
+  "classifier_errors": 0,
+  "new_source_baseline": 0
+ },
+ "evals": {
+  "source_success_rate": 0.958,
+  "verification_pass_rate": 1.0,
+  "date_coverage": 1.0,
+  "median_age_days_new": 0.7,
+  "dedup_ratio": 0.923,
+  "relevance_rate": 0.37
+ },
+ "health": [
+  {
+   "source_id": "insurancejournal",
+   "name": "Insurance Journal",
+   "kind": "rss",
+   "status": "ok",
+   "items": 30,
+   "error": null,
+   "ms": 409
+  },
+  {
+   "source_id": "carriermanagement",
+   "name": "Carrier Management",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 345
+  },
+  {
+   "source_id": "supplychaindive",
+   "name": "Supply Chain Dive",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 51
+  },
+  {
+   "source_id": "freightwaves",
+   "name": "FreightWaves",
+   "kind": "rss",
+   "status": "ok",
+   "items": 56,
+   "error": null,
+   "ms": 78
+  },
+  {
+   "source_id": "prn_insurance",
+   "name": "PR Newswire - Insurance",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 35
+  },
+  {
+   "source_id": "techcrunch",
+   "name": "TechCrunch",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 32
+  },
+  {
+   "source_id": "reinsurancenews",
+   "name": "Reinsurance News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 134
+  },
+  {
+   "source_id": "repairerdriven",
+   "name": "Repairer Driven News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 79
+  },
+  {
+   "source_id": "artemis",
+   "name": "Artemis",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 130
+  },
+  {
+   "source_id": "bing:\"LEEO\" insurance OR \"Fairmatic\"",
+   "name": "Bing News: \"LEEO\" insurance OR \"Fairmatic\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 276
+  },
+  {
+   "source_id": "bing:Progressive \"commercial auto\"",
+   "name": "Bing News: Progressive \"commercial auto\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 176
+  },
+  {
+   "source_id": "bing:\"One80\" last mile delivery insurance",
+   "name": "Bing News: \"One80\" last mile delivery insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 3,
+   "error": null,
+   "ms": 172
+  },
+  {
+   "source_id": "bing:\"Specialty Program Group\" transportation",
+   "name": "Bing News: \"Specialty Program Group\" transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 174
+  },
+  {
+   "source_id": "bing:\"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "name": "Bing News: \"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 159
+  },
+  {
+   "source_id": "bing:\"HDVI\" insurance",
+   "name": "Bing News: \"HDVI\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 136
+  },
+  {
+   "source_id": "bing:\"Cover Whale\"",
+   "name": "Bing News: \"Cover Whale\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 121
+  },
+  {
+   "source_id": "bing:\"InShare\" insurance delivery",
+   "name": "Bing News: \"InShare\" insurance delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 184
+  },
+  {
+   "source_id": "bing:\"TrueNorth\" final mile insurance",
+   "name": "Bing News: \"TrueNorth\" final mile insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 164
+  },
+  {
+   "source_id": "bing:\"Asero\" insurance transportation",
+   "name": "Bing News: \"Asero\" insurance transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 156
+  },
+  {
+   "source_id": "bing:Amazon \"delivery service partner\" insurance",
+   "name": "Bing News: Amazon \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 158
+  },
+  {
+   "source_id": "bing:\"last-mile delivery\" insurance",
+   "name": "Bing News: \"last-mile delivery\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 161
+  },
+  {
+   "source_id": "bing:\"delivery fleet\" insurance launch",
+   "name": "Bing News: \"delivery fleet\" insurance launch",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 134
+  },
+  {
+   "source_id": "bing:\"delivery service partner\" insurance",
+   "name": "Bing News: \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 184
+  },
+  {
+   "source_id": "bing:gig delivery drivers \"commercial auto\" insurance",
+   "name": "Bing News: gig delivery drivers \"commercial auto\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 256
+  },
+  {
+   "source_id": "bing:insurtech \"commercial auto\" funding",
+   "name": "Bing News: insurtech \"commercial auto\" funding",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 407
+  },
+  {
+   "source_id": "bing:telematics insurance fleet MGA",
+   "name": "Bing News: telematics insurance fleet MGA",
+   "kind": "search",
+   "status": "ok",
+   "items": 3,
+   "error": null,
+   "ms": 178
+  },
+  {
+   "source_id": "bing:\"commercial auto\" insurance rates",
+   "name": "Bing News: \"commercial auto\" insurance rates",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 272
+  },
+  {
+   "source_id": "bing:\"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "name": "Bing News: \"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 164
+  },
+  {
+   "source_id": "bing:\"tort reform\" trucking OR delivery",
+   "name": "Bing News: \"tort reform\" trucking OR delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 169
+  },
+  {
+   "source_id": "bing:Amazon DSP delivery contractors",
+   "name": "Bing News: Amazon DSP delivery contractors",
+   "kind": "search",
+   "status": "ok",
+   "items": 7,
+   "error": null,
+   "ms": 154
+  },
+  {
+   "source_id": "bing:parcel delivery volumes",
+   "name": "Bing News: parcel delivery volumes",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 183
+  },
+  {
+   "source_id": "bing:\"commercial auto\" market outlook report",
+   "name": "Bing News: \"commercial auto\" market outlook report",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 183
+  },
+  {
+   "source_id": "bing:last-mile delivery market report",
+   "name": "Bing News: last-mile delivery market report",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 173
+  },
+  {
+   "source_id": "bing:tariffs freight trucking costs",
+   "name": "Bing News: tariffs freight trucking costs",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 185
+  },
+  {
+   "source_id": "bing:FMCSA insurance minimum",
+   "name": "Bing News: FMCSA insurance minimum",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 164
+  },
+  {
+   "source_id": "bing:delivery driver independent contractor law",
+   "name": "Bing News: delivery driver independent contractor law",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 236
+  },
+  {
+   "source_id": "fedreg:motor carrier insurance",
+   "name": "Federal Register: motor carrier insurance",
+   "kind": "api",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 38
+  },
+  {
+   "source_id": "fedreg:financial responsibility motor carriers",
+   "name": "Federal Register: financial responsibility motor carriers",
+   "kind": "api",
+   "status": "ok",
+   "items": 5,
+   "error": null,
+   "ms": 214
+  },
+  {
+   "source_id": "fedreg:FMCSA delivery",
+   "name": "Federal Register: FMCSA delivery",
+   "kind": "api",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 51
+  },
+  {
+   "source_id": "sec:\"last-mile delivery\" \"commercial auto\"",
+   "name": "SEC EDGAR: \"last-mile delivery\" \"commercial auto\"",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "sec:\"delivery service partners\" insurance",
+   "name": "SEC EDGAR: \"delivery service partners\" insurance",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "page:one80_lastmile",
+   "name": "Page watch: One80 Last Mile Delivery program",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 1183
+  },
+  {
+   "source_id": "page:progressive_proview",
+   "name": "Page watch: Progressive Snapshot ProView",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 435
+  },
+  {
+   "source_id": "page:bbrown_lastmile",
+   "name": "Page watch: Brown & Brown last/final-mile page",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 171
+  },
+  {
+   "source_id": "page:truenorth_finalmile",
+   "name": "Page watch: TrueNorth Final Mile",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 305
+  },
+  {
+   "source_id": "page:asero_transport",
+   "name": "Page watch: Asero Transportation programs",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 136
+  },
+  {
+   "source_id": "page:marsh_dsp",
+   "name": "Page watch: Marsh Amazon DSP insurance",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 645
+  },
+  {
+   "source_id": "page:inshare_geotab",
+   "name": "Page watch: InShare on Geotab Marketplace",
+   "kind": "page",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 2050
+  }
+ ],
+ "llm_usage": {
+  "input_tokens": 9527,
+  "output_tokens": 5934,
+  "calls": 5,
+  "errors": 0,
+  "provider": "gemini",
+  "by_model": {
+   "gemini-flash-latest": 5
+  }
+ },
+ "llm_errors": [],
+ "new": [
+  {
+   "id": "ev_a1db4287f47f",
+   "title": "Rising trucking liability costs threaten small truckers and push up retail prices, study finds",
+   "url": "https://www.ccjdigital.com/business/insurance/article/16582233/freight-broker-liability-after-montgomery-v-caribe-transport",
+   "lane": "research",
+   "event_type": "other",
+   "direction": "tailwind",
+   "materiality": 3,
+   "last_mile_fit": 0.4,
+   "summary": "A study highlights how rising commercial auto liability costs and major court verdicts pressure small motor carriers and freight broker insurance.",
+   "evidence_quote": "Rising trucking liability costs threaten small truckers and push up retail prices, study finds",
+   "companies": [],
+   "implication": "Escalating commercial liability rates create demand for telematics-driven pricing and risk selection to keep small fleet coverage affordable.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-28T15:59:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-29T08:51:45Z",
+   "first_run": "2026-12-29T08-51-45Z",
+   "last_seen": "2026-12-29T08:51:45Z",
+   "last_updated_run": "2026-12-29T08-51-45Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "a1db4287f47f"
+   ],
+   "sources": [
+    {
+     "url": "https://www.ccjdigital.com/business/insurance/article/16582233/freight-broker-liability-after-montgomery-v-caribe-transport",
+     "publisher": "Commercial Carrier Journal",
+     "publisher_key": "commercial carrier journal",
+     "published": "2026-12-28T15:59:00Z",
+     "tier": 2,
+     "source_id": "bing_news",
+     "query": "\"commercial auto\" insurance rates"
+    }
+   ],
+   "best_tier": 2,
+   "score": 63.2,
+   "age_days": 0.7,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 2,
+    "recency": 0.93,
+    "last_mile_fit": 0.4
+   },
+   "verification": "Reported",
+   "confidence": "Medium",
+   "confidence_reason": "trade press, single source"
+  },
+  {
+   "id": "ev_29a07c3db03b",
+   "title": "Low-Cost Parcel Carrier UniUni Shuts Down, Stranding Xmas Packages",
+   "url": "https://sfist.com/2026/12/24/low-cost-parcel-carrier-uniuni-shuts-down-stranding-xmas-packages/",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 3,
+   "last_mile_fit": 0.8,
+   "summary": "Low-cost parcel delivery carrier UniUni abruptly ceased all operations, leaving packages stranded at its Fremont, California warehouse.",
+   "evidence_quote": "Canada-based shipping company UniUni has ceased all operations at the worst time of the year",
+   "companies": [
+    "UniUni"
+   ],
+   "implication": "Sudden carrier shutdown highlights credit and business failure risks among discount parcel fleets; Nirvana must evaluate financial durability when underwriting courier fleets.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-24T14:09:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-29T08:51:45Z",
+   "first_run": "2026-12-29T08-51-45Z",
+   "last_seen": "2026-12-29T08:51:45Z",
+   "last_updated_run": "2026-12-29T08-51-45Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "research",
+   "fingerprints": [
+    "29a07c3db03b"
+   ],
+   "sources": [
+    {
+     "url": "https://sfist.com/2026/12/24/low-cost-parcel-carrier-uniuni-shuts-down-stranding-xmas-packages/",
+     "publisher": "SFist",
+     "publisher_key": "sfist",
+     "published": "2026-12-24T14:09:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "last-mile delivery market report"
+    }
+   ],
+   "best_tier": 3,
+   "score": 58.8,
+   "age_days": 4.8,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.62,
+    "last_mile_fit": 0.8
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_cff71632c5c9",
+   "title": "Broker Forecast for 2027",
+   "url": "https://www.postonline.co.uk/broker/7961515/broker-forecast-for-2027",
+   "lane": "research",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.1,
+   "summary": "Major insurance brokers forecast 2027 commercial market conditions, highlighting soft market dynamics, AI adoption, and ongoing intermediary consolidation.",
+   "evidence_quote": "soft market, artificial intelligence and consolidation reshape the market, leaders at Howden, Aon, Gallagher, Brown & Brown",
+   "companies": [
+    "Howden",
+    "Aon",
+    "Gallagher",
+    "Brown & Brown"
+   ],
+   "implication": "Consolidation among top commercial insurance brokers shapes distribution partnership strategies for Nirvana's wholesale agency distribution.",
+   "action": "context",
+   "watchlist_companies": [
+    "Risk Strategies / Brown & Brown"
+   ],
+   "published": "2026-12-28T15:59:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-29T08:51:45Z",
+   "first_run": "2026-12-29T08-51-45Z",
+   "last_seen": "2026-12-29T08:51:45Z",
+   "last_updated_run": "2026-12-29T08-51-45Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "competitor_move",
+   "fingerprints": [
+    "cff71632c5c9"
+   ],
+   "sources": [
+    {
+     "url": "https://www.postonline.co.uk/broker/7961515/broker-forecast-for-2027",
+     "publisher": "Insurance POST",
+     "publisher_key": "insurance post",
+     "published": "2026-12-28T15:59:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\""
+    }
+   ],
+   "best_tier": 3,
+   "score": 53.5,
+   "age_days": 0.7,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.75,
+    "tier": 3,
+    "recency": 0.93,
+    "last_mile_fit": 0.1
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_95bd7d5e8679",
+   "title": "How a Route Planner for Multiple Stops Handles Orders That Arrive After Dispatch",
+   "url": "https://www.rutlandherald.com/sponsored/how-a-route-planner-for-multiple-stops-handles-orders-that-arrive-after-dispatch/article_562f0223-660c-4c21-a6c6-6c5b87e46f3a.html",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 2,
+   "last_mile_fit": 0.5,
+   "summary": "Consumer demand for same-day delivery forces fleets to adjust routes dynamically for late-arriving orders.",
+   "evidence_quote": "Customers expect same-day delivery, and marketplaces reward sellers who meet tight promised windows.",
+   "companies": [],
+   "implication": "Tighter delivery windows and midday dispatch pressures increase driver stress and crash risk, underscoring the need for telematics-based behavioral underwriting.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-28T19:07:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-29T08:51:45Z",
+   "first_run": "2026-12-29T08-51-45Z",
+   "last_seen": "2026-12-29T08:51:45Z",
+   "last_updated_run": "2026-12-29T08-51-45Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "95bd7d5e8679"
+   ],
+   "sources": [
+    {
+     "url": "https://www.rutlandherald.com/sponsored/how-a-route-planner-for-multiple-stops-handles-orders-that-arrive-after-dispatch/article_562f0223-660c-4c21-a6c6-6c5b87e46f3a.html",
+     "publisher": "Rutland Herald",
+     "publisher_key": "rutland herald",
+     "published": "2026-12-28T19:07:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "parcel delivery volumes"
+    }
+   ],
+   "best_tier": 3,
+   "score": 52.7,
+   "age_days": 0.6,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.94,
+    "last_mile_fit": 0.5
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_b90c318d7e7c",
+   "title": "Festive furniture sales put heavy goods delivery networks to the test",
+   "url": "https://www.bizcommunity.com/article/festive-furniture-sales-put-heavy-goods-delivery-networks-to-the-test-526280a",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "tailwind",
+   "materiality": 2,
+   "last_mile_fit": 0.5,
+   "summary": "Surging holiday retail demand for heavy goods and bulky furniture strains last-mile delivery fleets requiring dedicated vehicles and labor.",
+   "evidence_quote": "Delivering bulky purchases means securing the right vehicle, arranging loading assistance and finding a time",
+   "companies": [],
+   "implication": "Heavy goods and bulky parcel delivery demand supports commercial auto exposure growth for box truck and cargo van fleets.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-28T15:59:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-29T08:51:45Z",
+   "first_run": "2026-12-29T08-51-45Z",
+   "last_seen": "2026-12-29T08:51:45Z",
+   "last_updated_run": "2026-12-29T08-51-45Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "discovery",
+   "fingerprints": [
+    "b90c318d7e7c"
+   ],
+   "sources": [
+    {
+     "url": "https://www.bizcommunity.com/article/festive-furniture-sales-put-heavy-goods-delivery-networks-to-the-test-526280a",
+     "publisher": "Bizcommunity",
+     "publisher_key": "bizcommunity",
+     "published": "2026-12-28T15:59:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"last-mile delivery\" insurance"
+    }
+   ],
+   "best_tier": 3,
+   "score": 52.5,
+   "age_days": 0.7,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.93,
+    "last_mile_fit": 0.5
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_779981d595c5",
+   "title": "North Carolina new laws January 1 2027: what changes for workers, drivers and families",
+   "url": "https://www.el-balad.com/17080686",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.3,
+   "summary": "North Carolina laws effective January 1, 2027 introduce portable benefits, income tax revisions, and other rules affecting workers and drivers.",
+   "evidence_quote": "North Carolina new laws January 1 2027: what changes for workers, drivers and families",
+   "companies": [],
+   "implication": "State portable benefits policies may influence gig delivery driver independent contractor classifications; monitor North Carolina regulatory rollout.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-28T17:25:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-29T08:51:45Z",
+   "first_run": "2026-12-29T08-51-45Z",
+   "last_seen": "2026-12-29T08:51:45Z",
+   "last_updated_run": "2026-12-29T08-51-45Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "779981d595c5"
+   ],
+   "sources": [
+    {
+     "url": "https://www.el-balad.com/17080686",
+     "publisher": "El-Balad",
+     "publisher_key": "el-balad",
+     "published": "2026-12-28T17:25:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "delivery driver independent contractor law"
+    }
+   ],
+   "best_tier": 3,
+   "score": 50.6,
+   "age_days": 0.6,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.94,
+    "last_mile_fit": 0.3
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_cc7ce3bbeea1",
+   "title": "FarEye IPO: Microsoft-backed delivery software firm files draft papers with SEBI",
+   "url": "https://www.thehindubusinessline.com/markets/fareye-ipo-microsoft-backed-delivery-software-firm-files-draft-papers-with-sebi/article71867788.ece",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.5,
+   "summary": "Delivery platform FarEye has filed draft IPO papers with SEBI to scale its cloud-based logistics software globally.",
+   "evidence_quote": "FarEye files for an OFS IPO with SEBI, backed by Microsoft, Elevation, and DHL, as its cloud-based delivery platform scales globally.",
+   "companies": [
+    "FarEye",
+    "DHL"
+   ],
+   "implication": "Context only. Logistics management software growth reflects delivery ecosystem maturity, but does not directly impact US commercial auto underwriting.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-28T14:30:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-29T08:51:45Z",
+   "first_run": "2026-12-29T08-51-45Z",
+   "last_seen": "2026-12-29T08:51:45Z",
+   "last_updated_run": "2026-12-29T08-51-45Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "research",
+   "fingerprints": [
+    "cc7ce3bbeea1"
+   ],
+   "sources": [
+    {
+     "url": "https://www.thehindubusinessline.com/markets/fareye-ipo-microsoft-backed-delivery-software-firm-files-draft-papers-with-sebi/article71867788.ece",
+     "publisher": "The Hindu BusinessLine",
+     "publisher_key": "the hindu businessline",
+     "published": "2026-12-28T14:30:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "last-mile delivery market report"
+    }
+   ],
+   "best_tier": 3,
+   "score": 50.4,
+   "age_days": 0.8,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.4,
+    "tier": 3,
+    "recency": 0.93,
+    "last_mile_fit": 0.5
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_b534adb42b5f",
+   "title": "FarEye Files IPO Papers with Sebi, Backed by Microsoft & Elevation",
+   "url": "https://money.rediff.com/news/market/fareye-files-ipo-papers-with-sebi-backed-by-microsoft-elevation/61003220261229",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.5,
+   "summary": "Delivery management software provider FarEye filed draft IPO papers with SEBI for an offer for sale of 4.82 crore shares.",
+   "evidence_quote": "Delivery management software firm FarEye, backed by Microsoft and Elevation Capital, files draft IPO papers with Sebi for an offer for sale",
+   "companies": [
+    "FarEye"
+   ],
+   "implication": "Context only. Reflects scaling in delivery software platforms without immediate operational implications for US commercial fleet insurance.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-28T14:16:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-29T08:51:45Z",
+   "first_run": "2026-12-29T08-51-45Z",
+   "last_seen": "2026-12-29T08:51:45Z",
+   "last_updated_run": "2026-12-29T08-51-45Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "research",
+   "fingerprints": [
+    "b534adb42b5f"
+   ],
+   "sources": [
+    {
+     "url": "https://money.rediff.com/news/market/fareye-files-ipo-papers-with-sebi-backed-by-microsoft-elevation/61003220261229",
+     "publisher": "Rediff Money",
+     "publisher_key": "rediff money",
+     "published": "2026-12-28T14:16:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "last-mile delivery market report"
+    }
+   ],
+   "best_tier": 3,
+   "score": 50.4,
+   "age_days": 0.8,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.4,
+    "tier": 3,
+    "recency": 0.93,
+    "last_mile_fit": 0.5
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_eaf1785aedd4",
+   "title": "Microsoft-Backed FarEye Gears Up For IPO, Investors Eye Exit Through 4.82 Crore Share Sale",
+   "url": "https://www.freepressjournal.in/business/microsoft-backed-fareye-gears-up-for-ipo-investors-eye-exit-through-482-crore-share-sale",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.3,
+   "summary": "Logistics and last-mile platform FarEye filed IPO papers with SEBI for an offer of 4.82 crore shares.",
+   "evidence_quote": "FarEye Technologies, backed by Microsoft and Elevation Capital, files IPO papers with SEBI for an offer for sale",
+   "companies": [
+    "FarEye",
+    "Microsoft",
+    "Elevation Capital"
+   ],
+   "implication": "Context only; highlights growth in delivery platform software providers, which may serve as future telematics or distribution integration partners.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-28T22:54:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-29T08:51:45Z",
+   "first_run": "2026-12-29T08-51-45Z",
+   "last_seen": "2026-12-29T08:51:45Z",
+   "last_updated_run": "2026-12-29T08-51-45Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "research",
+   "fingerprints": [
+    "eaf1785aedd4"
+   ],
+   "sources": [
+    {
+     "url": "https://www.freepressjournal.in/business/microsoft-backed-fareye-gears-up-for-ipo-investors-eye-exit-through-482-crore-share-sale",
+     "publisher": "Free Press Journal",
+     "publisher_key": "free press journal",
+     "published": "2026-12-28T22:54:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "last-mile delivery market report"
+    }
+   ],
+   "best_tier": 3,
+   "score": 48.9,
+   "age_days": 0.4,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.4,
+    "tier": 3,
+    "recency": 0.96,
+    "last_mile_fit": 0.3
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_9a2dedd6cf24",
+   "title": "Microsoft, DHL, Elevation Capital-backed FarEye Tech files DRHP with SEBI to launch IPO",
+   "url": "https://www.msn.com/en-in/money/topstories/microsoft-dhl-elevation-capital-backed-fareye-tech-files-drhp-with-sebi-to-launch-ipo/ar-AA2kwhsm",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.3,
+   "summary": "FarEye Technologies filed a draft red herring prospectus with SEBI for a share sale backed by DHL and Microsoft.",
+   "evidence_quote": "FarEye Technologies, backed by Microsoft, Elevation Capital and DHL, has filed its DRHP with SEBI",
+   "companies": [
+    "FarEye Tech",
+    "FarEye Technologies",
+    "Microsoft",
+    "Elevation Capital",
+    "DHL"
+   ],
+   "implication": "Context only; indicates liquidity and expansion among last-mile delivery software vendors partnering with major global logistics fleets.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-28T22:21:41Z",
+   "date_known": true,
+   "first_seen": "2026-12-29T08:51:45Z",
+   "first_run": "2026-12-29T08-51-45Z",
+   "last_seen": "2026-12-29T08:51:45Z",
+   "last_updated_run": "2026-12-29T08-51-45Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "research",
+   "fingerprints": [
+    "9a2dedd6cf24"
+   ],
+   "sources": [
+    {
+     "url": "https://www.msn.com/en-in/money/topstories/microsoft-dhl-elevation-capital-backed-fareye-tech-files-drhp-with-sebi-to-launch-ipo/ar-AA2kwhsm",
+     "publisher": "Business Today on MSN",
+     "publisher_key": "business today on msn",
+     "published": "2026-12-28T22:21:41Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "last-mile delivery market report"
+    }
+   ],
+   "best_tier": 3,
+   "score": 48.9,
+   "age_days": 0.4,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.4,
+    "tier": 3,
+    "recency": 0.96,
+    "last_mile_fit": 0.3
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  }
+ ],
+ "updated": [
+  {
+   "id": "ev_a36bf9ff3de0",
+   "title": "Roamly Launches Roamly Delivery, Insurance for Operators Who Rent Their Cars to Gig Drivers",
+   "url": "https://www.prnewswire.com/news-releases/roamly-launches-roamly-delivery-insurance-for-operators-who-rent-their-cars-to-gig-drivers-302973276.html",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 4,
+   "last_mile_fit": 0.9,
+   "summary": "Roamly launched Roamly Delivery to provide specialized insurance for fleet operators renting vehicles to gig delivery drivers.",
+   "evidence_quote": "Roamly Launches Roamly Delivery, Insurance for Operators Who Rent Their Cars to Gig Drivers",
+   "companies": [
+    "Roamly"
+   ],
+   "implication": "Competitor expansion into gig delivery fleet insurance increases competition in vehicle-sharing and rental-based delivery coverage segments.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-22T14:00:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-22T20:01:48Z",
+   "first_run": "2026-12-22T20-01-48Z",
+   "last_seen": "2026-12-29T08:51:45Z",
+   "last_updated_run": "2026-12-29T08-51-45Z",
+   "update_note": "New corroborating source: The Bismarck Tribune",
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": null,
+   "fingerprints": [
+    "a36bf9ff3de0"
+   ],
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/roamly-launches-roamly-delivery-insurance-for-operators-who-rent-their-cars-to-gig-drivers-302973276.html",
+     "publisher": "PR Newswire - Insurance",
+     "publisher_key": "pr newswire - insurance",
+     "published": "2026-12-22T14:00:00Z",
+     "tier": 1,
+     "source_id": "prn_insurance",
+     "query": null
+    },
+    {
+     "url": "https://finance.yahoo.com/small-business/articles/roamly-launches-roamly-delivery-insurance-140000249.html",
+     "publisher": "Yahoo Finance",
+     "publisher_key": "yahoo finance",
+     "published": "2026-12-22T06:00:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"One80\" last mile delivery insurance"
+    },
+    {
+     "url": "https://bismarcktribune.com/online_features/press_releases/article_a08003e9-4aff-5d27-838a-bc3445a54be3.html",
+     "publisher": "The Bismarck Tribune",
+     "publisher_key": "the bismarck tribune",
+     "published": "2026-12-22T06:00:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"One80\" last mile delivery insurance"
+    }
+   ],
+   "best_tier": 1,
+   "score": 74.7,
+   "age_days": 6.8,
+   "score_parts": {
+    "materiality": 4,
+    "priority": 0.4,
+    "tier": 1,
+    "recency": 0.51,
+    "last_mile_fit": 0.9
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "primary source, 3 independent publishers"
+  },
+  {
+   "id": "ev_3585d99e34f1",
+   "title": "Judge blocks NYC courier law days after Mamdani-backed delivery overhaul passes",
+   "url": "https://www.foxbusiness.com/politics/judge-blocks-nyc-courier-law-days-after-mamdani-backed-delivery-overhaul-passes",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "tailwind",
+   "materiality": 4,
+   "last_mile_fit": 0.8,
+   "summary": "A federal judge in Manhattan issued a preliminary injunction halting New York City's courier-deactivation rules.",
+   "evidence_quote": "Judge blocks NYC courier law days after Mamdani-backed delivery overhaul passes",
+   "companies": [
+    "Amazon",
+    "Uber",
+    "Instacart"
+   ],
+   "implication": "Legal pushback against aggressive municipal delivery rules provides temporary regulatory relief for major delivery networks operating in urban centers.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-23T16:47:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-24T07:55:25Z",
+   "first_run": "2026-12-24T07-55-25Z",
+   "last_seen": "2026-12-29T08:51:45Z",
+   "last_updated_run": "2026-12-29T08-51-45Z",
+   "update_note": "New corroborating source: Fox Business on MSN",
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "3585d99e34f1"
+   ],
+   "sources": [
+    {
+     "url": "https://www.foxbusiness.com/politics/judge-blocks-nyc-courier-law-days-after-mamdani-backed-delivery-overhaul-passes",
+     "publisher": "Fox Business",
+     "publisher_key": "fox business",
+     "published": "2026-12-23T16:47:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    },
+    {
+     "url": "https://www.msn.com/en-us/news/other/judge-blocks-nyc-courier-law-days-after-mamdani-backed-delivery-overhaul-passes/ar-AA2keNSU",
+     "publisher": "Fox Business on MSN",
+     "publisher_key": "fox business on msn",
+     "published": "2026-12-23T16:47:07Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    }
+   ],
+   "best_tier": 3,
+   "score": 69.1,
+   "age_days": 5.7,
+   "score_parts": {
+    "materiality": 4,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.57,
+    "last_mile_fit": 0.8
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "general news, 2 independent publishers"
+  },
+  {
+   "id": "ev_714a7f13b990",
+   "title": "New North Carolina laws taking effect Jan. 1, 2027: Income taxes, gig-worker benefits and sports betting",
+   "url": "https://www.yahoo.com/news/politics/articles/north-carolina-laws-taking-effect-142428664.html",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 3,
+   "last_mile_fit": 0.6,
+   "summary": "North Carolina statutes taking effect January 2027 introduce mandates regarding benefits for independent contractors alongside income tax modifications.",
+   "evidence_quote": "benefits for independent contractors and taxes on certain sports betting winnings when several new laws take effect",
+   "companies": [],
+   "implication": "Independent contractor benefit mandates could impact delivery driver operating models and employer-liability exposure for local courier and gig fleets in North Carolina.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-26T06:24:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-27T07:50:05Z",
+   "first_run": "2026-12-27T07-50-05Z",
+   "last_seen": "2026-12-29T08:51:45Z",
+   "last_updated_run": "2026-12-29T08-51-45Z",
+   "update_note": "New corroborating source: WSPA 7News on MSN",
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "714a7f13b990"
+   ],
+   "sources": [
+    {
+     "url": "https://www.yahoo.com/news/politics/articles/north-carolina-laws-taking-effect-142428664.html",
+     "publisher": "Yahoo",
+     "publisher_key": "yahoo",
+     "published": "2026-12-26T06:24:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "delivery driver independent contractor law"
+    },
+    {
+     "url": "https://www.msn.com/en-us/money/economy/new-north-carolina-laws-taking-effect-jan-1-2027-income-taxes-gig-worker-benefits-and-sports-betting/ar-AA2ktBEU",
+     "publisher": "WNCT on MSN",
+     "publisher_key": "wnct on msn",
+     "published": "2026-12-28T11:55:41Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "delivery driver independent contractor law"
+    },
+    {
+     "url": "https://www.msn.com/en-us/news/other/new-north-carolina-laws-taking-effect-jan-1-2027-income-taxes-gig-worker-benefits-and-sports-betting/ar-AA2ktM3c",
+     "publisher": "WSPA 7News on MSN",
+     "publisher_key": "wspa 7news on msn",
+     "published": "2026-12-28T08:14:26Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "delivery driver independent contractor law"
+    }
+   ],
+   "best_tier": 3,
+   "score": 61.5,
+   "age_days": 3.1,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.74,
+    "last_mile_fit": 0.6
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "general news, 3 independent publishers"
+  }
+ ],
+ "late_discoveries": [],
+ "quarantine": [],
+ "decisions": [
+  {
+   "title": "‘Dem dey mix am’, ‘No ragebait me’, 11 other slangs that defined 2026 in Nigeria",
+   "url": "https://punchng.com/dem-dey-mix-am-no-ragebait-me-11-other-slangs-that-defined-2026-in-nigeria/",
+   "publisher": "The Punch",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Nigerians have embraced a new collection of slangs that have become part of everyday conversations",
+   "note": "The article discusses popular Nigerian slang and social media expressions that defined 2026."
+  },
+  {
+   "title": "China's Meituan pledges higher pension subsidies for riders in 2027",
+   "url": "https://www.reuters.com/business/world-at-work/chinas-meituan-pledges-higher-pension-subsidies-riders-2027-2026-12-29/",
+   "publisher": "Reuters",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Meituan said on Tuesday it would raise pension subsidies for its riders in 2027",
+   "note": "Meituan announced higher pension subsidies for food delivery riders in China to comply with local gig protections."
+  },
+  {
+   "title": "Meghan Markle’s As Ever Reportedly Refunds VIP Customer Who Spent Thousands On Christmas Gifts After Order Arrived Too Late And Jam Jar Lids Allegedly ‘Had Popped’",
+   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-markle-ever-reportedly-refunds-081500824.html",
+   "publisher": "Yahoo",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Meghan Markle is facing another troubling report about her lifestyle brand, As Ever",
+   "note": "Meghan Markle's brand As Ever refunded a customer over late holiday deliveries and damaged products."
+  },
+  {
+   "title": "Ayr MSP raises Royal Mail staffing and pay concerns",
+   "url": "https://www.ayradvertiser.com/news/26845277.ayr-msp-raises-royal-mail-staffing-pay-concerns/",
+   "publisher": "Ayr Advertiser",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Ayr MSP Siobhian Brown raises Royal Mail staff concerns over workloads, staffing shortages and pay",
+   "note": "A Scottish politician highlighted Royal Mail staffing shortages, workloads, and pay disputes in the UK."
+  },
+  {
+   "title": "When Clear Calls Are No Longer a Flagship Privilege",
+   "url": "https://finance.yahoo.com/technology/ai/articles/clear-calls-no-longer-flagship-070200198.html",
+   "publisher": "Yahoo Finance",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "An office worker using a flagship device may still struggle to understand a delivery rider calling from a busy street.",
+   "note": "Article analyzes smartphone call quality limitations, mentioning a worker struggling to hear a street delivery rider."
+  },
+  {
+   "title": "Microsoft-Backed FarEye Gears Up For IPO, Investors Eye Exit Through 4.82 Crore Share Sale",
+   "url": "https://www.freepressjournal.in/business/microsoft-backed-fareye-gears-up-for-ipo-investors-eye-exit-through-482-crore-share-sale",
+   "publisher": "Free Press Journal",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "FarEye Technologies, backed by Microsoft and Elevation Capital, files IPO papers with SEBI for an offer for sale",
+   "note": "Context only; highlights growth in delivery platform software providers, which may serve as future telematics or distribution integration partners."
+  },
+  {
+   "title": "Microsoft, DHL, Elevation Capital-backed FarEye Tech files DRHP with SEBI to launch IPO",
+   "url": "https://www.msn.com/en-in/money/topstories/microsoft-dhl-elevation-capital-backed-fareye-tech-files-drhp-with-sebi-to-launch-ipo/ar-AA2kwhsm",
+   "publisher": "Business Today on MSN",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "FarEye Technologies, backed by Microsoft, Elevation Capital and DHL, has filed its DRHP with SEBI",
+   "note": "Context only; indicates liquidity and expansion among last-mile delivery software vendors partnering with major global logistics fleets."
+  },
+  {
+   "title": "US tariffs, Iran conflict challenge Indian exports in 2026; trade agreements offer fresh opportunities",
+   "url": "https://english.mathrubhumi.com/news/money/india-exports-resilience-tariffs-west-asia-2026-outlook-2027-ptilr0ew7h0",
+   "publisher": "Mathrubhumi English",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "India's exports showed resilience in 2026 despite tariff hurdles and geopolitical strife",
+   "note": "Indian exporters managed tariff challenges and geopolitical conflict in 2026 while seeking bilateral trade agreements."
+  },
+  {
+   "title": "How a Route Planner for Multiple Stops Handles Orders That Arrive After Dispatch",
+   "url": "https://www.rutlandherald.com/sponsored/how-a-route-planner-for-multiple-stops-handles-orders-that-arrive-after-dispatch/article_562f0223-660c-4c21-a6c6-6c5b87e46f3a.html",
+   "publisher": "Rutland Herald",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Customers expect same-day delivery, and marketplaces reward sellers who meet tight promised windows.",
+   "note": "Tighter delivery windows and midday dispatch pressures increase driver stress and crash risk, underscoring the need for telematics-based behavioral underwriting."
+  },
+  {
+   "title": "Zac Brown and Kendra Scott Split 7 Months After Greece Wedding as Living in Two States Proves Too Hard",
+   "url": "https://www.ibtimes.com.au/zac-brown-kendra-scott-separate-after-santorini-wedding-1882220",
+   "publisher": "International Business Times AU",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Country singer Zac Brown and jewellery designer Kendra Scott have separated seven months after marrying",
+   "note": "Country singer Zac Brown and Kendra Scott announced their separation after seven months of marriage."
+  },
+  {
+   "title": "How To Ship Furniture Across The Country",
+   "url": "https://www.forbes.com/advisor/homeowners-insurance/moving-services/ship-furniture-across-country/",
+   "publisher": "Forbes",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "There are numerous good cases for shipping furniture across the country",
+   "note": "A consumer guide outlining various scenarios and options for shipping personal furniture across the country."
+  },
+  {
+   "title": "North Carolina new laws January 1 2027: what changes for workers, drivers and families",
+   "url": "https://www.el-balad.com/17080686",
+   "publisher": "El-Balad",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "North Carolina new laws January 1 2027: what changes for workers, drivers and families",
+   "note": "State portable benefits policies may influence gig delivery driver independent contractor classifications; monitor North Carolina regulatory rollout."
+  },
+  {
+   "title": "Broker Forecast for 2027",
+   "url": "https://www.postonline.co.uk/broker/7961515/broker-forecast-for-2027",
+   "publisher": "Insurance POST",
+   "lane": "research",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "soft market, artificial intelligence and consolidation reshape the market, leaders at Howden, Aon, Gallagher, Brown & Brown",
+   "note": "Consolidation among top commercial insurance brokers shapes distribution partnership strategies for Nirvana's wholesale agency distribution."
+  },
+  {
+   "title": "Top 10 Best Startups in Mumbai in 2027",
+   "url": "https://www.inventiva.co.in/trends/top-10-best-startups-in-mumbai-in-2027/",
+   "publisher": "Inventiva",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Zepto has become one of India's most prominent quick-commerce companies by building a technology-driven grocery and essentials delivery network.",
+   "note": "An article features Indian quick-commerce grocery delivery firm Zepto among top startups in Mumbai."
+  },
+  {
+   "title": "Festive furniture sales put heavy goods delivery networks to the test",
+   "url": "https://www.bizcommunity.com/article/festive-furniture-sales-put-heavy-goods-delivery-networks-to-the-test-526280a",
+   "publisher": "Bizcommunity",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Delivering bulky purchases means securing the right vehicle, arranging loading assistance and finding a time",
+   "note": "Heavy goods and bulky parcel delivery demand supports commercial auto exposure growth for box truck and cargo van fleets."
+  },
+  {
+   "title": "Rising trucking liability costs threaten small truckers and push up retail prices, study finds",
+   "url": "https://www.ccjdigital.com/business/insurance/article/16582233/freight-broker-liability-after-montgomery-v-caribe-transport",
+   "publisher": "Commercial Carrier Journal",
+   "lane": "research",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Rising trucking liability costs threaten small truckers and push up retail prices, study finds",
+   "note": "Escalating commercial liability rates create demand for telematics-driven pricing and risk selection to keep small fleet coverage affordable."
+  },
+  {
+   "title": "Mother charged after 2-year-old found alone in cold apartment on Christmas Day",
+   "url": "https://www.wtvy.com/2026/12/29/mother-charged-after-2-year-old-found-alone-cold-apartment-christmas-day/",
+   "publisher": "WTVY",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "A Minnesota mother faces a felony child neglect charge after police found her 2-year-old alone",
+   "note": "A Minnesota mother faces felony child neglect charges after a toddler was found unattended on Christmas."
+  },
+  {
+   "title": "Quincy council members agree to bypass second and third readings passing proposed budget ordinance",
+   "url": "https://www.wgem.com/2026/12/29/quincy-council-members-agree-bypass-second-third-readings-passing-proposed-budget-ordinance/",
+   "publisher": "WGEM",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "The Quincy City Council agreed Monday night to bypass the second and third readings of a proposed ordinance",
+   "note": "The Quincy City Council advanced a municipal budget amendment ordinance by bypassing standard readings."
+  },
+  {
+   "title": "Dec. 29, 2026 reader’s note",
+   "url": "https://www.vindy.com/news/local-news/2026/12/dec-29-2026-readers-note/",
+   "publisher": "The Vindicator",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Because of the New Year’s Day holiday and no mail delivery on Friday",
+   "note": "A local newspaper notes a modified holiday publishing schedule resulting from a New Year's Day mail pause."
+  },
+  {
+   "title": "Top 10 Best Supply Chain Companies in India in 2027",
+   "url": "https://www.inventiva.co.in/trends/top-10-best-supply-chain-companies-in-india-in-2027/",
+   "publisher": "Inventiva",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "DHL Supply Chain India is a major provider of contract logistics, warehousing and integrated supply chain management services.",
+   "note": "An article lists prominent supply chain and contract logistics providers in India, including DHL Supply Chain India."
+  },
+  {
+   "title": "FarEye IPO: Microsoft-backed delivery software firm files draft papers with SEBI",
+   "url": "https://www.thehindubusinessline.com/markets/fareye-ipo-microsoft-backed-delivery-software-firm-files-draft-papers-with-sebi/article71867788.ece",
+   "publisher": "The Hindu BusinessLine",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "FarEye files for an OFS IPO with SEBI, backed by Microsoft, Elevation, and DHL, as its cloud-based delivery platform scales globally.",
+   "note": "Context only. Logistics management software growth reflects delivery ecosystem maturity, but does not directly impact US commercial auto underwriting."
+  },
+  {
+   "title": "FarEye Files IPO Papers with Sebi, Backed by Microsoft & Elevation",
+   "url": "https://money.rediff.com/news/market/fareye-files-ipo-papers-with-sebi-backed-by-microsoft-elevation/61003220261229",
+   "publisher": "Rediff Money",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Delivery management software firm FarEye, backed by Microsoft and Elevation Capital, files draft IPO papers with Sebi for an offer for sale",
+   "note": "Context only. Reflects scaling in delivery software platforms without immediate operational implications for US commercial fleet insurance."
+  },
+  {
+   "title": "Daedong Mobility electric motorcycle specifications, subsidies, and outlook for the robotics business",
+   "url": "https://news.jkn.co.kr/editions/english/post/1206244",
+   "publisher": "JKN News",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Daedong Mobility has been pushing to build a smart mobility and robotics ecosystem by producing electric motorcycles and industrial mobility products",
+   "note": "Daedong Mobility is manufacturing electric motorcycles and industrial mobility products to develop a smart mobility and robotics ecosystem."
+  },
+  {
+   "title": "Jaylen Brown Has Telling Response When Asked About Jayson Tatum",
+   "url": "https://sports.yahoo.com/nba/articles/jaylen-brown-telling-response-asked-140128394.html",
+   "publisher": "Yahoo Sports",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Jaylen Brown does not miss playing with Jayson Tatum.",
+   "note": "An article detailing comments by NBA basketball player Jaylen Brown regarding former teammate Jayson Tatum."
+  },
+  {
+   "title": "复星医药融资余额占流通市值4.13%，低于近一年10%分位水平",
+   "url": "https://finance.sina.com.cn/stock/aiassist/lr/2026-12-27/doc-inkfpnmr5998274.shtml",
+   "publisher": "新浪财经",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "整体来看，融资与融券指标同时处于低位，意味着在当前市场环境下杠杆交易活跃度较低。",
+   "note": "Financial reporting on Fosun Pharma's margin trading activity and leverage metrics in Chinese financial markets."
+  },
+  {
+   "title": "Low-Cost Parcel Carrier UniUni Shuts Down, Stranding Xmas Packages",
+   "url": "https://sfist.com/2026/12/24/low-cost-parcel-carrier-uniuni-shuts-down-stranding-xmas-packages/",
+   "publisher": "SFist",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Canada-based shipping company UniUni has ceased all operations at the worst time of the year",
+   "note": "Sudden carrier shutdown highlights credit and business failure risks among discount parcel fleets; Nirvana must evaluate financial durability when underwriting courier fleets."
+  },
+  {
+   "title": "Study finds Brandon Act saved lives, shows thousands fewer military suicide attempts",
+   "url": "https://www.wavy.com/news/military/study-finds-brandon-act-saved-lives-shows-thousands-fewer-military-suicide-attempts/",
+   "publisher": "WAVY.com",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "The Brandon Act has had a positive effect on the reduction of military members attempting suicide",
+   "note": "A study showed that the Brandon Act significantly reduced suicide attempts among US military service members."
+  }
+ ],
+ "digest": "courier-deactivation rules, providing temporary regulatory relief and operational stability for urban delivery networks and couriers operating within the city. [12]"
+}
