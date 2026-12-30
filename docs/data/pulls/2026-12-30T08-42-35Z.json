@@ -1,0 +1,1360 @@
+{
+ "run_id": "2026-12-30T08-42-35Z",
+ "run_url": "https://github.com/shubhamkumar14/nirvana-intel-monitor/actions/runs/52714100089",
+ "trigger": "schedule",
+ "repo": "shubhamkumar14/nirvana-intel-monitor",
+ "date": "2026-12-30",
+ "started": "2026-12-30T08:42:35Z",
+ "duration_s": 377.4,
+ "baseline": false,
+ "previous_run": "2026-12-29T20-57-44Z",
+ "previous_started": "2026-12-29T20:57:44Z",
+ "classifier": "llm",
+ "model": "gemini:gemini-flash-latest",
+ "counts": {
+  "raw": 343,
+  "unique": 321,
+  "known_skipped": 272,
+  "attached_existing": 1,
+  "prefiltered_out": 17,
+  "too_old": 0,
+  "deferred": 0,
+  "classified": 30,
+  "irrelevant": 22,
+  "quarantined": 0,
+  "new_events": 8,
+  "updated_events": 1,
+  "late_discoveries": 0,
+  "classifier_errors": 0,
+  "new_source_baseline": 0
+ },
+ "evals": {
+  "source_success_rate": 0.875,
+  "verification_pass_rate": 1.0,
+  "date_coverage": 1.0,
+  "median_age_days_new": 0.8,
+  "dedup_ratio": 0.907,
+  "relevance_rate": 0.267
+ },
+ "health": [
+  {
+   "source_id": "insurancejournal",
+   "name": "Insurance Journal",
+   "kind": "rss",
+   "status": "ok",
+   "items": 30,
+   "error": null,
+   "ms": 440
+  },
+  {
+   "source_id": "carriermanagement",
+   "name": "Carrier Management",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 263
+  },
+  {
+   "source_id": "supplychaindive",
+   "name": "Supply Chain Dive",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 164
+  },
+  {
+   "source_id": "freightwaves",
+   "name": "FreightWaves",
+   "kind": "rss",
+   "status": "ok",
+   "items": 56,
+   "error": null,
+   "ms": 180
+  },
+  {
+   "source_id": "prn_insurance",
+   "name": "PR Newswire - Insurance",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 204
+  },
+  {
+   "source_id": "techcrunch",
+   "name": "TechCrunch",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 96
+  },
+  {
+   "source_id": "reinsurancenews",
+   "name": "Reinsurance News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 503
+  },
+  {
+   "source_id": "repairerdriven",
+   "name": "Repairer Driven News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 770
+  },
+  {
+   "source_id": "artemis",
+   "name": "Artemis",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 228
+  },
+  {
+   "source_id": "bing:\"LEEO\" insurance OR \"Fairmatic\"",
+   "name": "Bing News: \"LEEO\" insurance OR \"Fairmatic\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 232
+  },
+  {
+   "source_id": "bing:Progressive \"commercial auto\"",
+   "name": "Bing News: Progressive \"commercial auto\"",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 62
+  },
+  {
+   "source_id": "bing:\"One80\" last mile delivery insurance",
+   "name": "Bing News: \"One80\" last mile delivery insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 180
+  },
+  {
+   "source_id": "bing:\"Specialty Program Group\" transportation",
+   "name": "Bing News: \"Specialty Program Group\" transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 183
+  },
+  {
+   "source_id": "bing:\"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "name": "Bing News: \"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 166
+  },
+  {
+   "source_id": "bing:\"HDVI\" insurance",
+   "name": "Bing News: \"HDVI\" insurance",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 62
+  },
+  {
+   "source_id": "bing:\"Cover Whale\"",
+   "name": "Bing News: \"Cover Whale\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 149
+  },
+  {
+   "source_id": "bing:\"InShare\" insurance delivery",
+   "name": "Bing News: \"InShare\" insurance delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 169
+  },
+  {
+   "source_id": "bing:\"TrueNorth\" final mile insurance",
+   "name": "Bing News: \"TrueNorth\" final mile insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 164
+  },
+  {
+   "source_id": "bing:\"Asero\" insurance transportation",
+   "name": "Bing News: \"Asero\" insurance transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 180
+  },
+  {
+   "source_id": "bing:Amazon \"delivery service partner\" insurance",
+   "name": "Bing News: Amazon \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 178
+  },
+  {
+   "source_id": "bing:\"last-mile delivery\" insurance",
+   "name": "Bing News: \"last-mile delivery\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 174
+  },
+  {
+   "source_id": "bing:\"delivery fleet\" insurance launch",
+   "name": "Bing News: \"delivery fleet\" insurance launch",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 170
+  },
+  {
+   "source_id": "bing:\"delivery service partner\" insurance",
+   "name": "Bing News: \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 167
+  },
+  {
+   "source_id": "bing:gig delivery drivers \"commercial auto\" insurance",
+   "name": "Bing News: gig delivery drivers \"commercial auto\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 216
+  },
+  {
+   "source_id": "bing:insurtech \"commercial auto\" funding",
+   "name": "Bing News: insurtech \"commercial auto\" funding",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 162
+  },
+  {
+   "source_id": "bing:telematics insurance fleet MGA",
+   "name": "Bing News: telematics insurance fleet MGA",
+   "kind": "search",
+   "status": "ok",
+   "items": 3,
+   "error": null,
+   "ms": 291
+  },
+  {
+   "source_id": "bing:\"commercial auto\" insurance rates",
+   "name": "Bing News: \"commercial auto\" insurance rates",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 181
+  },
+  {
+   "source_id": "bing:\"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "name": "Bing News: \"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 177
+  },
+  {
+   "source_id": "bing:\"tort reform\" trucking OR delivery",
+   "name": "Bing News: \"tort reform\" trucking OR delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 179
+  },
+  {
+   "source_id": "bing:Amazon DSP delivery contractors",
+   "name": "Bing News: Amazon DSP delivery contractors",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 89
+  },
+  {
+   "source_id": "bing:parcel delivery volumes",
+   "name": "Bing News: parcel delivery volumes",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 172
+  },
+  {
+   "source_id": "bing:\"commercial auto\" market outlook report",
+   "name": "Bing News: \"commercial auto\" market outlook report",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 152
+  },
+  {
+   "source_id": "bing:last-mile delivery market report",
+   "name": "Bing News: last-mile delivery market report",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 231
+  },
+  {
+   "source_id": "bing:tariffs freight trucking costs",
+   "name": "Bing News: tariffs freight trucking costs",
+   "kind": "search",
+   "status": "error",
+   "items": 0,
+   "error": "got an HTML page instead of a feed (likely throttled or a consent page)",
+   "ms": 72
+  },
+  {
+   "source_id": "bing:FMCSA insurance minimum",
+   "name": "Bing News: FMCSA insurance minimum",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 221
+  },
+  {
+   "source_id": "bing:delivery driver independent contractor law",
+   "name": "Bing News: delivery driver independent contractor law",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 160
+  },
+  {
+   "source_id": "fedreg:motor carrier insurance",
+   "name": "Federal Register: motor carrier insurance",
+   "kind": "api",
+   "status": "ok",
+   "items": 3,
+   "error": null,
+   "ms": 249
+  },
+  {
+   "source_id": "fedreg:financial responsibility motor carriers",
+   "name": "Federal Register: financial responsibility motor carriers",
+   "kind": "api",
+   "status": "ok",
+   "items": 7,
+   "error": null,
+   "ms": 144
+  },
+  {
+   "source_id": "fedreg:FMCSA delivery",
+   "name": "Federal Register: FMCSA delivery",
+   "kind": "api",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 197
+  },
+  {
+   "source_id": "sec:\"last-mile delivery\" \"commercial auto\"",
+   "name": "SEC EDGAR: \"last-mile delivery\" \"commercial auto\"",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "sec:\"delivery service partners\" insurance",
+   "name": "SEC EDGAR: \"delivery service partners\" insurance",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "page:one80_lastmile",
+   "name": "Page watch: One80 Last Mile Delivery program",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 1446
+  },
+  {
+   "source_id": "page:progressive_proview",
+   "name": "Page watch: Progressive Snapshot ProView",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 512
+  },
+  {
+   "source_id": "page:bbrown_lastmile",
+   "name": "Page watch: Brown & Brown last/final-mile page",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 768
+  },
+  {
+   "source_id": "page:truenorth_finalmile",
+   "name": "Page watch: TrueNorth Final Mile",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 828
+  },
+  {
+   "source_id": "page:asero_transport",
+   "name": "Page watch: Asero Transportation programs",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 252
+  },
+  {
+   "source_id": "page:marsh_dsp",
+   "name": "Page watch: Marsh Amazon DSP insurance",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 879
+  },
+  {
+   "source_id": "page:inshare_geotab",
+   "name": "Page watch: InShare on Geotab Marketplace",
+   "kind": "page",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 2567
+  }
+ ],
+ "llm_usage": {
+  "input_tokens": 9849,
+  "output_tokens": 7693,
+  "calls": 5,
+  "errors": 0,
+  "provider": "gemini",
+  "by_model": {
+   "gemini-flash-latest": 5
+  }
+ },
+ "llm_errors": [],
+ "new": [
+  {
+   "id": "ev_75bc639d7ef4",
+   "title": "Should Joint Employer Ruling Require Action From Amazon (AMZN) Investors?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/joint-employer-ruling-require-action-170831090.html",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 4,
+   "last_mile_fit": 0.95,
+   "summary": "The NLRB issued a complaint alleging Amazon is a joint employer of DSP delivery drivers at a Skokie facility after a terminated DSP contract.",
+   "evidence_quote": "NLRB’s Region 13 issued a complaint asserting Amazon is a joint employer of Skokie DIL7 delivery drivers",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Joint-employer rulings could alter Amazon DSP liability structures or drive centralized corporate insurance programs, potentially threatening Nirvana's addressable DSP market.",
+   "action": "watch",
+   "watchlist_companies": [
+    "Amazon DSP insurance program"
+   ],
+   "published": "2026-12-26T09:08:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-30T08:42:35Z",
+   "first_run": "2026-12-30T08-42-35Z",
+   "last_seen": "2026-12-30T08:42:35Z",
+   "last_updated_run": "2026-12-30T08-42-35Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "competitor_move",
+   "fingerprints": [
+    "75bc639d7ef4"
+   ],
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/joint-employer-ruling-require-action-170831090.html",
+     "publisher": "Yahoo Finance",
+     "publisher_key": "yahoo finance",
+     "published": "2026-12-26T09:08:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "Amazon \"delivery service partner\" insurance"
+    }
+   ],
+   "best_tier": 3,
+   "score": 77.1,
+   "age_days": 4.0,
+   "score_parts": {
+    "materiality": 4,
+    "priority": 0.9,
+    "tier": 3,
+    "recency": 0.67,
+    "last_mile_fit": 0.95
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_af7f8bbe5c19",
+   "title": "Discounted Shipping Rates launches free UPS and FedEx rate analysis as businesses face 2027 shipping increases",
+   "url": "https://www.financialcontent.com/article/marketersmedia-2026-12-30-discounted-shipping-rates-launches-free-ups-and-fedex-rate-analysis-as-businesses-face-2027-shipping-increases",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "tailwind",
+   "materiality": 3,
+   "last_mile_fit": 0.7,
+   "summary": "UPS and FedEx introduced 5.9% average parcel rate increases, prompting third-party shipping analysis tools.",
+   "evidence_quote": "UPS raised its published daily rates for ground, air and international services by a net average of 5.9% on December 21, 2026.",
+   "companies": [
+    "UPS",
+    "FedEx"
+   ],
+   "implication": "Parcel rate hikes affect carrier economics and contractor profitability, potentially driving FedEx ISPs and delivery fleets to seek telematics-driven insurance savings.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-29T21:36:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-30T08:42:35Z",
+   "first_run": "2026-12-30T08-42-35Z",
+   "last_seen": "2026-12-30T08:42:35Z",
+   "last_updated_run": "2026-12-30T08-42-35Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "af7f8bbe5c19"
+   ],
+   "sources": [
+    {
+     "url": "https://www.financialcontent.com/article/marketersmedia-2026-12-30-discounted-shipping-rates-launches-free-ups-and-fedex-rate-analysis-as-businesses-face-2027-shipping-increases",
+     "publisher": "financialcontent",
+     "publisher_key": "financialcontent",
+     "published": "2026-12-29T21:36:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "parcel delivery volumes"
+    }
+   ],
+   "best_tier": 3,
+   "score": 62.8,
+   "age_days": 0.5,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.96,
+    "last_mile_fit": 0.7
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_602f18e7c3ee",
+   "title": "5 P&C claims trends to watch in 2027",
+   "url": "https://propertycasualty360.com/2026/12/29/5-pc-claims-trends-to-watch-in-2027/",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 3,
+   "last_mile_fit": 0.2,
+   "summary": "Property and casualty insurers face key 2027 claims trends driven by technological changes, ongoing claims inflation, and emerging fraud risks.",
+   "evidence_quote": "Technological advances, persistent claims inflation and emerging fraud exposures will continue to influence how insurers handle claims.",
+   "companies": [],
+   "implication": "Persistent claims inflation underscores the necessity of strict telematics risk selection and proactive claims management for Nirvana's last-mile commercial auto program.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-29T02:24:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-30T08:42:35Z",
+   "first_run": "2026-12-30T08-42-35Z",
+   "last_seen": "2026-12-30T08:42:35Z",
+   "last_updated_run": "2026-12-30T08-42-35Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "602f18e7c3ee"
+   ],
+   "sources": [
+    {
+     "url": "https://propertycasualty360.com/2026/12/29/5-pc-claims-trends-to-watch-in-2027/",
+     "publisher": "PropertyCasualty360",
+     "publisher_key": "propertycasualty360",
+     "published": "2026-12-29T02:24:00Z",
+     "tier": 2,
+     "source_id": "bing_news",
+     "query": "\"nuclear verdicts\" OR \"social inflation\" auto liability"
+    }
+   ],
+   "best_tier": 2,
+   "score": 60.5,
+   "age_days": 1.3,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 2,
+    "recency": 0.88,
+    "last_mile_fit": 0.2
+   },
+   "verification": "Reported",
+   "confidence": "Medium",
+   "confidence_reason": "trade press, single source"
+  },
+  {
+   "id": "ev_5ec4e0a56280",
+   "title": "Police say tire company employee used work truck to steal $200K in Apple Watches from Amazon yard",
+   "url": "https://www.freightwaves.com/news/police-say-tire-company-employee-used-work-truck-to-steal-200k-in-apple-watches-from-amazon-yard",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 2,
+   "last_mile_fit": 0.5,
+   "summary": "A service truck was used to steal $200,000 worth of Apple Watches from an Amazon facility yard.",
+   "evidence_quote": "Surveillance cameras captured a Goodyear service truck entering an Amazon yard empty and leaving with a covered load.",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Demonstrates yard and cargo exposure at Amazon hubs, underscoring the value of telematics tracking and strict physical damage controls for delivery fleets.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-29T21:55:42Z",
+   "date_known": true,
+   "first_seen": "2026-12-30T08:42:35Z",
+   "first_run": "2026-12-30T08-42-35Z",
+   "last_seen": "2026-12-30T08:42:35Z",
+   "last_updated_run": "2026-12-30T08-42-35Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": null,
+   "fingerprints": [
+    "5ec4e0a56280"
+   ],
+   "sources": [
+    {
+     "url": "https://www.freightwaves.com/news/police-say-tire-company-employee-used-work-truck-to-steal-200k-in-apple-watches-from-amazon-yard",
+     "publisher": "FreightWaves",
+     "publisher_key": "freightwaves",
+     "published": "2026-12-29T21:55:42Z",
+     "tier": 2,
+     "source_id": "freightwaves",
+     "query": null
+    }
+   ],
+   "best_tier": 2,
+   "score": 56.6,
+   "age_days": 0.4,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 2,
+    "recency": 0.96,
+    "last_mile_fit": 0.5
+   },
+   "verification": "Reported",
+   "confidence": "Medium",
+   "confidence_reason": "trade press, single source"
+  },
+  {
+   "id": "ev_9493de5df892",
+   "title": "Iron Pine Specialty names Carol Dimaano as VP of Casualty Programmes",
+   "url": "https://www.reinsurancene.ws/iron-pine-specialty-names-carol-dimaano-as-vp-of-casualty-programmes/",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.1,
+   "summary": "Leavitt Group's MGA Iron Pine Specialty appointed Carol Dimaano as VP of Casualty Programmes to expand its casualty underwriting footprint.",
+   "evidence_quote": "Iron Pine Specialty, the managing general agency (MGA) operated by Leavitt Group, has appointed Carol Dimaano as Vice President (VP) of Casualty Programmes.",
+   "companies": [
+    "Iron Pine Specialty",
+    "Leavitt Group"
+   ],
+   "implication": "Context only. MGA casualty program expansion may touch commercial auto, but no explicit last-mile focus is indicated.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-30T08:30:50Z",
+   "date_known": true,
+   "first_seen": "2026-12-30T08:42:35Z",
+   "first_run": "2026-12-30T08-42-35Z",
+   "last_seen": "2026-12-30T08:42:35Z",
+   "last_updated_run": "2026-12-30T08-42-35Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": null,
+   "fingerprints": [
+    "9493de5df892"
+   ],
+   "sources": [
+    {
+     "url": "https://www.reinsurancene.ws/iron-pine-specialty-names-carol-dimaano-as-vp-of-casualty-programmes/",
+     "publisher": "Reinsurance News",
+     "publisher_key": "reinsurance news",
+     "published": "2026-12-30T08:30:50Z",
+     "tier": 2,
+     "source_id": "reinsurancenews",
+     "query": null
+    }
+   ],
+   "best_tier": 2,
+   "score": 51.2,
+   "age_days": 0.0,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.4,
+    "tier": 2,
+    "recency": 1.0,
+    "last_mile_fit": 0.1
+   },
+   "verification": "Reported",
+   "confidence": "Medium",
+   "confidence_reason": "trade press, single source"
+  },
+  {
+   "id": "ev_ff56fec7b138",
+   "title": "4 Big Changes for Workers Taking Effect in January 2027",
+   "url": "https://www.aol.com/articles/4-big-changes-workers-taking-202700000.html",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.2,
+   "summary": "General employment changes taking effect in January 2027 include adjustments to contractor rules and higher tax caps.",
+   "evidence_quote": "Several employment changes are coming in the new year, from a higher tax cap to contractor rules.",
+   "companies": [],
+   "implication": "Context only. Shifts in contractor regulations may affect courier and gig delivery operating models and driver classification.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-29T12:27:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-30T08:42:35Z",
+   "first_run": "2026-12-30T08-42-35Z",
+   "last_seen": "2026-12-30T08:42:35Z",
+   "last_updated_run": "2026-12-30T08-42-35Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "ff56fec7b138"
+   ],
+   "sources": [
+    {
+     "url": "https://www.aol.com/articles/4-big-changes-workers-taking-202700000.html",
+     "publisher": "AOL",
+     "publisher_key": "aol",
+     "published": "2026-12-29T12:27:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "delivery driver independent contractor law"
+    }
+   ],
+   "best_tier": 3,
+   "score": 49.3,
+   "age_days": 0.8,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.92,
+    "last_mile_fit": 0.2
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_bd77933f7460",
+   "title": "Small business group lists 10 issues to watch in Sacramento",
+   "url": "https://thebusinessjournal.com/nfib-california-legislative-agenda-2027/",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.1,
+   "summary": "NFIB California's 2027 legislative agenda highlights ten issues for small businesses, including potential mileage taxes, industry wage regulations, and unemployment insurance debt.",
+   "evidence_quote": "The NFIB California legislative agenda for 2027 lists 10 issues, including industry wage laws, a mileage tax",
+   "companies": [],
+   "implication": "Context only. Potential California mileage taxes or wage changes could impact operating costs for local delivery fleets over time.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-29T12:43:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-30T08:42:35Z",
+   "first_run": "2026-12-30T08-42-35Z",
+   "last_seen": "2026-12-30T08:42:35Z",
+   "last_updated_run": "2026-12-30T08-42-35Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "bd77933f7460"
+   ],
+   "sources": [
+    {
+     "url": "https://thebusinessjournal.com/nfib-california-legislative-agenda-2027/",
+     "publisher": "The Business Journal",
+     "publisher_key": "the business journal",
+     "published": "2026-12-29T12:43:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "delivery driver independent contractor law"
+    }
+   ],
+   "best_tier": 3,
+   "score": 48.3,
+   "age_days": 0.8,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.92,
+    "last_mile_fit": 0.1
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_11a8c6a5e46f",
+   "title": "Agency Information Collection Activities; Renewal of an Approved Information Collection: Practices of Household Goods Brokers",
+   "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26390/agency-information-collection-activities-renewal-of-an-approved-information-collection-practices-of",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 1,
+   "last_mile_fit": 0.1,
+   "summary": "The FMCSA is renewing an information collection request concerning the regulatory practices of household goods brokers arranging motor carrier transportation.",
+   "evidence_quote": "FMCSA requests OMB's renewed approval to the ICR titled \"Practices of Household Brokers,\"",
+   "companies": [],
+   "implication": "Context only. Household goods broker regulations do not directly impact last-mile parcel or courier operations.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-29T00:00:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-30T08:42:35Z",
+   "first_run": "2026-12-30T08-42-35Z",
+   "last_seen": "2026-12-30T08:42:35Z",
+   "last_updated_run": "2026-12-30T08-42-35Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "11a8c6a5e46f"
+   ],
+   "sources": [
+    {
+     "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26390/agency-information-collection-activities-renewal-of-an-approved-information-collection-practices-of",
+     "publisher": "Federal Register",
+     "publisher_key": "federal register",
+     "published": "2026-12-29T00:00:00Z",
+     "tier": 1,
+     "source_id": "federal_register",
+     "query": "FMCSA delivery"
+    }
+   ],
+   "best_tier": 1,
+   "score": 47.1,
+   "age_days": 1.4,
+   "score_parts": {
+    "materiality": 1,
+    "priority": 0.5,
+    "tier": 1,
+    "recency": 0.87,
+    "last_mile_fit": 0.1
+   },
+   "verification": "Confirmed (primary source)",
+   "confidence": "High",
+   "confidence_reason": "primary source, single source"
+  }
+ ],
+ "updated": [
+  {
+   "id": "ev_b90c318d7e7c",
+   "title": "Festive furniture sales put heavy goods delivery networks to the test",
+   "url": "https://www.bizcommunity.com/article/festive-furniture-sales-put-heavy-goods-delivery-networks-to-the-test-526280a",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "tailwind",
+   "materiality": 2,
+   "last_mile_fit": 0.5,
+   "summary": "Surging holiday retail demand for heavy goods and bulky furniture strains last-mile delivery fleets requiring dedicated vehicles and labor.",
+   "evidence_quote": "Delivering bulky purchases means securing the right vehicle, arranging loading assistance and finding a time",
+   "companies": [],
+   "implication": "Heavy goods and bulky parcel delivery demand supports commercial auto exposure growth for box truck and cargo van fleets.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-28T15:59:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-29T08:51:45Z",
+   "first_run": "2026-12-29T08-51-45Z",
+   "last_seen": "2026-12-30T08:42:35Z",
+   "last_updated_run": "2026-12-30T08-42-35Z",
+   "update_note": "New corroborating source: Bizcommunity on MSN",
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "discovery",
+   "fingerprints": [
+    "b90c318d7e7c"
+   ],
+   "sources": [
+    {
+     "url": "https://www.bizcommunity.com/article/festive-furniture-sales-put-heavy-goods-delivery-networks-to-the-test-526280a",
+     "publisher": "Bizcommunity",
+     "publisher_key": "bizcommunity",
+     "published": "2026-12-28T15:59:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"last-mile delivery\" insurance"
+    },
+    {
+     "url": "https://www.msn.com/en-za/news/other/festive-furniture-sales-put-heavy-goods-delivery-networks-to-the-test/ar-AA2kzKtG",
+     "publisher": "Bizcommunity on MSN",
+     "publisher_key": "bizcommunity on msn",
+     "published": "2026-12-29T15:10:02Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"last-mile delivery\" insurance"
+    }
+   ],
+   "best_tier": 3,
+   "score": 54.2,
+   "age_days": 1.7,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.85,
+    "last_mile_fit": 0.5
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "general news, 2 independent publishers"
+  }
+ ],
+ "late_discoveries": [],
+ "quarantine": [],
+ "decisions": [
+  {
+   "title": "Iron Pine Specialty names Carol Dimaano as VP of Casualty Programmes",
+   "url": "https://www.reinsurancene.ws/iron-pine-specialty-names-carol-dimaano-as-vp-of-casualty-programmes/",
+   "publisher": "Reinsurance News",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Iron Pine Specialty, the managing general agency (MGA) operated by Leavitt Group, has appointed Carol Dimaano as Vice President (VP) of Casualty Programmes.",
+   "note": "Context only. MGA casualty program expansion may touch commercial auto, but no explicit last-mile focus is indicated."
+  },
+  {
+   "title": "Are vitamin patches the future of supplements, or just a waste of money? Here’s what the science says",
+   "url": "https://www.msn.com/en-gb/health/women-health/are-vitamin-patches-the-future-of-supplements-or-just-a-waste-of-money-here-s-what-the-science-says/ar-AA2kB8gH",
+   "publisher": "Women's Fitness on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Are vitamin patches the future of supplements, or just a waste of money?",
+   "note": "Article evaluates the scientific validity and consumer value of vitamin patch supplements."
+  },
+  {
+   "title": "Archie Brown to Newcastle is ‘one to watch’ as £19m clause goes public",
+   "url": "https://nufcblog.co.uk/archie-brown-to-newcastle-is-one-to-watch-as-ps19m-clause-goes-public-45385",
+   "publisher": "NUFC Blog",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Archie Brown to Newcastle is ‘one to watch’ as £19m clause goes public",
+   "note": "Sports news discussing English soccer club Newcastle United monitoring defender Archie Brown."
+  },
+  {
+   "title": "Netanyahu Reportedly Refuses to Leave Israeli Prime Minister's Residence",
+   "url": "https://time.com/article/2026/12/30/israel-benjamin-netanyahu-gadi-eisenkot-prime-minister-residence/",
+   "publisher": "TIME",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Netanyahu Reportedly Refuses to Leave Israeli Prime Minister's Residence",
+   "note": "Report on political dispute regarding former Israeli Prime Minister Benjamin Netanyahu's official residence."
+  },
+  {
+   "title": "Police say tire company employee used work truck to steal $200K in Apple Watches from Amazon yard",
+   "url": "https://www.freightwaves.com/news/police-say-tire-company-employee-used-work-truck-to-steal-200k-in-apple-watches-from-amazon-yard",
+   "publisher": "FreightWaves",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Surveillance cameras captured a Goodyear service truck entering an Amazon yard empty and leaving with a covered load.",
+   "note": "Demonstrates yard and cargo exposure at Amazon hubs, underscoring the value of telematics tracking and strict physical damage controls for delivery fleets."
+  },
+  {
+   "title": "Discounted Shipping Rates launches free UPS and FedEx rate analysis as businesses face 2027 shipping increases",
+   "url": "https://www.financialcontent.com/article/marketersmedia-2026-12-30-discounted-shipping-rates-launches-free-ups-and-fedex-rate-analysis-as-businesses-face-2027-shipping-increases",
+   "publisher": "financialcontent",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "UPS raised its published daily rates for ground, air and international services by a net average of 5.9% on December 21, 2026.",
+   "note": "Parcel rate hikes affect carrier economics and contractor profitability, potentially driving FedEx ISPs and delivery fleets to seek telematics-driven insurance savings."
+  },
+  {
+   "title": "Arsenal can no longer be classed as Set Piece FC, especially from corners",
+   "url": "https://www.nytimes.com/athletic/7894061/2026/12/30/arsenal-set-piece-threat-corners-analysis/",
+   "publisher": "The New York Times",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Arsenal can no longer be classed as Set Piece FC, especially from corners",
+   "note": "Analysis of Arsenal Football Club's set-piece conversion rates during the Premier League season."
+  },
+  {
+   "title": "CBS News Texas reporter Dawn White shares her deeply personal story of almost dying from postpartum preeclampsia",
+   "url": "https://www.cbsnews.com/texas/news/dawn-white-postpartum-preeclampsia-near-death-12-29-26/",
+   "publisher": "CBS News",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "CBS News Texas reporter Dawn White shares her deeply personal story of almost dying from postpartum preeclampsia",
+   "note": "Personal story from a Texas reporter regarding postpartum health complications."
+  },
+  {
+   "title": "NY woman with 25 prior arrests caught boosting van after being released from jail, wild video shows",
+   "url": "https://nypost.com/2026/12/29/us-news/ny-woman-with-25-prior-arrests-caught-boosting-van-after-being-released-from-jail-wild-video-shows/",
+   "publisher": "New York Post",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "NY woman with 25 prior arrests caught boosting van after being released from jail, wild video shows",
+   "note": "New York police apprehended a woman for vehicle theft using her court-ordered GPS ankle monitor."
+  },
+  {
+   "title": "Vanderbilt Basketball Beats Alcorn State to Finish Undefeated in Nonconference Play",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/vanderbilt-basketball-beats-alcorn-state-030526645.html",
+   "publisher": "Yahoo Sports",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Vanderbilt Basketball Beats Alcorn State to Finish Undefeated in Nonconference Play",
+   "note": "Vanderbilt men's basketball finished nonconference play undefeated following a victory against Alcorn State."
+  },
+  {
+   "title": "S.F. Holding stock: November revenue rises 7.85% to RMB 29.307 billion",
+   "url": "https://www.ad-hoc-news.de/boerse/news/nebenwerte/s-f-holding-stock-november-revenue-rises-7-85-prozent-to-rmb-29-307-billion/70710244",
+   "publisher": "Ad Hoc News",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "S.F. Holding reported combined revenue of RMB 29.307 billion from express logistics and supply-chain and international operations",
+   "note": "S.F. Holding reported a 7.85 percent revenue increase in November 2026 across express logistics and international operations."
+  },
+  {
+   "title": "A major disappointment and plenty of improvisation: Bayern Munich's mid-season report card",
+   "url": "https://www.goal.com/en-za/news/a-major-disappointment-and-plenty-of-improvisation-bayern-munich-s-mid-season-report-card/blt60263ce9b9334fe8",
+   "publisher": "GOAL",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Bayern Munich have endured a mixed first half of the season.",
+   "note": "Bayern Munich experienced a difficult first half of their soccer season, leading to a mid-season performance review."
+  },
+  {
+   "title": "Fact Check: Email from irs@service.govdelivery.com Is REAL IRS Address -- Not a 'Trump Accounts' Scam",
+   "url": "https://www.yahoo.com/news/us/articles/fact-check-email-irs-govdelivery-073919733.html",
+   "publisher": "Yahoo",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Does the email address irs@service.govdelivery.com indicate the email is a phishing scam? No, that's not true",
+   "note": "A fact check confirms that emails sent from irs@service.govdelivery.com are legitimate communications from the Internal Revenue Service."
+  },
+  {
+   "title": "Neymar becomes a father of five as Bruna Biancardi gives birth and reveals her name",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/neymar-becomes-father-five-bruna-032542570.html",
+   "publisher": "Yahoo",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Neymar and Bruna Biancardi welcome their third daughter together, Mariah, as the Brazilian soccer star becomes a father of five.",
+   "note": "Soccer star Neymar and Bruna Biancardi announced the birth of their daughter Mariah."
+  },
+  {
+   "title": "Milk order reaches ₹658 as extras expand an Indian shopper’s basket",
+   "url": "https://dairynews.today/news/milk_order_reaches_658_as_extras_expand_an_indian_shopper_s_basket_5070531.html",
+   "publisher": "DairyNews",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "An order intended for milk, mustard oil and one chocolate reached ₹658 after additional products were selected",
+   "note": "An Indian shopper's online grocery order increased in value after additional items were selected during checkout."
+  },
+  {
+   "title": "Best Apps Like Empower for Cash Advances + Flexible Payments",
+   "url": "https://www.sacbee.com/careers-education/apps-like-empower/",
+   "publisher": "The Sacramento Bee",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Compare the best apps like Empower (now Tilt), from Sezzle and EarnIn to Dave and Brigit, by advance limits, fees, delivery speed",
+   "note": "An article compares consumer cash advance apps across borrowing limits, fees, transfer speeds, and repayment terms."
+  },
+  {
+   "title": "BRO Rejected at $77.46 Resistance, $69.16 Support Next",
+   "url": "https://news.stocktradersdaily.com/news_release/1/Understanding_Momentum_Shifts_in_BRO_122926043601_1798580162.html",
+   "publisher": "Stock Traders Daily",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "BRO was rejected at long-term resistance of $77.46 on Nov 3 and is moving toward support at $69.16.",
+   "note": "Technical equity analysis highlights support and resistance price targets for broker stock BRO following price rejection."
+  },
+  {
+   "title": "Royal Mail to roll out major letter delivery change at 107 UK offices from January 11",
+   "url": "https://www.msn.com/en-gb/money/general/royal-mail-to-roll-out-major-letter-delivery-change-at-107-uk-offices-from-january-11/ar-AA2kyQyh",
+   "publisher": "Daily Express on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Royal Mail to roll out major letter delivery change at 107 UK offices from January 11",
+   "note": "Royal Mail is implementing operational letter delivery adjustments across 107 UK delivery offices in January."
+  },
+  {
+   "title": "Hyundai and Kia to pay $80 million to settle claims they were slow to recall fire-prone engines",
+   "url": "https://www.cbsnews.com/news/hyundai-kia-80-million-settlement-engine-fires/",
+   "publisher": "CBS News",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Hyundai and Kia to pay $80 million to settle claims they were slow to recall fire-prone engines",
+   "note": "Hyundai and Kia reached an $80 million settlement over claims of delayed recalls regarding fire-prone vehicle engines."
+  },
+  {
+   "title": "Louisville vs. Auburn prediction, pick, odds, spread: Cardinals, Tigers set to meet in Gator Bowl",
+   "url": "https://www.cbssports.com/college-football/news/louisville-auburn-prediction-pick-odds-spread-where-to-watch-live-gator-bowl/",
+   "publisher": "CBS Sports",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Louisville ranked fourth in the country in turnover margin, forcing 22 turnovers and committing just 10.",
+   "note": "A preview and statistical match-up analysis of the college football Gator Bowl game between Louisville and Auburn."
+  },
+  {
+   "title": "Small business group lists 10 issues to watch in Sacramento",
+   "url": "https://thebusinessjournal.com/nfib-california-legislative-agenda-2027/",
+   "publisher": "The Business Journal",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "The NFIB California legislative agenda for 2027 lists 10 issues, including industry wage laws, a mileage tax",
+   "note": "Context only. Potential California mileage taxes or wage changes could impact operating costs for local delivery fleets over time."
+  },
+  {
+   "title": "4 Big Changes for Workers Taking Effect in January 2027",
+   "url": "https://www.aol.com/articles/4-big-changes-workers-taking-202700000.html",
+   "publisher": "AOL",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Several employment changes are coming in the new year, from a higher tax cap to contractor rules.",
+   "note": "Context only. Shifts in contractor regulations may affect courier and gig delivery operating models and driver classification."
+  },
+  {
+   "title": "서울특별시, 혼인지원금 100만원부터 40·50대 낀세대 연금까지… 2027년 달라지는 서울생활",
+   "url": "https://www.fnewstv.com/news/newsview.php?ncode=1065607502839508",
+   "publisher": "파이낸셜경제TV",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "2027년 서울시민의 일상이 한층 달라진다.",
+   "note": "Seoul city government announced civic welfare initiatives for 2027, covering marriage subsidies, childcare support, AI education, and pension programs."
+  },
+  {
+   "title": "Gripa i covid pune čekaonice: Liječnici očekuju novi val zaraze",
+   "url": "https://hrv.hr/gripa-i-covid-pune-cekaonice-lijecnici-ocekuju-novi-val-zaraze/",
+   "publisher": "hrv",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Ambulante obiteljske medicine sve su opterećenije",
+   "note": "Healthcare clinics are experiencing rising patient visits from flu and COVID-19 infections, with doctors expecting a larger wave of illness."
+  },
+  {
+   "title": "5 P&C claims trends to watch in 2027",
+   "url": "https://propertycasualty360.com/2026/12/29/5-pc-claims-trends-to-watch-in-2027/",
+   "publisher": "PropertyCasualty360",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Technological advances, persistent claims inflation and emerging fraud exposures will continue to influence how insurers handle claims.",
+   "note": "Persistent claims inflation underscores the necessity of strict telematics risk selection and proactive claims management for Nirvana's last-mile commercial auto program."
+  },
+  {
+   "title": "'Great value' exercise bike with 'simple assembly' cut ahead of New Year fitness goals",
+   "url": "https://www.chroniclelive.co.uk/great-value-exercise-bike-simple-35113121",
+   "publisher": "Chronicle Live",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "The Centra Exercise Bike is suitable for home spin classes",
+   "note": "Retail coverage highlights a discounted home exercise bike with adjustable resistance and digital tracking."
+  },
+  {
+   "title": "Agency Information Collection Activities; Renewal of an Approved Information Collection: Practices of Household Goods Brokers",
+   "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26390/agency-information-collection-activities-renewal-of-an-approved-information-collection-practices-of",
+   "publisher": "Federal Register",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "FMCSA requests OMB's renewed approval to the ICR titled \"Practices of Household Brokers,\"",
+   "note": "Context only. Household goods broker regulations do not directly impact last-mile parcel or courier operations."
+  },
+  {
+   "title": "These Annoyingly Easy Jobs Pay Big Money And I'm Rethinking Everything",
+   "url": "https://au.lifestyle.yahoo.com/annoyingly-easy-jobs-pay-big-143102024.html",
+   "publisher": "Yahoo Lifestyle Australia",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "These Annoyingly Easy Jobs Pay Big Money",
+   "note": "A lifestyle article discusses anecdotal reports of high-paying jobs requiring minimal effort."
+  },
+  {
+   "title": "Should Joint Employer Ruling Require Action From Amazon (AMZN) Investors?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/joint-employer-ruling-require-action-170831090.html",
+   "publisher": "Yahoo Finance",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 4,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "NLRB’s Region 13 issued a complaint asserting Amazon is a joint employer of Skokie DIL7 delivery drivers",
+   "note": "Joint-employer rulings could alter Amazon DSP liability structures or drive centralized corporate insurance programs, potentially threatening Nirvana's addressable DSP market."
+  },
+  {
+   "title": "Norton Motorcycles Appoints Jason Chinnock As Chief Executive Officer",
+   "url": "https://motoring-trends.com/two-wheelers/norton-motorcycles-appoints-jason-chinnock-as-chief-executive-officer",
+   "publisher": "motoring-trends",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Norton Motorcycles Appoints Jason Chinnock As Chief Executive Officer",
+   "note": "Norton Motorcycles appointed Jason Chinnock, former head of Ducati's North American business, as its new Chief Executive Officer."
+  }
+ ],
+ "digest": "able last-mile market. [1]\n        *Word count:* 30 words. Perfect.\n\n    *   *Bullet 2 ("
+}
