@@ -1,0 +1,1179 @@
+{
+ "run_id": "2027-01-01T21-00-53Z",
+ "run_url": "https://github.com/shubhamkumar14/nirvana-intel-monitor/actions/runs/53198982341",
+ "trigger": "schedule",
+ "repo": "shubhamkumar14/nirvana-intel-monitor",
+ "date": "2027-01-01",
+ "started": "2027-01-01T21:00:53Z",
+ "duration_s": 544.1,
+ "baseline": false,
+ "previous_run": "2027-01-01T08-56-12Z",
+ "previous_started": "2027-01-01T08:56:12Z",
+ "classifier": "llm",
+ "model": "gemini:gemini-flash-latest",
+ "counts": {
+  "raw": 373,
+  "unique": 355,
+  "known_skipped": 323,
+  "attached_existing": 1,
+  "prefiltered_out": 2,
+  "too_old": 0,
+  "deferred": 0,
+  "classified": 28,
+  "irrelevant": 23,
+  "quarantined": 0,
+  "new_events": 5,
+  "updated_events": 1,
+  "late_discoveries": 0,
+  "classifier_errors": 0,
+  "new_source_baseline": 0
+ },
+ "evals": {
+  "source_success_rate": 0.958,
+  "verification_pass_rate": 1.0,
+  "date_coverage": 1.0,
+  "median_age_days_new": 0.6,
+  "dedup_ratio": 0.921,
+  "relevance_rate": 0.179
+ },
+ "health": [
+  {
+   "source_id": "insurancejournal",
+   "name": "Insurance Journal",
+   "kind": "rss",
+   "status": "ok",
+   "items": 30,
+   "error": null,
+   "ms": 436
+  },
+  {
+   "source_id": "carriermanagement",
+   "name": "Carrier Management",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 377
+  },
+  {
+   "source_id": "supplychaindive",
+   "name": "Supply Chain Dive",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 101
+  },
+  {
+   "source_id": "freightwaves",
+   "name": "FreightWaves",
+   "kind": "rss",
+   "status": "ok",
+   "items": 56,
+   "error": null,
+   "ms": 130
+  },
+  {
+   "source_id": "prn_insurance",
+   "name": "PR Newswire - Insurance",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 64
+  },
+  {
+   "source_id": "techcrunch",
+   "name": "TechCrunch",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 89
+  },
+  {
+   "source_id": "reinsurancenews",
+   "name": "Reinsurance News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 145
+  },
+  {
+   "source_id": "repairerdriven",
+   "name": "Repairer Driven News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 127
+  },
+  {
+   "source_id": "artemis",
+   "name": "Artemis",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 149
+  },
+  {
+   "source_id": "bing:\"LEEO\" insurance OR \"Fairmatic\"",
+   "name": "Bing News: \"LEEO\" insurance OR \"Fairmatic\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 9,
+   "error": null,
+   "ms": 343
+  },
+  {
+   "source_id": "bing:Progressive \"commercial auto\"",
+   "name": "Bing News: Progressive \"commercial auto\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 5,
+   "error": null,
+   "ms": 128
+  },
+  {
+   "source_id": "bing:\"One80\" last mile delivery insurance",
+   "name": "Bing News: \"One80\" last mile delivery insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 129
+  },
+  {
+   "source_id": "bing:\"Specialty Program Group\" transportation",
+   "name": "Bing News: \"Specialty Program Group\" transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 140
+  },
+  {
+   "source_id": "bing:\"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "name": "Bing News: \"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 164
+  },
+  {
+   "source_id": "bing:\"HDVI\" insurance",
+   "name": "Bing News: \"HDVI\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 8,
+   "error": null,
+   "ms": 117
+  },
+  {
+   "source_id": "bing:\"Cover Whale\"",
+   "name": "Bing News: \"Cover Whale\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 149
+  },
+  {
+   "source_id": "bing:\"InShare\" insurance delivery",
+   "name": "Bing News: \"InShare\" insurance delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 137
+  },
+  {
+   "source_id": "bing:\"TrueNorth\" final mile insurance",
+   "name": "Bing News: \"TrueNorth\" final mile insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 166
+  },
+  {
+   "source_id": "bing:\"Asero\" insurance transportation",
+   "name": "Bing News: \"Asero\" insurance transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 127
+  },
+  {
+   "source_id": "bing:Amazon \"delivery service partner\" insurance",
+   "name": "Bing News: Amazon \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 225
+  },
+  {
+   "source_id": "bing:\"last-mile delivery\" insurance",
+   "name": "Bing News: \"last-mile delivery\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 11,
+   "error": null,
+   "ms": 268
+  },
+  {
+   "source_id": "bing:\"delivery fleet\" insurance launch",
+   "name": "Bing News: \"delivery fleet\" insurance launch",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 153
+  },
+  {
+   "source_id": "bing:\"delivery service partner\" insurance",
+   "name": "Bing News: \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 173
+  },
+  {
+   "source_id": "bing:gig delivery drivers \"commercial auto\" insurance",
+   "name": "Bing News: gig delivery drivers \"commercial auto\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 174
+  },
+  {
+   "source_id": "bing:insurtech \"commercial auto\" funding",
+   "name": "Bing News: insurtech \"commercial auto\" funding",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 172
+  },
+  {
+   "source_id": "bing:telematics insurance fleet MGA",
+   "name": "Bing News: telematics insurance fleet MGA",
+   "kind": "search",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 172
+  },
+  {
+   "source_id": "bing:\"commercial auto\" insurance rates",
+   "name": "Bing News: \"commercial auto\" insurance rates",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 153
+  },
+  {
+   "source_id": "bing:\"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "name": "Bing News: \"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 277
+  },
+  {
+   "source_id": "bing:\"tort reform\" trucking OR delivery",
+   "name": "Bing News: \"tort reform\" trucking OR delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 171
+  },
+  {
+   "source_id": "bing:Amazon DSP delivery contractors",
+   "name": "Bing News: Amazon DSP delivery contractors",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 167
+  },
+  {
+   "source_id": "bing:parcel delivery volumes",
+   "name": "Bing News: parcel delivery volumes",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 193
+  },
+  {
+   "source_id": "bing:\"commercial auto\" market outlook report",
+   "name": "Bing News: \"commercial auto\" market outlook report",
+   "kind": "search",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 165
+  },
+  {
+   "source_id": "bing:last-mile delivery market report",
+   "name": "Bing News: last-mile delivery market report",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 154
+  },
+  {
+   "source_id": "bing:tariffs freight trucking costs",
+   "name": "Bing News: tariffs freight trucking costs",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 223
+  },
+  {
+   "source_id": "bing:FMCSA insurance minimum",
+   "name": "Bing News: FMCSA insurance minimum",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 241
+  },
+  {
+   "source_id": "bing:delivery driver independent contractor law",
+   "name": "Bing News: delivery driver independent contractor law",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 161
+  },
+  {
+   "source_id": "fedreg:motor carrier insurance",
+   "name": "Federal Register: motor carrier insurance",
+   "kind": "api",
+   "status": "ok",
+   "items": 3,
+   "error": null,
+   "ms": 56
+  },
+  {
+   "source_id": "fedreg:financial responsibility motor carriers",
+   "name": "Federal Register: financial responsibility motor carriers",
+   "kind": "api",
+   "status": "ok",
+   "items": 7,
+   "error": null,
+   "ms": 224
+  },
+  {
+   "source_id": "fedreg:FMCSA delivery",
+   "name": "Federal Register: FMCSA delivery",
+   "kind": "api",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 83
+  },
+  {
+   "source_id": "sec:\"last-mile delivery\" \"commercial auto\"",
+   "name": "SEC EDGAR: \"last-mile delivery\" \"commercial auto\"",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "sec:\"delivery service partners\" insurance",
+   "name": "SEC EDGAR: \"delivery service partners\" insurance",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "page:one80_lastmile",
+   "name": "Page watch: One80 Last Mile Delivery program",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 1316
+  },
+  {
+   "source_id": "page:progressive_proview",
+   "name": "Page watch: Progressive Snapshot ProView",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 904
+  },
+  {
+   "source_id": "page:bbrown_lastmile",
+   "name": "Page watch: Brown & Brown last/final-mile page",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 150
+  },
+  {
+   "source_id": "page:truenorth_finalmile",
+   "name": "Page watch: TrueNorth Final Mile",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 372
+  },
+  {
+   "source_id": "page:asero_transport",
+   "name": "Page watch: Asero Transportation programs",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 146
+  },
+  {
+   "source_id": "page:marsh_dsp",
+   "name": "Page watch: Marsh Amazon DSP insurance",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 390
+  },
+  {
+   "source_id": "page:inshare_geotab",
+   "name": "Page watch: InShare on Geotab Marketplace",
+   "kind": "page",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 2175
+  }
+ ],
+ "llm_usage": {
+  "input_tokens": 5471,
+  "output_tokens": 4342,
+  "calls": 3,
+  "errors": 0,
+  "provider": "gemini",
+  "by_model": {
+   "gemini-flash-latest": 3
+  }
+ },
+ "llm_errors": [],
+ "new": [
+  {
+   "id": "ev_05119258cdfd",
+   "title": "Mamdani’s new law pits New York against Amazon and aims to improve delivery workers’ conditions",
+   "url": "https://www.cronista.com/en/today/mamdanis-new-law-pits-new-york-against-amazon-and-aims-to-improve-delivery-workers-conditions/",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 4,
+   "last_mile_fit": 0.9,
+   "summary": "New York legislation targets delivery company practices by restricting subcontracting, mandating workplace safety standards, and imposing operational obligations.",
+   "evidence_quote": "The measure seeks to limit subcontracting, improve workplace safety and set new obligations for delivery companies.",
+   "companies": [
+    "Amazon"
+   ],
+   "implication": "Measures limiting subcontracting directly challenge the Amazon DSP operating model in NY, potentially altering fleet ownership, liability, and commercial auto purchasing structures.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2027-01-01T03:38:00Z",
+   "date_known": true,
+   "first_seen": "2027-01-01T21:00:53Z",
+   "first_run": "2027-01-01T21-00-53Z",
+   "last_seen": "2027-01-01T21:00:53Z",
+   "last_updated_run": "2027-01-01T21-00-53Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "discovery",
+   "fingerprints": [
+    "05119258cdfd"
+   ],
+   "sources": [
+    {
+     "url": "https://www.cronista.com/en/today/mamdanis-new-law-pits-new-york-against-amazon-and-aims-to-improve-delivery-workers-conditions/",
+     "publisher": "El Cronista",
+     "publisher_key": "el cronista",
+     "published": "2027-01-01T03:38:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"last-mile delivery\" insurance"
+    }
+   ],
+   "best_tier": 3,
+   "score": 72.5,
+   "age_days": 0.7,
+   "score_parts": {
+    "materiality": 4,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.93,
+    "last_mile_fit": 0.9
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_fd93aa2640a4",
+   "title": "Rising USPS shipping costs force small businesses to rely on SpeedX and UniUni despite customer backlash",
+   "url": "https://www.msn.com/en-us/news/other/rising-usps-shipping-costs-force-small-businesses-to-rely-on-speedx-and-uniuni-despite-customer-backlash/ar-AA2kJRUI",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "tailwind",
+   "materiality": 3,
+   "last_mile_fit": 0.8,
+   "summary": "Rising USPS postal rates are driving small businesses toward low-cost regional delivery networks including SpeedX and UniUni.",
+   "evidence_quote": "American small businesses are increasingly turning to low-cost delivery companies such as SpeedX and UniUni",
+   "companies": [
+    "SpeedX",
+    "UniUni",
+    "USPS"
+   ],
+   "implication": "Growth in independent regional parcel networks expands the pool of middle- and last-mile courier fleets needing commercial auto coverage.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2027-01-01T05:52:21Z",
+   "date_known": true,
+   "first_seen": "2027-01-01T21:00:53Z",
+   "first_run": "2027-01-01T21-00-53Z",
+   "last_seen": "2027-01-01T21:00:53Z",
+   "last_updated_run": "2027-01-01T21-00-53Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "fd93aa2640a4"
+   ],
+   "sources": [
+    {
+     "url": "https://www.msn.com/en-us/news/other/rising-usps-shipping-costs-force-small-businesses-to-rely-on-speedx-and-uniuni-despite-customer-backlash/ar-AA2kJRUI",
+     "publisher": "Minneapolis Bulletin on MSN",
+     "publisher_key": "minneapolis bulletin on msn",
+     "published": "2027-01-01T05:52:21Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "tariffs freight trucking costs"
+    }
+   ],
+   "best_tier": 3,
+   "score": 63.6,
+   "age_days": 0.6,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.94,
+    "last_mile_fit": 0.8
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_6c70ee6c6547",
+   "title": "Man rams delivery car, pulls revolver on driver",
+   "url": "https://www.wsbtv.com/news/local/hall-county/man-rams-delivery-car-pulls-revolver-driver/KBYUWXGPEBH2HCACRJGP5SD7DU/",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.5,
+   "summary": "A Georgia man faces multiple charges after intentionally ramming a delivery vehicle and threatening the driver with a firearm.",
+   "evidence_quote": "rammed his car into a delivery car and pulled a gun on the driver.",
+   "companies": [],
+   "implication": "Context only. Highlights ongoing road-violence and physical damage exposures facing urban and suburban delivery drivers.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2027-01-01T12:30:00Z",
+   "date_known": true,
+   "first_seen": "2027-01-01T21:00:53Z",
+   "first_run": "2027-01-01T21-00-53Z",
+   "last_seen": "2027-01-01T21:00:53Z",
+   "last_updated_run": "2027-01-01T21-00-53Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "6c70ee6c6547"
+   ],
+   "sources": [
+    {
+     "url": "https://www.wsbtv.com/news/local/hall-county/man-rams-delivery-car-pulls-revolver-driver/KBYUWXGPEBH2HCACRJGP5SD7DU/",
+     "publisher": "WSB-TV Channel 2",
+     "publisher_key": "wsb-tv channel 2",
+     "published": "2027-01-01T12:30:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    }
+   ],
+   "best_tier": 3,
+   "score": 53.0,
+   "age_days": 0.4,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.97,
+    "last_mile_fit": 0.5
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_a9c45927c685",
+   "title": "A fuel tanker burned on I-285 in Tucker, Ga., closing it for 8 hours. Federal law asks gas haulers for the same $1 million as in 1985",
+   "url": "https://www.msn.com/en-us/news/other/a-fuel-tanker-burned-on-i-285-in-tucker-ga-closing-it-for-8-hours-federal-law-asks-gas-haulers-for-the-same-1-million-as-in-1985/ar-AA2kKfZz",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.1,
+   "summary": "An Atlanta tanker fire highlighted that federal minimum financial responsibility requirements for hazardous material haulers remain unchanged since 1985.",
+   "evidence_quote": "Federal law asks gas haulers for the same $1 million as in 1985",
+   "companies": [],
+   "implication": "Context only. Focuses on heavy hazardous tanker minimums rather than parcel and light delivery van requirements.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2027-01-01T09:54:25Z",
+   "date_known": true,
+   "first_seen": "2027-01-01T21:00:53Z",
+   "first_run": "2027-01-01T21-00-53Z",
+   "last_seen": "2027-01-01T21:00:53Z",
+   "last_updated_run": "2027-01-01T21-00-53Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "a9c45927c685"
+   ],
+   "sources": [
+    {
+     "url": "https://www.msn.com/en-us/news/other/a-fuel-tanker-burned-on-i-285-in-tucker-ga-closing-it-for-8-hours-federal-law-asks-gas-haulers-for-the-same-1-million-as-in-1985/ar-AA2kKfZz",
+     "publisher": "The Auto Wire on MSN",
+     "publisher_key": "the auto wire on msn",
+     "published": "2027-01-01T09:54:25Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "FMCSA insurance minimum"
+    }
+   ],
+   "best_tier": 3,
+   "score": 48.8,
+   "age_days": 0.5,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.96,
+    "last_mile_fit": 0.1
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_5fcc68a4cc7f",
+   "title": "New laws in New York and New Jersey for 2027: Here's what changed",
+   "url": "https://www.yahoo.com/news/politics/articles/laws-york-jersey-2027-heres-154028235.html",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 1,
+   "last_mile_fit": 0.1,
+   "summary": "New York and New Jersey introduced regulatory updates for 2027 concerning wages, toll rates, artificial intelligence, and healthcare.",
+   "evidence_quote": "Drivers crossing the Hudson will pay more, and new rules on artificial intelligence and health insurance",
+   "companies": [],
+   "implication": "Context only. Regional toll increases slightly lift courier overhead but lack direct underwriting implications.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2027-01-01T07:39:00Z",
+   "date_known": true,
+   "first_seen": "2027-01-01T21:00:53Z",
+   "first_run": "2027-01-01T21-00-53Z",
+   "last_seen": "2027-01-01T21:00:53Z",
+   "last_updated_run": "2027-01-01T21-00-53Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "5fcc68a4cc7f"
+   ],
+   "sources": [
+    {
+     "url": "https://www.yahoo.com/news/politics/articles/laws-york-jersey-2027-heres-154028235.html",
+     "publisher": "Yahoo",
+     "publisher_key": "yahoo",
+     "published": "2027-01-01T07:39:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    }
+   ],
+   "best_tier": 3,
+   "score": 40.7,
+   "age_days": 0.6,
+   "score_parts": {
+    "materiality": 1,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.95,
+    "last_mile_fit": 0.1
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  }
+ ],
+ "updated": [
+  {
+   "id": "ev_c549ed8e3523",
+   "title": "UPS Stock Is Up 9 Straight Days While It Fights to Get Its Packages Back",
+   "url": "https://www.aol.com/articles/ups-stock-9-straight-days-193204000.html",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 2,
+   "last_mile_fit": 0.5,
+   "summary": "UPS faces legal and operational fallout after a contractor collapsed with 170,000 parcels locked inside.",
+   "evidence_quote": "UPS Stock Is Up 9 Straight Days While It Fights to Get Its Packages Back",
+   "companies": [
+    "UPS"
+   ],
+   "implication": "Contractor instability and carrier outsourcing risks highlight the operational volatility facing parcel delivery networks.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-30T11:32:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-30T20:26:43Z",
+   "first_run": "2026-12-30T20-26-43Z",
+   "last_seen": "2027-01-01T21:00:53Z",
+   "last_updated_run": "2027-01-01T21-00-53Z",
+   "update_note": "New corroborating source: 24/7 Wall St.",
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "c549ed8e3523"
+   ],
+   "sources": [
+    {
+     "url": "https://www.aol.com/articles/ups-stock-9-straight-days-193204000.html",
+     "publisher": "AOL",
+     "publisher_key": "aol",
+     "published": "2026-12-30T11:32:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "parcel delivery volumes"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ups-stock-9-straight-days-193204517.html",
+     "publisher": "Yahoo Finance",
+     "publisher_key": "yahoo finance",
+     "published": "2026-12-30T11:32:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "last-mile delivery market report"
+    },
+    {
+     "url": "https://247wallst.com/investing/2026/12/30/ups-stock-is-up-9-straight-days-while-it-fights-to-get-its-packages-back/",
+     "publisher": "24/7 Wall St.",
+     "publisher_key": "24/7 wall st.",
+     "published": "2026-12-30T11:32:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "parcel delivery volumes"
+    }
+   ],
+   "best_tier": 3,
+   "score": 53.3,
+   "age_days": 2.4,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.79,
+    "last_mile_fit": 0.5
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "general news, 3 independent publishers"
+  }
+ ],
+ "late_discoveries": [],
+ "quarantine": [],
+ "decisions": [
+  {
+   "title": "A City of 32 Million Looks Up: Chongqing Marks New Year 2027 With a Flawless 10,000-Drone Light Show",
+   "url": "https://www.ibtimes.co.uk/chongqing-10000-drone-show-new-year-2027-1842382",
+   "publisher": "International Business Times UK",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "A fleet of 10,000 drones illuminated Chongqing's skies for the 2027 New Year",
+   "note": "Chongqing celebrated New Year 2027 with a light show featuring a fleet of 10,000 choreographed aerial drones."
+  },
+  {
+   "title": "Man rams delivery car, pulls revolver on driver",
+   "url": "https://www.wsbtv.com/news/local/hall-county/man-rams-delivery-car-pulls-revolver-driver/KBYUWXGPEBH2HCACRJGP5SD7DU/",
+   "publisher": "WSB-TV Channel 2",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "rammed his car into a delivery car and pulled a gun on the driver.",
+   "note": "Context only. Highlights ongoing road-violence and physical damage exposures facing urban and suburban delivery drivers."
+  },
+  {
+   "title": "Social Security payment schedule for January: When to expect your 2027 COLA",
+   "url": "https://finance.yahoo.com/personal-finance/banking/article/social-security-payment-schedule-for-january-when-to-expect-your-2027-cola-202704720.html",
+   "publisher": "Yahoo Finance",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "The exact date you can expect to receive your Social Security payment",
+   "note": "An overview outlining payment dates and eligibility criteria for Social Security cost-of-living adjustments in January 2027."
+  },
+  {
+   "title": "Final score and 3 more bold predictions for Oklahoma's Citrus Bowl matchup vs. Wisconsin",
+   "url": "https://www.msn.com/en-us/news/other/final-score-and-3-more-bold-predictions-for-oklahomas-citrus-bowl-matchup-vs-wisconsin/ar-AA2kKX1f",
+   "publisher": "Stormin in Norman on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Citrus Bowl matchup vs. Wisconsin",
+   "note": "Game predictions for the college football Citrus Bowl contest between Oklahoma and Wisconsin."
+  },
+  {
+   "title": "Fastly vs. Okta: Here's What Revenue Trends Tell Investors About These Growth Stocks",
+   "url": "https://www.fool.com/coverage/charts/2027/01/01/fastly-vs-okta-here-s-what-revenue-trends-tell-investors-about-these-growth-stocks/",
+   "publisher": "The Motley Fool",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Both Fastly and Okta saw revenue rise every quarter over the past two years",
+   "note": "Financial commentary reviewing historical quarterly revenue performance for enterprise software companies Fastly and Okta."
+  },
+  {
+   "title": "China Extends Tariff Suspensions on Canadian Agricultural and Seafood Imports Through 2028",
+   "url": "https://cn.ibtimes.com/china-extends-tariff-suspensions-canadian-imports-2028-1813111",
+   "publisher": "International Business Times",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "China will suspend additional tariffs on selected Canadian agricultural and seafood imports through December 2028",
+   "note": "China extended tariff suspensions on Canadian agricultural and seafood exports through the end of 2028."
+  },
+  {
+   "title": "Internet disruptions reported across Iran before January protest anniversary",
+   "url": "https://www.iranintl.com/en/202701016742",
+   "publisher": "Iran International",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Internet access was disrupted in dozens of cities across Iran on Friday",
+   "note": "Widespread internet outages were reported across Iranian cities leading up to a protest anniversary."
+  },
+  {
+   "title": "Comex Update: Silver Is Flashing Early Warning Signs Of A Big Move Up",
+   "url": "https://seekingalpha.com/article/4981449-comex-update-silver-is-flashing-early-warning-signs-of-big-move-up",
+   "publisher": "Seeking Alpha",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "The Comex delivery volume of gold in December was the highest since June",
+   "note": "Comex commodity data showed elevated December physical settlement volumes for gold and silver contracts."
+  },
+  {
+   "title": "A fuel tanker burned on I-285 in Tucker, Ga., closing it for 8 hours. Federal law asks gas haulers for the same $1 million as in 1985",
+   "url": "https://www.msn.com/en-us/news/other/a-fuel-tanker-burned-on-i-285-in-tucker-ga-closing-it-for-8-hours-federal-law-asks-gas-haulers-for-the-same-1-million-as-in-1985/ar-AA2kKfZz",
+   "publisher": "The Auto Wire on MSN",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Federal law asks gas haulers for the same $1 million as in 1985",
+   "note": "Context only. Focuses on heavy hazardous tanker minimums rather than parcel and light delivery van requirements."
+  },
+  {
+   "title": "Lucid Tumbled 73% in 2026 Ahead of Its Fourth-Quarter Delivery Report. What Will It Take to Get LCID Stock Back to $3.50?",
+   "url": "https://247wallst.com/investing/2027/01/01/lucid-tumbled-73-in-2026-ahead-of-its-fourth-quarter-delivery-report-what-will-it-take-to-get-lcid-stock-back-to-3-50/",
+   "publisher": "24/7 Wall St.",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Lucid Tumbled 73% in 2026 Ahead of Its Fourth-Quarter Delivery Report.",
+   "note": "Electric vehicle manufacturer Lucid saw its stock drop substantially in 2026 ahead of quarterly vehicle delivery results."
+  },
+  {
+   "title": "New laws in New York and New Jersey for 2027: Here's what changed",
+   "url": "https://www.yahoo.com/news/politics/articles/laws-york-jersey-2027-heres-154028235.html",
+   "publisher": "Yahoo",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Drivers crossing the Hudson will pay more, and new rules on artificial intelligence and health insurance",
+   "note": "Context only. Regional toll increases slightly lift courier overhead but lack direct underwriting implications."
+  },
+  {
+   "title": "Man’s felony status a turn-on for drunk woman: Mayfield Heights Police Blotter",
+   "url": "https://www.cleveland.com/community/2027/01/mans-felony-status-a-turn-on-for-drunk-woman-mayfield-heights-police-blotter.html",
+   "publisher": "cleveland.com",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "A resident of the Drake apartments reported Dec. 19 that he was assaulted",
+   "note": "A local Ohio police report details an assault report stemming from a domestic disagreement between acquaintances."
+  },
+  {
+   "title": "Rising USPS shipping costs force small businesses to rely on SpeedX and UniUni despite customer backlash",
+   "url": "https://www.msn.com/en-us/news/other/rising-usps-shipping-costs-force-small-businesses-to-rely-on-speedx-and-uniuni-despite-customer-backlash/ar-AA2kJRUI",
+   "publisher": "Minneapolis Bulletin on MSN",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "American small businesses are increasingly turning to low-cost delivery companies such as SpeedX and UniUni",
+   "note": "Growth in independent regional parcel networks expands the pool of middle- and last-mile courier fleets needing commercial auto coverage."
+  },
+  {
+   "title": "If Congress revisits tariffs, could your household costs change?",
+   "url": "https://www.msn.com/en-us/news/other/if-congress-revisits-tariffs-could-your-household-costs-change/ar-AA2kKh4J",
+   "publisher": "MoneyLion on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "See which everyday purchases could feel tariff changes first",
+   "note": "An analysis assessing how potential congressional tariff policies could impact everyday household retail costs."
+  },
+  {
+   "title": "Dietitians Suggest Swapping the Oats in Your Oatmeal for a High-Protein Seed",
+   "url": "https://www.verywellhealth.com/swap-oatmeal-for-a-high-protein-seed-12360510",
+   "publisher": "Verywell Health",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Dietitians Suggest Swapping the Oats in Your Oatmeal for a High-Protein Seed",
+   "note": "Nutritionists discuss dietary benefits of incorporating quinoa into traditional oatmeal breakfasts."
+  },
+  {
+   "title": "NFLSU rookie check-in: Week 17",
+   "url": "https://www.msn.com/en-us/sports/football/nflsu-rookie-check-in-week-17/ar-AA2kJJSS",
+   "publisher": "And The Valley Shook on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "A mostly quiet week from the class.",
+   "note": "A performance summary of LSU alumni playing in week 17 of the NFL regular season."
+  },
+  {
+   "title": "Catastrophe Reinsurance Is 17% Cheaper. The Number to Watch Is 13%",
+   "url": "https://www.ainvest.com/news/catastrophe-reinsurance-is-17-percent-cheaper-the-number-to-watch-is-13-percent-2701/",
+   "publisher": "ainvest",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Global property-catastrophe reinsurance rates fell about 15%–17% at the Jan. 1, 2027 renewal",
+   "note": "Global property-catastrophe reinsurance rates fell approximately 15% to 17% during the January 1, 2027 renewal period."
+  },
+  {
+   "title": "Predicting Iowa vs. Notre Dame in the Cotton Bowl CFP quarterfinal",
+   "url": "https://fansided.com/college-football/predicting-iowa-vs-notre-dame-in-the-cotton-bowl-cfp-quarterfinal",
+   "publisher": "FanSided",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Predicting Iowa vs. Notre Dame in the Cotton Bowl CFP quarterfinal",
+   "note": "Predictions and preview analysis for the Cotton Bowl playoff game between Iowa and Notre Dame."
+  },
+  {
+   "title": "The 3 Best High-Limit Cards You Can Apply for in January 2027",
+   "url": "https://www.fool.com/money/credit-cards/articles/the-3-best-high-limit-cards-you-can-apply-for-in-january-2027/",
+   "publisher": "The Motley Fool",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "The 3 Best High-Limit Cards You Can Apply for in January 2027",
+   "note": "Recommendations and consumer credit advice regarding high-limit credit card applications for January 2027."
+  },
+  {
+   "title": "Mamdani’s new law pits New York against Amazon and aims to improve delivery workers’ conditions",
+   "url": "https://www.cronista.com/en/today/mamdanis-new-law-pits-new-york-against-amazon-and-aims-to-improve-delivery-workers-conditions/",
+   "publisher": "El Cronista",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 4,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "The measure seeks to limit subcontracting, improve workplace safety and set new obligations for delivery companies.",
+   "note": "Measures limiting subcontracting directly challenge the Amazon DSP operating model in NY, potentially altering fleet ownership, liability, and commercial auto purchasing structures."
+  },
+  {
+   "title": "Where will Chelsea's Chizaram Ezenwata fall amongst Nigeria's Premier League wonderkids?",
+   "url": "https://www.espn.com/espn/story/_/id/50936486/chelsea-chizaram-ezenwata-nigeria-premier-league-wonderkids",
+   "publisher": "ESPN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Ezenwata, November's Premier League 2 Player of the Month, enjoyed a bright debut",
+   "note": "Sports article discussing soccer player Chizaram Ezenwata and his career prospects in the Premier League."
+  },
+  {
+   "title": "What Should Happen to Prisoners on Death Row? States Diverge Wildly on the Answer.",
+   "url": "https://www.nytimes.com/2027/01/01/magazine/death-row-governors-capital-punishment.html",
+   "publisher": "The New York Times",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Gavin Newsom set out to empty California’s death row.",
+   "note": "Article covering California's policy approaches and state divergence regarding death row inmates."
+  },
+  {
+   "title": "Financing the Last Mile in Delhi-NCR Housing",
+   "url": "https://therealtytoday.com/news/expert-opinion/financing-the-last-mile-in-delhi-ncr-housing",
+   "publisher": "therealtytoday",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Structured financing can help complete stalled Delhi-NCR housing projects",
+   "note": "Article analyzing structured financing for stalled residential housing development projects in Delhi-NCR, India."
+  },
+  {
+   "title": "Understanding Your Legal Options After a Winter Weather Car Accident",
+   "url": "https://www.tidewaternews.com/lifestyle/understanding-your-legal-options-after-a-winter-weather-car-accident/",
+   "publisher": "Tidewater News",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Winter weather can make even familiar roads difficult to navigate.",
+   "note": "Generic legal advice article explaining consumer legal options after winter weather car accidents in Virginia and West Virginia."
+  },
+  {
+   "title": "41,403 The Progressive Corporation $PGR Shares Sold by Sycomore Asset Management",
+   "url": "https://www.americanbankingnews.com/2027/01/01/41403-the-progressive-corporation-pgr-shares-sold-by-sycomore-asset-management.html",
+   "publisher": "American Banking and Market News",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Sycomore Asset Management decreased its holdings in shares of The Progressive Corporation",
+   "note": "Sycomore Asset Management reduced its investment holdings in The Progressive Corporation during the third quarter."
+  },
+  {
+   "title": "RailTel Corporation Of India Ltd. Announces Receipt Of Letter Of Acceptance From Technology Division, Department Of Posts For Provision Of Map Location Services",
+   "url": "https://www.marketscreener.com/news/railtel-corporation-of-india-ltd-announces-receipt-of-letter-of-acceptance-from-technology-division-ce7959d9df8bf221",
+   "publisher": "MarketScreener",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "RailTel Corporation of India Ltd. announced that it has received the Letter of Acceptance from Technology Division, Department Of Posts.",
+   "note": "RailTel Corporation received acceptance from India's Department of Posts to supply map location APIs and SDKs."
+  },
+  {
+   "title": "长存控股科创板IPO，因财报更新中止审核",
+   "url": "https://finance.sina.com.cn/wm/2026-12-31/doc-inkfzuqw8848093.shtml",
+   "publisher": "新浪财经",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "长存控股科创板IPO，因财报更新中止审核",
+   "note": "Chinese semiconductor manufacturer ChangXin Storage had its STAR Market IPO review temporarily suspended due to expired financial data."
+  },
+  {
+   "title": "Gaspreise in Georgien steigen ab 1. Januar deutlich: Für einige Verbraucher um bis zu knapp 58 Prozent",
+   "url": "https://zamin.uz/de/welt/230883-gaspreise-in-georgien-steigen-ab-1-januar-deutlich-fur-einige-verbraucher-um-bis-zu-knapp-58-prozent.html",
+   "publisher": "Zamin.uz",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest",
+   "evidence_quote": "Ab dem 1. Januar 2027 wird in Georgien ein zweistufiges Tarifsystem für die Erdgasversorgung privater Haushalte eingeführt.",
+   "note": "Report on residential natural gas prices rising significantly in the country of Georgia under a two-tier tariff system."
+  }
+ ],
+ "digest": "- New York legislation restricts delivery subcontracting and mandates safety standards, directly challenging the Amazon DSP model and potentially reshaping fleet liability and commercial auto insurance purchasing structures for last"
+}
