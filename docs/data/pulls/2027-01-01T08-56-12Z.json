@@ -1,0 +1,1396 @@
+{
+ "run_id": "2027-01-01T08-56-12Z",
+ "run_url": "https://github.com/shubhamkumar14/nirvana-intel-monitor/actions/runs/53115992319",
+ "trigger": "schedule",
+ "repo": "shubhamkumar14/nirvana-intel-monitor",
+ "date": "2027-01-01",
+ "started": "2027-01-01T08:56:12Z",
+ "duration_s": 197.5,
+ "baseline": false,
+ "previous_run": "2026-12-31T20-41-32Z",
+ "previous_started": "2026-12-31T20:41:32Z",
+ "classifier": "llm",
+ "model": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+ "counts": {
+  "raw": 371,
+  "unique": 346,
+  "known_skipped": 316,
+  "attached_existing": 2,
+  "prefiltered_out": 5,
+  "too_old": 0,
+  "deferred": 0,
+  "classified": 23,
+  "irrelevant": 14,
+  "quarantined": 0,
+  "new_events": 9,
+  "updated_events": 2,
+  "late_discoveries": 0,
+  "classifier_errors": 0,
+  "new_source_baseline": 0
+ },
+ "evals": {
+  "source_success_rate": 0.958,
+  "verification_pass_rate": 1.0,
+  "date_coverage": 1.0,
+  "median_age_days_new": 1.1,
+  "dedup_ratio": 0.934,
+  "relevance_rate": 0.391
+ },
+ "health": [
+  {
+   "source_id": "insurancejournal",
+   "name": "Insurance Journal",
+   "kind": "rss",
+   "status": "ok",
+   "items": 30,
+   "error": null,
+   "ms": 416
+  },
+  {
+   "source_id": "carriermanagement",
+   "name": "Carrier Management",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 420
+  },
+  {
+   "source_id": "supplychaindive",
+   "name": "Supply Chain Dive",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 102
+  },
+  {
+   "source_id": "freightwaves",
+   "name": "FreightWaves",
+   "kind": "rss",
+   "status": "ok",
+   "items": 56,
+   "error": null,
+   "ms": 216
+  },
+  {
+   "source_id": "prn_insurance",
+   "name": "PR Newswire - Insurance",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 48
+  },
+  {
+   "source_id": "techcrunch",
+   "name": "TechCrunch",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 78
+  },
+  {
+   "source_id": "reinsurancenews",
+   "name": "Reinsurance News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 204
+  },
+  {
+   "source_id": "repairerdriven",
+   "name": "Repairer Driven News",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 104
+  },
+  {
+   "source_id": "artemis",
+   "name": "Artemis",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 199
+  },
+  {
+   "source_id": "bing:\"LEEO\" insurance OR \"Fairmatic\"",
+   "name": "Bing News: \"LEEO\" insurance OR \"Fairmatic\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 6,
+   "error": null,
+   "ms": 292
+  },
+  {
+   "source_id": "bing:Progressive \"commercial auto\"",
+   "name": "Bing News: Progressive \"commercial auto\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 5,
+   "error": null,
+   "ms": 197
+  },
+  {
+   "source_id": "bing:\"One80\" last mile delivery insurance",
+   "name": "Bing News: \"One80\" last mile delivery insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 5,
+   "error": null,
+   "ms": 133
+  },
+  {
+   "source_id": "bing:\"Specialty Program Group\" transportation",
+   "name": "Bing News: \"Specialty Program Group\" transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 142
+  },
+  {
+   "source_id": "bing:\"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "name": "Bing News: \"final mile\" insurance \"Risk Strategies\" OR \"Brown & Brown\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 188
+  },
+  {
+   "source_id": "bing:\"HDVI\" insurance",
+   "name": "Bing News: \"HDVI\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 8,
+   "error": null,
+   "ms": 138
+  },
+  {
+   "source_id": "bing:\"Cover Whale\"",
+   "name": "Bing News: \"Cover Whale\"",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 155
+  },
+  {
+   "source_id": "bing:\"InShare\" insurance delivery",
+   "name": "Bing News: \"InShare\" insurance delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 149
+  },
+  {
+   "source_id": "bing:\"TrueNorth\" final mile insurance",
+   "name": "Bing News: \"TrueNorth\" final mile insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 170
+  },
+  {
+   "source_id": "bing:\"Asero\" insurance transportation",
+   "name": "Bing News: \"Asero\" insurance transportation",
+   "kind": "search",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 152
+  },
+  {
+   "source_id": "bing:Amazon \"delivery service partner\" insurance",
+   "name": "Bing News: Amazon \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 2,
+   "error": null,
+   "ms": 170
+  },
+  {
+   "source_id": "bing:\"last-mile delivery\" insurance",
+   "name": "Bing News: \"last-mile delivery\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 10,
+   "error": null,
+   "ms": 158
+  },
+  {
+   "source_id": "bing:\"delivery fleet\" insurance launch",
+   "name": "Bing News: \"delivery fleet\" insurance launch",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 148
+  },
+  {
+   "source_id": "bing:\"delivery service partner\" insurance",
+   "name": "Bing News: \"delivery service partner\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 172
+  },
+  {
+   "source_id": "bing:gig delivery drivers \"commercial auto\" insurance",
+   "name": "Bing News: gig delivery drivers \"commercial auto\" insurance",
+   "kind": "search",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 167
+  },
+  {
+   "source_id": "bing:insurtech \"commercial auto\" funding",
+   "name": "Bing News: insurtech \"commercial auto\" funding",
+   "kind": "search",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 138
+  },
+  {
+   "source_id": "bing:telematics insurance fleet MGA",
+   "name": "Bing News: telematics insurance fleet MGA",
+   "kind": "search",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 111
+  },
+  {
+   "source_id": "bing:\"commercial auto\" insurance rates",
+   "name": "Bing News: \"commercial auto\" insurance rates",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 148
+  },
+  {
+   "source_id": "bing:\"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "name": "Bing News: \"nuclear verdicts\" OR \"social inflation\" auto liability",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 130
+  },
+  {
+   "source_id": "bing:\"tort reform\" trucking OR delivery",
+   "name": "Bing News: \"tort reform\" trucking OR delivery",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 142
+  },
+  {
+   "source_id": "bing:Amazon DSP delivery contractors",
+   "name": "Bing News: Amazon DSP delivery contractors",
+   "kind": "search",
+   "status": "ok",
+   "items": 3,
+   "error": null,
+   "ms": 138
+  },
+  {
+   "source_id": "bing:parcel delivery volumes",
+   "name": "Bing News: parcel delivery volumes",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 135
+  },
+  {
+   "source_id": "bing:\"commercial auto\" market outlook report",
+   "name": "Bing News: \"commercial auto\" market outlook report",
+   "kind": "search",
+   "status": "ok",
+   "items": 4,
+   "error": null,
+   "ms": 131
+  },
+  {
+   "source_id": "bing:last-mile delivery market report",
+   "name": "Bing News: last-mile delivery market report",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 266
+  },
+  {
+   "source_id": "bing:tariffs freight trucking costs",
+   "name": "Bing News: tariffs freight trucking costs",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 198
+  },
+  {
+   "source_id": "bing:FMCSA insurance minimum",
+   "name": "Bing News: FMCSA insurance minimum",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 232
+  },
+  {
+   "source_id": "bing:delivery driver independent contractor law",
+   "name": "Bing News: delivery driver independent contractor law",
+   "kind": "search",
+   "status": "ok",
+   "items": 12,
+   "error": null,
+   "ms": 158
+  },
+  {
+   "source_id": "fedreg:motor carrier insurance",
+   "name": "Federal Register: motor carrier insurance",
+   "kind": "api",
+   "status": "ok",
+   "items": 3,
+   "error": null,
+   "ms": 152
+  },
+  {
+   "source_id": "fedreg:financial responsibility motor carriers",
+   "name": "Federal Register: financial responsibility motor carriers",
+   "kind": "api",
+   "status": "ok",
+   "items": 7,
+   "error": null,
+   "ms": 80
+  },
+  {
+   "source_id": "fedreg:FMCSA delivery",
+   "name": "Federal Register: FMCSA delivery",
+   "kind": "api",
+   "status": "ok",
+   "items": 20,
+   "error": null,
+   "ms": 56
+  },
+  {
+   "source_id": "sec:\"last-mile delivery\" \"commercial auto\"",
+   "name": "SEC EDGAR: \"last-mile delivery\" \"commercial auto\"",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "sec:\"delivery service partners\" insurance",
+   "name": "SEC EDGAR: \"delivery service partners\" insurance",
+   "kind": "api",
+   "status": "error",
+   "items": 0,
+   "error": "SEC_USER_AGENT not set (SEC requires 'Name email' user agent)",
+   "ms": 0
+  },
+  {
+   "source_id": "page:one80_lastmile",
+   "name": "Page watch: One80 Last Mile Delivery program",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 1278
+  },
+  {
+   "source_id": "page:progressive_proview",
+   "name": "Page watch: Progressive Snapshot ProView",
+   "kind": "page",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 626
+  },
+  {
+   "source_id": "page:bbrown_lastmile",
+   "name": "Page watch: Brown & Brown last/final-mile page",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 139
+  },
+  {
+   "source_id": "page:truenorth_finalmile",
+   "name": "Page watch: TrueNorth Final Mile",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 397
+  },
+  {
+   "source_id": "page:asero_transport",
+   "name": "Page watch: Asero Transportation programs",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 124
+  },
+  {
+   "source_id": "page:marsh_dsp",
+   "name": "Page watch: Marsh Amazon DSP insurance",
+   "kind": "page",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "ms": 586
+  },
+  {
+   "source_id": "page:inshare_geotab",
+   "name": "Page watch: InShare on Geotab Marketplace",
+   "kind": "page",
+   "status": "ok",
+   "items": 1,
+   "error": null,
+   "ms": 1987
+  }
+ ],
+ "llm_usage": {
+  "input_tokens": 5234,
+  "output_tokens": 3481,
+  "calls": 3,
+  "errors": 0,
+  "provider": "gemini",
+  "by_model": {
+   "gemini-flash-lite-latest": 3
+  },
+  "model_fallbacks": [
+   "gemini-flash-latest -> gemini-flash-lite-latest",
+   "gemini-flash-latest -> gemini-flash-lite-latest",
+   "gemini-flash-latest -> gemini-flash-lite-latest"
+  ]
+ },
+ "llm_errors": [],
+ "new": [
+  {
+   "id": "ev_1e107c3695f3",
+   "title": "UniUni to Clear 160,000 Undelivered UPS Mailers Amid Winddown",
+   "url": "https://www.msn.com/en-us/news/other/uniuni-to-clear-160000-undelivered-ups-mailers-amid-winddown/ar-AA2kCPxb",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 4,
+   "last_mile_fit": 1.0,
+   "summary": "Last-mile courier UniUni is winding down operations in Canada following the shuttering of its U.S. operations.",
+   "evidence_quote": "UniUni to Clear 160,000 Undelivered UPS Mailers Amid Winddown",
+   "companies": [
+    "UniUni",
+    "UPS"
+   ],
+   "implication": "Monitor distressed delivery fleets for potential risk consolidation or insurance portfolio adjustments as capacity shifts among surviving last-mile carriers.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-30T09:02:47Z",
+   "date_known": true,
+   "first_seen": "2027-01-01T08:56:12Z",
+   "first_run": "2027-01-01T08-56-12Z",
+   "last_seen": "2027-01-01T08:56:12Z",
+   "last_updated_run": "2027-01-01T08-56-12Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "competitor_move",
+   "fingerprints": [
+    "1e107c3695f3"
+   ],
+   "sources": [
+    {
+     "url": "https://www.msn.com/en-us/news/other/uniuni-to-clear-160000-undelivered-ups-mailers-amid-winddown/ar-AA2kCPxb",
+     "publisher": "Sourcing Journal on MSN",
+     "publisher_key": "sourcing journal on msn",
+     "published": "2026-12-30T09:02:47Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"One80\" last mile delivery insurance"
+    }
+   ],
+   "best_tier": 3,
+   "score": 69.8,
+   "age_days": 2.0,
+   "score_parts": {
+    "materiality": 4,
+    "priority": 0.4,
+    "tier": 3,
+    "recency": 0.82,
+    "last_mile_fit": 1.0
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_bbbd78e604f5",
+   "title": "Gofo redelivers 50% of abandoned UniUni packages requested by retailers",
+   "url": "https://finance.yahoo.com/small-business/articles/gofo-redelivers-50-abandoned-uniuni-200159625.html",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 3,
+   "last_mile_fit": 0.8,
+   "summary": "Gofo is redelivering 50% of abandoned packages from bankrupt delivery firm UniUni.",
+   "evidence_quote": "Gofo redelivers 50% of abandoned UniUni packages requested by retailers",
+   "companies": [
+    "Gofo",
+    "UniUni"
+   ],
+   "implication": "Monitor delivery network shifts and failures among regional couriers to identify distressed commercial auto fleets or new consolidation partners.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-31T12:01:00Z",
+   "date_known": true,
+   "first_seen": "2027-01-01T08:56:12Z",
+   "first_run": "2027-01-01T08-56-12Z",
+   "last_seen": "2027-01-01T08:56:12Z",
+   "last_updated_run": "2027-01-01T08-56-12Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "bbbd78e604f5"
+   ],
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/small-business/articles/gofo-redelivers-50-abandoned-uniuni-200159625.html",
+     "publisher": "Yahoo Finance",
+     "publisher_key": "yahoo finance",
+     "published": "2026-12-31T12:01:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "parcel delivery volumes"
+    }
+   ],
+   "best_tier": 3,
+   "score": 63.3,
+   "age_days": 0.9,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.92,
+    "last_mile_fit": 0.8
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_07404258550e",
+   "title": "New Car Insurance Laws Take Effect January 1 in Eight States",
+   "url": "https://finance.yahoo.com/economy/policy/articles/car-insurance-laws-effect-january-193000897.html",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "tailwind",
+   "materiality": 3,
+   "last_mile_fit": 0.8,
+   "summary": "New car insurance laws take effect in eight states, including Tennessee requiring coverage for delivery app drivers.",
+   "evidence_quote": "Tennessee requires coverage for delivery app drivers",
+   "companies": [],
+   "implication": "State-level mandates for gig and delivery app drivers expand the addressable commercial auto market and reinforce compliance needs for last-mile operations.",
+   "action": "watch",
+   "watchlist_companies": [],
+   "published": "2026-12-28T11:30:00Z",
+   "date_known": true,
+   "first_seen": "2027-01-01T08:56:12Z",
+   "first_run": "2027-01-01T08-56-12Z",
+   "last_seen": "2027-01-01T08:56:12Z",
+   "last_updated_run": "2027-01-01T08-56-12Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "07404258550e"
+   ],
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/economy/policy/articles/car-insurance-laws-effect-january-193000897.html",
+     "publisher": "Yahoo Finance",
+     "publisher_key": "yahoo finance",
+     "published": "2026-12-28T11:30:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "FMCSA insurance minimum"
+    }
+   ],
+   "best_tier": 3,
+   "score": 59.7,
+   "age_days": 3.9,
+   "score_parts": {
+    "materiality": 3,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.68,
+    "last_mile_fit": 0.8
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_20a7e96339b4",
+   "title": "What Is Deter on Vivint? How Smart Deter Responds as Delivery Volume Keeps Growing",
+   "url": "https://www.cyberkendra.com/2026/12/what-is-deter-on-vivint-how-smart-deter-responds-as-delivery-volume-keeps-growing.html",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "tailwind",
+   "materiality": 2,
+   "last_mile_fit": 0.4,
+   "summary": "Smart home security features are adapting as last-mile delivery volumes continue to grow.",
+   "evidence_quote": "What Is Deter on Vivint? How Smart Deter Responds as Delivery Volume Keeps Growing",
+   "companies": [
+    "Vivint"
+   ],
+   "implication": "Context only.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-31T07:40:00Z",
+   "date_known": true,
+   "first_seen": "2027-01-01T08:56:12Z",
+   "first_run": "2027-01-01T08-56-12Z",
+   "last_seen": "2027-01-01T08:56:12Z",
+   "last_updated_run": "2027-01-01T08-56-12Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "20a7e96339b4"
+   ],
+   "sources": [
+    {
+     "url": "https://www.cyberkendra.com/2026/12/what-is-deter-on-vivint-how-smart-deter-responds-as-delivery-volume-keeps-growing.html",
+     "publisher": "cyberkendra.com",
+     "publisher_key": "cyberkendra.com",
+     "published": "2026-12-31T07:40:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "parcel delivery volumes"
+    }
+   ],
+   "best_tier": 3,
+   "score": 51.0,
+   "age_days": 1.1,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.9,
+    "last_mile_fit": 0.4
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_114e857380a6",
+   "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+   "url": "https://www.msn.com/en-us/money/markets/the-strongest-el-ni%C3%B1o-in-decades-is-set-to-push-up-shipping-and-food-prices-in-2027/ar-AA2kIolD",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 2,
+   "last_mile_fit": 0.1,
+   "summary": "A strong El Niño event is expected to push up shipping and food prices in 2027 by disrupting freight routes.",
+   "evidence_quote": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+   "companies": [],
+   "implication": "Context only.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-31T21:01:01Z",
+   "date_known": true,
+   "first_seen": "2027-01-01T08:56:12Z",
+   "first_run": "2027-01-01T08-56-12Z",
+   "last_seen": "2027-01-01T08:56:12Z",
+   "last_updated_run": "2027-01-01T08-56-12Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "114e857380a6"
+   ],
+   "sources": [
+    {
+     "url": "https://www.msn.com/en-us/money/markets/the-strongest-el-ni%C3%B1o-in-decades-is-set-to-push-up-shipping-and-food-prices-in-2027/ar-AA2kIolD",
+     "publisher": "CNBC on MSN",
+     "publisher_key": "cnbc on msn",
+     "published": "2026-12-31T21:01:01Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "tariffs freight trucking costs"
+    }
+   ],
+   "best_tier": 3,
+   "score": 48.8,
+   "age_days": 0.5,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.95,
+    "last_mile_fit": 0.1
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_cdb5488bf1cf",
+   "title": "Trump signs Chinese car ban. What it means for US shoppers?",
+   "url": "https://www.usatoday.com/story/cars/technology/2026/12/31/trump-signs-chinese-car-ban/93435987007/",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 2,
+   "last_mile_fit": 0.1,
+   "summary": "President Trump signed a bill banning the sale of Chinese cars in the U.S. for 15 years.",
+   "evidence_quote": "Trump signs Chinese car ban. What it means for US shoppers?",
+   "companies": [],
+   "implication": "Context only.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-31T16:08:00Z",
+   "date_known": true,
+   "first_seen": "2027-01-01T08:56:12Z",
+   "first_run": "2027-01-01T08-56-12Z",
+   "last_seen": "2027-01-01T08:56:12Z",
+   "last_updated_run": "2027-01-01T08-56-12Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "cdb5488bf1cf"
+   ],
+   "sources": [
+    {
+     "url": "https://www.usatoday.com/story/cars/technology/2026/12/31/trump-signs-chinese-car-ban/93435987007/",
+     "publisher": "USA TODAY",
+     "publisher_key": "usa today",
+     "published": "2026-12-31T16:08:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"tort reform\" trucking OR delivery"
+    }
+   ],
+   "best_tier": 3,
+   "score": 48.5,
+   "age_days": 0.7,
+   "score_parts": {
+    "materiality": 2,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.93,
+    "last_mile_fit": 0.1
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_08030f8d23bd",
+   "title": "What are the state minimum car insurance requirements in 2027?",
+   "url": "https://www.cnbc.com/select/state-minimum-car-insurance-requirements/",
+   "lane": "research",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 1,
+   "last_mile_fit": 0.1,
+   "summary": "CNBC published an overview outlining state minimum car insurance coverage requirements for 2027.",
+   "evidence_quote": "What are the state minimum car insurance requirements in 2027?",
+   "companies": [],
+   "implication": "Context only.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-31T04:40:00Z",
+   "date_known": true,
+   "first_seen": "2027-01-01T08:56:12Z",
+   "first_run": "2027-01-01T08-56-12Z",
+   "last_seen": "2027-01-01T08:56:12Z",
+   "last_updated_run": "2027-01-01T08-56-12Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "08030f8d23bd"
+   ],
+   "sources": [
+    {
+     "url": "https://www.cnbc.com/select/state-minimum-car-insurance-requirements/",
+     "publisher": "CNBC",
+     "publisher_key": "cnbc",
+     "published": "2026-12-31T04:40:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "FMCSA insurance minimum"
+    }
+   ],
+   "best_tier": 3,
+   "score": 39.8,
+   "age_days": 1.2,
+   "score_parts": {
+    "materiality": 1,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.89,
+    "last_mile_fit": 0.1
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_89f445d1fe54",
+   "title": "The best car insurance in Tennessee of 2027",
+   "url": "https://www.cnbc.com/select/best-car-insurance-in-tennessee/",
+   "lane": "research",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 1,
+   "last_mile_fit": 0.0,
+   "summary": "CNBC reported that car insurance in Tennessee averages $969 for six months of full coverage.",
+   "evidence_quote": "The best car insurance in Tennessee of 2027",
+   "companies": [],
+   "implication": "Context only.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-31T13:11:00Z",
+   "date_known": true,
+   "first_seen": "2027-01-01T08:56:12Z",
+   "first_run": "2027-01-01T08-56-12Z",
+   "last_seen": "2027-01-01T08:56:12Z",
+   "last_updated_run": "2027-01-01T08-56-12Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "market_driver",
+   "fingerprints": [
+    "89f445d1fe54"
+   ],
+   "sources": [
+    {
+     "url": "https://www.cnbc.com/select/best-car-insurance-in-tennessee/",
+     "publisher": "CNBC",
+     "publisher_key": "cnbc",
+     "published": "2026-12-31T13:11:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"commercial auto\" insurance rates"
+    }
+   ],
+   "best_tier": 3,
+   "score": 39.3,
+   "age_days": 0.8,
+   "score_parts": {
+    "materiality": 1,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.92,
+    "last_mile_fit": 0.0
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  },
+  {
+   "id": "ev_22aeec13cab5",
+   "title": "Singapore power tariff rises 7.3% as Gulf fuel costs reach households",
+   "url": "https://www.msn.com/en-us/money/economy/singapore-power-tariff-rises-7-3-as-gulf-fuel-costs-reach-households/ar-AA2kEwGa",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 1,
+   "last_mile_fit": 0.1,
+   "summary": "Singapore power tariffs are scheduled to increase by 7.3% due to rising global fuel costs.",
+   "evidence_quote": "Singapore power tariff rises 7.3% as Gulf fuel costs reach households",
+   "companies": [],
+   "implication": "Context only.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-30T17:51:27Z",
+   "date_known": true,
+   "first_seen": "2027-01-01T08:56:12Z",
+   "first_run": "2027-01-01T08-56-12Z",
+   "last_seen": "2027-01-01T08:56:12Z",
+   "last_updated_run": "2027-01-01T08-56-12Z",
+   "update_note": null,
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "22aeec13cab5"
+   ],
+   "sources": [
+    {
+     "url": "https://www.msn.com/en-us/money/economy/singapore-power-tariff-rises-7-3-as-gulf-fuel-costs-reach-households/ar-AA2kEwGa",
+     "publisher": "bne IntelliNews on MSN",
+     "publisher_key": "bne intellinews on msn",
+     "published": "2026-12-30T17:51:27Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "tariffs freight trucking costs"
+    }
+   ],
+   "best_tier": 3,
+   "score": 39.3,
+   "age_days": 1.6,
+   "score_parts": {
+    "materiality": 1,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.85,
+    "last_mile_fit": 0.1
+   },
+   "verification": "Reported",
+   "confidence": "Low",
+   "confidence_reason": "general news, single source"
+  }
+ ],
+ "updated": [
+  {
+   "id": "ev_51bd8384f3ed",
+   "title": "Pegasus Couriers celebrates successful 2026 with more than 15 million parcel deliveries",
+   "url": "https://news.marketersmedia.com/pegasus-couriers-celebrates-successful-2026-with-more-than-15-million-parcel-deliveries/89214819",
+   "lane": "market_driver",
+   "event_type": "other",
+   "direction": "neutral",
+   "materiality": 1,
+   "last_mile_fit": 0.2,
+   "summary": "UK delivery firm Pegasus Couriers delivered over 15 million parcels across Scotland, Northern Ireland, and England in 2026.",
+   "evidence_quote": "Pegasus Couriers is celebrating a successful 2026 after delivering more than 15 million parcels across Scotland, Northern Ireland and parts of England.",
+   "companies": [
+    "Pegasus Couriers"
+   ],
+   "implication": "Context only. UK parcel delivery operational results have no direct bearing on US delivery fleet underwriting.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-31T03:59:00Z",
+   "date_known": true,
+   "first_seen": "2026-12-31T20:41:32Z",
+   "first_run": "2026-12-31T20-41-32Z",
+   "last_seen": "2027-01-01T08:56:12Z",
+   "last_updated_run": "2027-01-01T08-56-12Z",
+   "update_note": "New corroborating source: financialcontent",
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "discovery",
+   "fingerprints": [
+    "51bd8384f3ed"
+   ],
+   "sources": [
+    {
+     "url": "https://news.marketersmedia.com/pegasus-couriers-celebrates-successful-2026-with-more-than-15-million-parcel-deliveries/89214819",
+     "publisher": "MarketersMEDIA Newsroom",
+     "publisher_key": "marketersmedia newsroom",
+     "published": "2026-12-31T03:59:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"last-mile delivery\" insurance"
+    },
+    {
+     "url": "https://www.financialcontent.com/article/marketersmedia-2026-12-31-pegasus-couriers-celebrates-successful-2026-with-more-than-15-million-parcel-deliveries",
+     "publisher": "financialcontent",
+     "publisher_key": "financialcontent",
+     "published": "2026-12-31T08:45:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "\"last-mile delivery\" insurance"
+    }
+   ],
+   "best_tier": 3,
+   "score": 43.8,
+   "age_days": 1.2,
+   "score_parts": {
+    "materiality": 1,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.89,
+    "last_mile_fit": 0.2
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "general news, 2 independent publishers"
+  },
+  {
+   "id": "ev_19593f65cad4",
+   "title": "Trump hits refined copper imports with 15% tariff",
+   "url": "https://www.msn.com/en-ca/news/other/trump-hits-refined-copper-imports-with-15-tariff/ar-AA2kGP5F",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "direction": "headwind",
+   "materiality": 1,
+   "last_mile_fit": 0.0,
+   "summary": "The US administration instituted a 15% tariff on refined copper imports, increasing global commodity prices.",
+   "evidence_quote": "Trump hits refined copper imports with 15% tariff",
+   "companies": [],
+   "implication": "Context only. Raw commodity tariffs could marginally affect vehicle parts manufacturing costs over time.",
+   "action": "context",
+   "watchlist_companies": [],
+   "published": "2026-12-31T10:50:59Z",
+   "date_known": true,
+   "first_seen": "2026-12-31T20:41:32Z",
+   "first_run": "2026-12-31T20-41-32Z",
+   "last_seen": "2027-01-01T08:56:12Z",
+   "last_updated_run": "2027-01-01T08-56-12Z",
+   "update_note": "New corroborating source: USA TODAY",
+   "late_discovery": false,
+   "source_baseline": false,
+   "classifier": "gemini:gemini-flash-latest",
+   "lane_hint": "policy_macro",
+   "fingerprints": [
+    "19593f65cad4"
+   ],
+   "sources": [
+    {
+     "url": "https://www.msn.com/en-ca/news/other/trump-hits-refined-copper-imports-with-15-tariff/ar-AA2kGP5F",
+     "publisher": "Reuters on MSN",
+     "publisher_key": "reuters on msn",
+     "published": "2026-12-31T10:50:59Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "tariffs freight trucking costs"
+    },
+    {
+     "url": "https://www.usatoday.com/story/business/2026/12/31/refined-copper-gets-hit-with-15-tariff-by-trump/93437706007/",
+     "publisher": "USA TODAY",
+     "publisher_key": "usa today",
+     "published": "2026-12-31T09:04:00Z",
+     "tier": 3,
+     "source_id": "bing_news",
+     "query": "tariffs freight trucking costs"
+    }
+   ],
+   "best_tier": 3,
+   "score": 42.2,
+   "age_days": 0.9,
+   "score_parts": {
+    "materiality": 1,
+    "priority": 0.5,
+    "tier": 3,
+    "recency": 0.91,
+    "last_mile_fit": 0.0
+   },
+   "verification": "Corroborated",
+   "confidence": "High",
+   "confidence_reason": "general news, 2 independent publishers"
+  }
+ ],
+ "late_discoveries": [],
+ "quarantine": [],
+ "decisions": [
+  {
+   "title": "Zohran Mamdani shares his 12 wishes for New York City in 2027",
+   "url": "https://www.primetimer.com/news/zohran-mamdani-shares-his-12-wishes-for-new-york-city-in-2027",
+   "publisher": "PRIMETIMER",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Zohran Mamdani shares his 12 wishes for New York City in 2027",
+   "note": "Zohran Mamdani outlined 12 priorities for New York City in 2027 concerning transportation, childcare, and housing."
+  },
+  {
+   "title": "Most dangerous storm of weeklong threat moves into Southern California",
+   "url": "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino",
+   "publisher": "CNN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Most dangerous storm of weeklong threat moves into Southern California",
+   "note": "Severe El Niño-fueled storms triggered evacuation orders across Southern California during New Year's week."
+  },
+  {
+   "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+   "url": "https://www.msn.com/en-us/money/markets/the-strongest-el-ni%C3%B1o-in-decades-is-set-to-push-up-shipping-and-food-prices-in-2027/ar-AA2kIolD",
+   "publisher": "CNBC on MSN",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+   "note": "Context only."
+  },
+  {
+   "title": "California Supreme Court rejects Newsom’s request to commute all death sentences",
+   "url": "https://www.nbcnews.com/news/us-news/newsoms-bid-commute-death-sentences-fails-california-supreme-court-rcna617317",
+   "publisher": "NBC News",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "California Supreme Court rejects Newsom’s request to commute all death sentences",
+   "note": "The California Supreme Court rejected Governor Newsom's request to commute all death row sentences."
+  },
+  {
+   "title": "California high court rejects governor’s request to commute hundreds of death row sentences",
+   "url": "https://apnews.com/article/california-death-penalty-commute-clemency-dc4f1fdcd2651b9e6aa8a27e9462613b",
+   "publisher": "Associated Press News",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "California high court rejects governor’s request to commute hundreds of death row sentences",
+   "note": "California's highest court declined to commute hundreds of prisoners' death sentences to life without parole."
+  },
+  {
+   "title": "What is Gavin Newsom's net worth? Fortune explored after he lists California mansion for rent at $25k a month",
+   "url": "https://www.primetimer.com/news/what-is-gavin-newsoms-net-worth-fortune-explored-after-he-lists-california-mansion-for-rent-for-25k-a-month",
+   "publisher": "PRIMETIMER",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "What is Gavin Newsom's net worth?",
+   "note": "Gavin Newsom's net worth drew attention after he listed his California mansion for rent."
+  },
+  {
+   "title": "Relive our Friday Night Fire series: A season with Pearl-Cohn football",
+   "url": "https://www.tennessean.com/story/sports/high-school/football/2026/12/31/pearl-cohn-football-tssaa-championship-friday-night-fire/93442815007/",
+   "publisher": "The Tennessean",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Relive our Friday Night Fire series: A season with Pearl-Cohn football",
+   "note": "The Tennessean published a season recap of Pearl-Cohn high school football."
+  },
+  {
+   "title": "Trump signs Chinese car ban. What it means for US shoppers?",
+   "url": "https://www.usatoday.com/story/cars/technology/2026/12/31/trump-signs-chinese-car-ban/93435987007/",
+   "publisher": "USA TODAY",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Trump signs Chinese car ban. What it means for US shoppers?",
+   "note": "Context only."
+  },
+  {
+   "title": "Ex-Amazon driver who had sex with teen boy 13 times discussed blackmail scheme with mom and sister: cops",
+   "url": "https://nypost.com/2026/12/31/us-news/amazon-driver-who-had-sex-with-teen-boy-13-times-discussed-blackmail-scheme-with-mom-and-sister-cops/",
+   "publisher": "New York Post",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Ex-Amazon driver who had sex with teen boy 13 times discussed blackmail scheme",
+   "note": "An ex-Amazon driver was arrested by police following allegations involving a blackmail scheme."
+  },
+  {
+   "title": "3 potential X-factors on Bills offense vs. Dolphins in Week 17",
+   "url": "https://billswire.usatoday.com/story/sports/nfl/bills/2026/12/31/3-potential-x-factors-on-the-bills-offense-vs-dolphins-in-week-17/93442223007/",
+   "publisher": "Bills Wire",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "3 potential X-factors on Bills offense vs. Dolphins in Week 17",
+   "note": "Bills Wire analyzed potential X-factors for the Buffalo Bills game against the Miami Dolphins."
+  },
+  {
+   "title": "Gov. Josh Stein signs one last bill from NC legislature under full GOP control",
+   "url": "https://www.msn.com/en-us/news/other/gov-josh-stein-signs-one-last-bill-from-nc-legislature-under-full-gop-control/ar-AA2kIqHb",
+   "publisher": "The News & Observer on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Gov. Josh Stein signs one last bill from NC legislature under full GOP control",
+   "note": "NC Governor Josh Stein signed one final bill passed under full Republican legislative control."
+  },
+  {
+   "title": "The best car insurance in Tennessee of 2027",
+   "url": "https://www.cnbc.com/select/best-car-insurance-in-tennessee/",
+   "publisher": "CNBC",
+   "lane": "research",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "The best car insurance in Tennessee of 2027",
+   "note": "Context only."
+  },
+  {
+   "title": "India Post’s 2026 Transformation: Record Revenue, Digital Leaps, and Modern Connectivity",
+   "url": "https://risingkashmir.com/viewpoint/india-posts-2026-transformation-record-revenue-digital-leaps-and-modern-connectivity-12973164",
+   "publisher": "Rising Kashmir",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "India Post’s 2026 Transformation: Record Revenue, Digital Leaps, and Modern Connectivity",
+   "note": "India Post reported record revenue, digital advancements, and rural expansion during 2026."
+  },
+  {
+   "title": "Gofo redelivers 50% of abandoned UniUni packages requested by retailers",
+   "url": "https://finance.yahoo.com/small-business/articles/gofo-redelivers-50-abandoned-uniuni-200159625.html",
+   "publisher": "Yahoo Finance",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Gofo redelivers 50% of abandoned UniUni packages requested by retailers",
+   "note": "Monitor delivery network shifts and failures among regional couriers to identify distressed commercial auto fleets or new consolidation partners."
+  },
+  {
+   "title": "What Is Deter on Vivint? How Smart Deter Responds as Delivery Volume Keeps Growing",
+   "url": "https://www.cyberkendra.com/2026/12/what-is-deter-on-vivint-how-smart-deter-responds-as-delivery-volume-keeps-growing.html",
+   "publisher": "cyberkendra.com",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 2,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "What Is Deter on Vivint? How Smart Deter Responds as Delivery Volume Keeps Growing",
+   "note": "Context only."
+  },
+  {
+   "title": "Ivey appoints 5 new people to serve in cabinet for 2 weeks until Tuberville takes over",
+   "url": "https://www.al.com/news/2026/12/ivey-appoints-5-new-people-to-serve-in-cabinet-for-2-weeks-until-tuberville-takes-over.html",
+   "publisher": "al.com",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Ivey appoints 5 new people to serve in cabinet for 2 weeks",
+   "note": "Alabama Governor Kay Ivey appointed five cabinet members shortly before leaving office."
+  },
+  {
+   "title": "How Agawam is connected with the postal system that quietly shaped America",
+   "url": "https://www.msn.com/en-us/news/other/how-agawam-is-connected-with-the-postal-system-that-quietly-shaped-america/ar-AA2kDuv8",
+   "publisher": "Masslive.com, Western MA (English) – News on MSN",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "How Agawam is connected with the postal system that quietly shaped America",
+   "note": "An article detailed the historical connection between Agawam and the development of the U.S. postal system."
+  },
+  {
+   "title": "What are the state minimum car insurance requirements in 2027?",
+   "url": "https://www.cnbc.com/select/state-minimum-car-insurance-requirements/",
+   "publisher": "CNBC",
+   "lane": "research",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "What are the state minimum car insurance requirements in 2027?",
+   "note": "Context only."
+  },
+  {
+   "title": "Slovenky sú na ceste k historickej olympijskej účasti. Mladé kajakárky sa už zaradili medzi svetovú špičku",
+   "url": "https://www.24hod.sk/slovenky-su-na-ceste-k-historickej-olympijskej-ucasti-mlade-kajakarky-sa-uz-zaradili-medzi-svetovu-spicku-cl836599.html",
+   "publisher": "24hod.sk",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Slovenky sú na ceste k historickej olympijskej účasti",
+   "note": "Slovak female kayakers advanced toward an Olympic qualification milestone."
+  },
+  {
+   "title": "Singapore power tariff rises 7.3% as Gulf fuel costs reach households",
+   "url": "https://www.msn.com/en-us/money/economy/singapore-power-tariff-rises-7-3-as-gulf-fuel-costs-reach-households/ar-AA2kEwGa",
+   "publisher": "bne IntelliNews on MSN",
+   "lane": "market_driver",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Singapore power tariff rises 7.3% as Gulf fuel costs reach households",
+   "note": "Context only."
+  },
+  {
+   "title": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
+   "url": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html",
+   "publisher": "The New York Times",
+   "lane": "irrelevant",
+   "event_type": "other",
+   "materiality": 1,
+   "outcome": "dropped: irrelevant",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
+   "note": "The California Supreme Court rejected Governor Newsom's request to clear death row, leaving most prisoners sentenced to death."
+  },
+  {
+   "title": "UniUni to Clear 160,000 Undelivered UPS Mailers Amid Winddown",
+   "url": "https://www.msn.com/en-us/news/other/uniuni-to-clear-160000-undelivered-ups-mailers-amid-winddown/ar-AA2kCPxb",
+   "publisher": "Sourcing Journal on MSN",
+   "lane": "competitor_move",
+   "event_type": "other",
+   "materiality": 4,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "UniUni to Clear 160,000 Undelivered UPS Mailers Amid Winddown",
+   "note": "Monitor distressed delivery fleets for potential risk consolidation or insurance portfolio adjustments as capacity shifts among surviving last-mile carriers."
+  },
+  {
+   "title": "New Car Insurance Laws Take Effect January 1 in Eight States",
+   "url": "https://finance.yahoo.com/economy/policy/articles/car-insurance-laws-effect-january-193000897.html",
+   "publisher": "Yahoo Finance",
+   "lane": "policy_macro",
+   "event_type": "other",
+   "materiality": 3,
+   "outcome": "kept: new event",
+   "classifier": "gemini:gemini-flash-latest (+gemini-flash-lite-latest fallback)",
+   "evidence_quote": "Tennessee requires coverage for delivery app drivers",
+   "note": "State-level mandates for gig and delivery app drivers expand the addressable commercial auto market and reinforce compliance needs for last-mile operations."
+  }
+ ],
+ "digest": "- New car insurance laws take effect on January 1 in eight states, including Tennessee mandating coverage for delivery app drivers. This expands the addressable commercial auto market and reinforces compliance needs for last-mile operations [3].\n- Last-mile courier UniUni is winding down operations in the U.S. and Canada, while Gofo redelivers 50% of its abandoned packages. We must monitor distressed delivery fleets for risk consolidation and insurance portfolio adjustments as capacity shifts [1, 2]."
+}
